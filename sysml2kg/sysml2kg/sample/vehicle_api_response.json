@@ -1,0 +1,1237 @@
+[
+ {
+  "@id": "de8ae49f-1418-55cc-9828-af2383dea61f",
+  "@type": "Package",
+  "elementId": "de8ae49f-1418-55cc-9828-af2383dea61f",
+  "name": "Vehicle",
+  "declaredName": "Vehicle",
+  "ownedRelationship": [
+   {
+    "@id": "7130da73-f90a-5c30-9289-a4859ebe7067"
+   },
+   {
+    "@id": "70e05a76-21bc-5a4c-af68-389ff59759bc"
+   },
+   {
+    "@id": "962e806d-5a1f-5a0d-a1e7-2955105a1c29"
+   },
+   {
+    "@id": "e51e50ea-4cba-550c-a24e-eea8389907bd"
+   },
+   {
+    "@id": "cd1d781d-f3be-53da-ba68-c3fa07e4e024"
+   },
+   {
+    "@id": "9e1bf59f-8f2c-59b4-bfdf-9035d4ac6c5c"
+   }
+  ],
+  "ownedMember": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   },
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   },
+   {
+    "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+   },
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   },
+   {
+    "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+   },
+   {
+    "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+   }
+  ]
+ },
+ {
+  "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88",
+  "@type": "PartDefinition",
+  "elementId": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88",
+  "name": "Vehicle",
+  "declaredName": "Vehicle",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningRelationship": {
+   "@id": "7130da73-f90a-5c30-9289-a4859ebe7067"
+  },
+  "ownedRelationship": [
+   {
+    "@id": "acc9a714-2d9b-5839-9e58-ae67bf047916"
+   },
+   {
+    "@id": "59fda410-51fe-5d7d-8994-12c188054017"
+   },
+   {
+    "@id": "6bce3c3e-6906-5f80-80bc-7a0209af3701"
+   },
+   {
+    "@id": "8766114d-cb58-55b4-953b-ed7abcd74c5c"
+   }
+  ],
+  "ownedMember": [
+   {
+    "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+   },
+   {
+    "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+   },
+   {
+    "@id": "366c8899-1742-552a-8973-612363720f39"
+   },
+   {
+    "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+   }
+  ],
+  "ownedFeature": [
+   {
+    "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+   },
+   {
+    "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+   },
+   {
+    "@id": "366c8899-1742-552a-8973-612363720f39"
+   },
+   {
+    "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+   }
+  ]
+ },
+ {
+  "@id": "7130da73-f90a-5c30-9289-a4859ebe7067",
+  "@type": "OwningMembership",
+  "elementId": "7130da73-f90a-5c30-9289-a4859ebe7067",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "membershipOwningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "memberElement": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "source": [
+   {
+    "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+   }
+  ],
+  "target": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ]
+ },
+ {
+  "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e",
+  "@type": "PartDefinition",
+  "elementId": "d384fa0c-2588-59ff-9620-94d2f1e1f72e",
+  "name": "Engine",
+  "declaredName": "Engine",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningRelationship": {
+   "@id": "70e05a76-21bc-5a4c-af68-389ff59759bc"
+  },
+  "ownedRelationship": [
+   {
+    "@id": "dc8dcbb4-b38f-5f05-a40d-f9067a0ccae8"
+   },
+   {
+    "@id": "2a87a932-4b36-53b9-9f5e-a8f4caebd11a"
+   }
+  ],
+  "ownedMember": [
+   {
+    "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+   },
+   {
+    "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+   }
+  ],
+  "ownedFeature": [
+   {
+    "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+   },
+   {
+    "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+   }
+  ]
+ },
+ {
+  "@id": "70e05a76-21bc-5a4c-af68-389ff59759bc",
+  "@type": "OwningMembership",
+  "elementId": "70e05a76-21bc-5a4c-af68-389ff59759bc",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "membershipOwningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "memberElement": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "source": [
+   {
+    "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+   }
+  ],
+  "target": [
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   }
+  ]
+ },
+ {
+  "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2",
+  "@type": "PartDefinition",
+  "elementId": "d17fe84c-2960-5d77-82ad-df9db1228be2",
+  "name": "Wheel",
+  "declaredName": "Wheel",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningRelationship": {
+   "@id": "962e806d-5a1f-5a0d-a1e7-2955105a1c29"
+  },
+  "ownedRelationship": [
+   {
+    "@id": "69f28f52-9fb3-5f86-8284-804ed1effb6b"
+   }
+  ],
+  "ownedMember": [
+   {
+    "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+   }
+  ],
+  "ownedFeature": [
+   {
+    "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+   }
+  ]
+ },
+ {
+  "@id": "962e806d-5a1f-5a0d-a1e7-2955105a1c29",
+  "@type": "OwningMembership",
+  "elementId": "962e806d-5a1f-5a0d-a1e7-2955105a1c29",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "membershipOwningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "memberElement": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "source": [
+   {
+    "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+   }
+  ],
+  "target": [
+   {
+    "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+   }
+  ]
+ },
+ {
+  "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7",
+  "@type": "PortDefinition",
+  "elementId": "dad29ec0-ce3e-52d5-b259-1449415635a7",
+  "name": "FuelPort",
+  "declaredName": "FuelPort",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningRelationship": {
+   "@id": "e51e50ea-4cba-550c-a24e-eea8389907bd"
+  }
+ },
+ {
+  "@id": "e51e50ea-4cba-550c-a24e-eea8389907bd",
+  "@type": "OwningMembership",
+  "elementId": "e51e50ea-4cba-550c-a24e-eea8389907bd",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "membershipOwningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "memberElement": {
+   "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "source": [
+   {
+    "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+   }
+  ],
+  "target": [
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   }
+  ]
+ },
+ {
+  "@id": "d8dd4fac-749a-5d86-b998-1288e143d623",
+  "@type": "RequirementDefinition",
+  "elementId": "d8dd4fac-749a-5d86-b998-1288e143d623",
+  "name": "MassLimit",
+  "declaredName": "MassLimit",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningRelationship": {
+   "@id": "cd1d781d-f3be-53da-ba68-c3fa07e4e024"
+  },
+  "ownedRelationship": [
+   {
+    "@id": "f4d79865-cb04-5bfa-9a94-ae12be47c853"
+   },
+   {
+    "@id": "c24e62fc-7a2d-5ed3-8166-aac7e0d26699"
+   }
+  ],
+  "ownedMember": [
+   {
+    "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+   },
+   {
+    "@id": "41d939ee-1d6f-550e-a8d1-98bf4552a9b1"
+   }
+  ],
+  "ownedFeature": [
+   {
+    "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+   }
+  ]
+ },
+ {
+  "@id": "cd1d781d-f3be-53da-ba68-c3fa07e4e024",
+  "@type": "OwningMembership",
+  "elementId": "cd1d781d-f3be-53da-ba68-c3fa07e4e024",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "membershipOwningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "memberElement": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "source": [
+   {
+    "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+   }
+  ],
+  "target": [
+   {
+    "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+   }
+  ]
+ },
+ {
+  "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b",
+  "@type": "PartUsage",
+  "elementId": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b",
+  "name": "myCar",
+  "declaredName": "myCar",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "owningRelationship": {
+   "@id": "9e1bf59f-8f2c-59b4-bfdf-9035d4ac6c5c"
+  },
+  "type": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "72cea088-a5a0-5902-998c-b2dd671ce6ee"
+   }
+  ]
+ },
+ {
+  "@id": "9e1bf59f-8f2c-59b4-bfdf-9035d4ac6c5c",
+  "@type": "OwningMembership",
+  "elementId": "9e1bf59f-8f2c-59b4-bfdf-9035d4ac6c5c",
+  "owner": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "membershipOwningNamespace": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "memberElement": {
+   "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+  },
+  "source": [
+   {
+    "@id": "de8ae49f-1418-55cc-9828-af2383dea61f"
+   }
+  ],
+  "target": [
+   {
+    "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+   }
+  ]
+ },
+ {
+  "@id": "72cea088-a5a0-5902-998c-b2dd671ce6ee",
+  "@type": "FeatureTyping",
+  "elementId": "72cea088-a5a0-5902-998c-b2dd671ce6ee",
+  "owner": {
+   "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+  },
+  "typedFeature": {
+   "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+  },
+  "type": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "general": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "specific": {
+   "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+  },
+  "source": [
+   {
+    "@id": "d1b383c0-dd6a-53e4-8567-d84cecf1fe6b"
+   }
+  ],
+  "target": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ]
+ },
+ {
+  "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a",
+  "@type": "AttributeUsage",
+  "elementId": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a",
+  "name": "mass",
+  "declaredName": "mass",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningRelationship": {
+   "@id": "acc9a714-2d9b-5839-9e58-ae67bf047916"
+  },
+  "type": [
+   {
+    "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "86d42df9-9b1d-5398-aac7-c40df00863d8"
+   }
+  ]
+ },
+ {
+  "@id": "acc9a714-2d9b-5839-9e58-ae67bf047916",
+  "@type": "FeatureMembership",
+  "elementId": "acc9a714-2d9b-5839-9e58-ae67bf047916",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "membershipOwningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "memberElement": {
+   "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "source": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "target": [
+   {
+    "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+   }
+  ]
+ },
+ {
+  "@id": "86d42df9-9b1d-5398-aac7-c40df00863d8",
+  "@type": "FeatureTyping",
+  "elementId": "86d42df9-9b1d-5398-aac7-c40df00863d8",
+  "owner": {
+   "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+  },
+  "typedFeature": {
+   "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+  },
+  "type": {
+   "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+  },
+  "general": {
+   "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+  },
+  "specific": {
+   "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+  },
+  "source": [
+   {
+    "@id": "485da4c9-e3b1-5d3e-9f5d-5e6c4b81a70a"
+   }
+  ],
+  "target": [
+   {
+    "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+   }
+  ]
+ },
+ {
+  "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1",
+  "@type": "PartUsage",
+  "elementId": "60732f94-6c1c-5dd6-8682-4960446d6ba1",
+  "name": "engine",
+  "declaredName": "engine",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningRelationship": {
+   "@id": "59fda410-51fe-5d7d-8994-12c188054017"
+  },
+  "type": [
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "0cc2419d-ca6a-580a-9646-a167486751e8"
+   }
+  ]
+ },
+ {
+  "@id": "59fda410-51fe-5d7d-8994-12c188054017",
+  "@type": "FeatureMembership",
+  "elementId": "59fda410-51fe-5d7d-8994-12c188054017",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "membershipOwningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "memberElement": {
+   "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "source": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "target": [
+   {
+    "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+   }
+  ]
+ },
+ {
+  "@id": "0cc2419d-ca6a-580a-9646-a167486751e8",
+  "@type": "FeatureTyping",
+  "elementId": "0cc2419d-ca6a-580a-9646-a167486751e8",
+  "owner": {
+   "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+  },
+  "typedFeature": {
+   "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+  },
+  "type": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "general": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "specific": {
+   "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+  },
+  "source": [
+   {
+    "@id": "60732f94-6c1c-5dd6-8682-4960446d6ba1"
+   }
+  ],
+  "target": [
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   }
+  ]
+ },
+ {
+  "@id": "366c8899-1742-552a-8973-612363720f39",
+  "@type": "PartUsage",
+  "elementId": "366c8899-1742-552a-8973-612363720f39",
+  "name": "wheels",
+  "declaredName": "wheels",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "multiplicityText": "4",
+  "owningRelationship": {
+   "@id": "6bce3c3e-6906-5f80-80bc-7a0209af3701"
+  },
+  "type": [
+   {
+    "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "1872d1e6-aecc-528f-961e-61e0aef8ecb3"
+   }
+  ]
+ },
+ {
+  "@id": "6bce3c3e-6906-5f80-80bc-7a0209af3701",
+  "@type": "FeatureMembership",
+  "elementId": "6bce3c3e-6906-5f80-80bc-7a0209af3701",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "membershipOwningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "memberElement": {
+   "@id": "366c8899-1742-552a-8973-612363720f39"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "366c8899-1742-552a-8973-612363720f39"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "source": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "target": [
+   {
+    "@id": "366c8899-1742-552a-8973-612363720f39"
+   }
+  ]
+ },
+ {
+  "@id": "1872d1e6-aecc-528f-961e-61e0aef8ecb3",
+  "@type": "FeatureTyping",
+  "elementId": "1872d1e6-aecc-528f-961e-61e0aef8ecb3",
+  "owner": {
+   "@id": "366c8899-1742-552a-8973-612363720f39"
+  },
+  "typedFeature": {
+   "@id": "366c8899-1742-552a-8973-612363720f39"
+  },
+  "type": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "general": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "specific": {
+   "@id": "366c8899-1742-552a-8973-612363720f39"
+  },
+  "source": [
+   {
+    "@id": "366c8899-1742-552a-8973-612363720f39"
+   }
+  ],
+  "target": [
+   {
+    "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+   }
+  ]
+ },
+ {
+  "@id": "7bf0ba93-c217-509d-9847-677d3841f31d",
+  "@type": "PortUsage",
+  "elementId": "7bf0ba93-c217-509d-9847-677d3841f31d",
+  "name": "fuelIn",
+  "declaredName": "fuelIn",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "owningRelationship": {
+   "@id": "8766114d-cb58-55b4-953b-ed7abcd74c5c"
+  },
+  "type": [
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "70c6789d-a15b-585e-b731-e3adee829f91"
+   }
+  ]
+ },
+ {
+  "@id": "8766114d-cb58-55b4-953b-ed7abcd74c5c",
+  "@type": "FeatureMembership",
+  "elementId": "8766114d-cb58-55b4-953b-ed7abcd74c5c",
+  "owner": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "membershipOwningNamespace": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "memberElement": {
+   "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "source": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "target": [
+   {
+    "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+   }
+  ]
+ },
+ {
+  "@id": "70c6789d-a15b-585e-b731-e3adee829f91",
+  "@type": "FeatureTyping",
+  "elementId": "70c6789d-a15b-585e-b731-e3adee829f91",
+  "owner": {
+   "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+  },
+  "typedFeature": {
+   "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+  },
+  "type": {
+   "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+  },
+  "general": {
+   "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+  },
+  "specific": {
+   "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+  },
+  "source": [
+   {
+    "@id": "7bf0ba93-c217-509d-9847-677d3841f31d"
+   }
+  ],
+  "target": [
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   }
+  ]
+ },
+ {
+  "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8",
+  "@type": "AttributeUsage",
+  "elementId": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8",
+  "name": "power",
+  "declaredName": "power",
+  "owner": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "owningNamespace": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "owningRelationship": {
+   "@id": "dc8dcbb4-b38f-5f05-a40d-f9067a0ccae8"
+  },
+  "type": [
+   {
+    "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "45fa2551-b07d-59aa-a13a-cd1a5773ed52"
+   }
+  ]
+ },
+ {
+  "@id": "dc8dcbb4-b38f-5f05-a40d-f9067a0ccae8",
+  "@type": "FeatureMembership",
+  "elementId": "dc8dcbb4-b38f-5f05-a40d-f9067a0ccae8",
+  "owner": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "membershipOwningNamespace": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "memberElement": {
+   "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "source": [
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   }
+  ],
+  "target": [
+   {
+    "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+   }
+  ]
+ },
+ {
+  "@id": "45fa2551-b07d-59aa-a13a-cd1a5773ed52",
+  "@type": "FeatureTyping",
+  "elementId": "45fa2551-b07d-59aa-a13a-cd1a5773ed52",
+  "owner": {
+   "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+  },
+  "typedFeature": {
+   "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+  },
+  "type": {
+   "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+  },
+  "general": {
+   "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+  },
+  "specific": {
+   "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+  },
+  "source": [
+   {
+    "@id": "9a5903d4-5a95-5c9c-89ea-2c08b204dda8"
+   }
+  ],
+  "target": [
+   {
+    "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+   }
+  ]
+ },
+ {
+  "@id": "135e475e-9cc4-566e-8622-072342aa94f3",
+  "@type": "PortUsage",
+  "elementId": "135e475e-9cc4-566e-8622-072342aa94f3",
+  "name": "fuelIn",
+  "declaredName": "fuelIn",
+  "owner": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "owningNamespace": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "owningRelationship": {
+   "@id": "2a87a932-4b36-53b9-9f5e-a8f4caebd11a"
+  },
+  "type": [
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "b9164a7b-3038-5898-8a26-448255d27863"
+   }
+  ]
+ },
+ {
+  "@id": "2a87a932-4b36-53b9-9f5e-a8f4caebd11a",
+  "@type": "FeatureMembership",
+  "elementId": "2a87a932-4b36-53b9-9f5e-a8f4caebd11a",
+  "owner": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "membershipOwningNamespace": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "memberElement": {
+   "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+  },
+  "source": [
+   {
+    "@id": "d384fa0c-2588-59ff-9620-94d2f1e1f72e"
+   }
+  ],
+  "target": [
+   {
+    "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+   }
+  ]
+ },
+ {
+  "@id": "b9164a7b-3038-5898-8a26-448255d27863",
+  "@type": "FeatureTyping",
+  "elementId": "b9164a7b-3038-5898-8a26-448255d27863",
+  "owner": {
+   "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+  },
+  "typedFeature": {
+   "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+  },
+  "type": {
+   "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+  },
+  "general": {
+   "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+  },
+  "specific": {
+   "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+  },
+  "source": [
+   {
+    "@id": "135e475e-9cc4-566e-8622-072342aa94f3"
+   }
+  ],
+  "target": [
+   {
+    "@id": "dad29ec0-ce3e-52d5-b259-1449415635a7"
+   }
+  ]
+ },
+ {
+  "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3",
+  "@type": "AttributeUsage",
+  "elementId": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3",
+  "name": "diameter",
+  "declaredName": "diameter",
+  "owner": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "owningNamespace": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "owningRelationship": {
+   "@id": "69f28f52-9fb3-5f86-8284-804ed1effb6b"
+  },
+  "type": [
+   {
+    "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "a5bc3465-628e-5619-b22a-dfaf23b76cf4"
+   }
+  ]
+ },
+ {
+  "@id": "69f28f52-9fb3-5f86-8284-804ed1effb6b",
+  "@type": "FeatureMembership",
+  "elementId": "69f28f52-9fb3-5f86-8284-804ed1effb6b",
+  "owner": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "membershipOwningNamespace": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "memberElement": {
+   "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+  },
+  "source": [
+   {
+    "@id": "d17fe84c-2960-5d77-82ad-df9db1228be2"
+   }
+  ],
+  "target": [
+   {
+    "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+   }
+  ]
+ },
+ {
+  "@id": "a5bc3465-628e-5619-b22a-dfaf23b76cf4",
+  "@type": "FeatureTyping",
+  "elementId": "a5bc3465-628e-5619-b22a-dfaf23b76cf4",
+  "owner": {
+   "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+  },
+  "typedFeature": {
+   "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+  },
+  "type": {
+   "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+  },
+  "general": {
+   "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+  },
+  "specific": {
+   "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+  },
+  "source": [
+   {
+    "@id": "f7756156-175f-5fdc-b1f4-d44a7b0c91d3"
+   }
+  ],
+  "target": [
+   {
+    "@id": "fc6d333b-2faa-5c83-94cb-20dafa6a190f"
+   }
+  ]
+ },
+ {
+  "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21",
+  "@type": "ReferenceUsage",
+  "elementId": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21",
+  "name": "v",
+  "declaredName": "v",
+  "owner": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "owningNamespace": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "isSubject": true,
+  "owningRelationship": {
+   "@id": "f4d79865-cb04-5bfa-9a94-ae12be47c853"
+  },
+  "type": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ],
+  "ownedRelationship": [
+   {
+    "@id": "86cb7a99-9fee-59ca-8a4a-024b2968971a"
+   }
+  ]
+ },
+ {
+  "@id": "f4d79865-cb04-5bfa-9a94-ae12be47c853",
+  "@type": "FeatureMembership",
+  "elementId": "f4d79865-cb04-5bfa-9a94-ae12be47c853",
+  "owner": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "membershipOwningNamespace": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "memberElement": {
+   "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "source": [
+   {
+    "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+   }
+  ],
+  "target": [
+   {
+    "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+   }
+  ]
+ },
+ {
+  "@id": "86cb7a99-9fee-59ca-8a4a-024b2968971a",
+  "@type": "FeatureTyping",
+  "elementId": "86cb7a99-9fee-59ca-8a4a-024b2968971a",
+  "owner": {
+   "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+  },
+  "typedFeature": {
+   "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+  },
+  "type": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "general": {
+   "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+  },
+  "specific": {
+   "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+  },
+  "source": [
+   {
+    "@id": "20a4a3c7-a0a3-5ca6-be6b-cc23bfacea21"
+   }
+  ],
+  "target": [
+   {
+    "@id": "c67b04ed-173e-5b69-8bd5-cfc6387d1d88"
+   }
+  ]
+ },
+ {
+  "@id": "41d939ee-1d6f-550e-a8d1-98bf4552a9b1",
+  "@type": "Documentation",
+  "elementId": "41d939ee-1d6f-550e-a8d1-98bf4552a9b1",
+  "owner": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "owningNamespace": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "body": "車両質量は 2000 kg 以下であること",
+  "annotatedElement": [
+   {
+    "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+   }
+  ],
+  "owningRelationship": {
+   "@id": "c24e62fc-7a2d-5ed3-8166-aac7e0d26699"
+  }
+ },
+ {
+  "@id": "c24e62fc-7a2d-5ed3-8166-aac7e0d26699",
+  "@type": "OwningMembership",
+  "elementId": "c24e62fc-7a2d-5ed3-8166-aac7e0d26699",
+  "owner": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "membershipOwningNamespace": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "memberElement": {
+   "@id": "41d939ee-1d6f-550e-a8d1-98bf4552a9b1"
+  },
+  "ownedRelatedElement": [
+   {
+    "@id": "41d939ee-1d6f-550e-a8d1-98bf4552a9b1"
+   }
+  ],
+  "owningRelatedElement": {
+   "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+  },
+  "source": [
+   {
+    "@id": "d8dd4fac-749a-5d86-b998-1288e143d623"
+   }
+  ],
+  "target": [
+   {
+    "@id": "41d939ee-1d6f-550e-a8d1-98bf4552a9b1"
+   }
+  ]
+ }
+]

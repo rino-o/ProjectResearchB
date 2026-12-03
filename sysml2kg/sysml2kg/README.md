@@ -1,0 +1,60 @@
+# SysML v2 → JSON-LD → Neo4j ナレッジグラフ
+
+SysML v2 API の応答（JSON）を JSON-LD に変換し、Neo4j でナレッジグラフにします。
+
+```
+APIの応答JSON（サンプル or 本物のAPIサーバー）
+   --fetch_sysml.py-->  model.jsonld（JSON-LD）
+   --load_neo4j.py-->   Neo4j（ナレッジグラフ）
+```
+
+## フォルダの中身
+| ファイル | 役割 |
+|---|---|
+| `sample/vehicle_api_response.json` | SysML v2 API が返すのと同じ形のサンプル（`sample/vehicle.sysml` の車両モデル相当） |
+| `fetch_sysml.py` | APIの応答 → JSON-LD に変換（ファイルからでもAPIサーバーからでも可） |
+| `load_neo4j.py` | JSON-LD → Neo4j に取り込み |
+| `docker-compose.neo4j.yml` | Neo4j（n10s プラグイン付き）の起動設定 |
+| `queries.cypher` | Neo4j で試す検索クエリ集 |
+
+## 手順（Windows / PowerShell）
+
+### 1. Neo4j を起動
+Docker Desktop を起動しておき（左下が「Engine running」）、このフォルダで:
+```powershell
+docker compose -f docker-compose.neo4j.yml up -d
+```
+1〜2分待って http://localhost:7474 を開き、ユーザー `neo4j` / パスワード `password123` でログイン。
+
+### 2. Python の準備（初回のみ）
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+※「スクリプトの実行が無効」と出たら、先に `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` を実行。
+
+### 3. JSON → JSON-LD
+```powershell
+python fetch_sysml.py --input sample\vehicle_api_response.json
+```
+`model.jsonld` ができます。
+
+### 4. JSON-LD → Neo4j
+```powershell
+python load_neo4j.py model.jsonld --reset
+```
+
+### 5. グラフを見る
+http://localhost:7474 で `queries.cypher` のクエリを貼って実行（Ctrl+Enter）。
+
+## 本物の API サーバーにつなぐ場合
+SysML v2 API サーバー（例: http://localhost:9000）にモデルが登録済みなら、手順3を次に置き換えるだけです。
+```powershell
+python fetch_sysml.py --api http://localhost:9000 --project-name Vehicle
+```
+
+## メモ
+- 要素 IRI は `https://example.org/sysml/element/<UUID>`。変える場合は `fetch_sysml.py` の `BASE` を編集。
+- `ScalarValues::Real` などの標準ライブラリ要素は API の応答に含まれないため、名前のない参照先ノードとして残ります。
+- サンプルを作り直すときは `python sample\make_sample.py`。
