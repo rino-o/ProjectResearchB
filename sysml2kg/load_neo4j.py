@@ -3,8 +3,8 @@
 JSON-LD ファイルを Neo4j に取り込む（neosemantics = n10s プラグインを使用）。
 
 使い方:
-    python load_neo4j.py model.jsonld
-    python load_neo4j.py model.jsonld --reset      # 既存データを消してから取り込む
+    python load_neo4j.py ../output/model.jsonld
+    python load_neo4j.py ../output/model.jsonld --reset      # 既存データを消してから取り込む
 
 取り込み後のグラフ:
     - ノード: :Resource ＋ SysML の型名ラベル（:PartDefinition, :PartUsage など）

@@ -1,0 +1,10 @@
+@prefix ex: <http://example.org/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+ex:RequirementSatisfied a sh:NodeShape ;
+    sh:targetClass ex:Requirement ;
+    sh:property [
+        sh:path [ sh:inversePath ex:satisfies ] ;
+        sh:minCount 1 ;
+        sh:message "この要求を満たすブロックがありません" ;
+    ] .
+    

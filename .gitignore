@@ -1,3 +1,7 @@
 astah_faculty_sysml.lic
 .venv/
 __pycache__/
+
+# 生成物・一時フォルダ
+output/
+_to_delete/

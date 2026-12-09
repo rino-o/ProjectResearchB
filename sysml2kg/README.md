@@ -4,7 +4,7 @@ SysML v2 API の応答（JSON）を JSON-LD に変換し、Neo4j でナレッジ
 
 ```
 APIの応答JSON（サンプル or 本物のAPIサーバー）
-   --fetch_sysml.py-->  model.jsonld（JSON-LD）
+   --fetch_sysml.py-->  ../output/model.jsonld（JSON-LD）
    --load_neo4j.py-->   Neo4j（ナレッジグラフ）
 ```
 
@@ -26,11 +26,11 @@ docker compose -f docker-compose.neo4j.yml up -d
 ```
 1〜2分待って http://localhost:7474 を開き、ユーザー `neo4j` / パスワード `password123` でログイン。
 
-### 2. Python の準備（初回のみ）
+### 2. Python の準備
+Python 環境（`.venv`）はリポジトリの一番上（`C:\ProjectResearchB`）にあります。作り方は一番上の `README.md` を参照。
 ```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
+C:\ProjectResearchB\.venv\Scripts\activate
+cd C:\ProjectResearchB\sysml2kg
 ```
 ※「スクリプトの実行が無効」と出たら、先に `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` を実行。
 
@@ -38,11 +38,11 @@ pip install -r requirements.txt
 ```powershell
 python fetch_sysml.py --input sample\vehicle_api_response.json
 ```
-`model.jsonld` ができます。
+`..\output\model.jsonld` ができます（生成物なので Git には入れません）。
 
 ### 4. JSON-LD → Neo4j
 ```powershell
-python load_neo4j.py model.jsonld --reset
+python load_neo4j.py ..\output\model.jsonld --reset
 ```
 
 ### 5. グラフを見る

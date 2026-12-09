@@ -1,0 +1,7 @@
+@prefix ex: <http://example.org/> .
+ex:R1 a ex:Model .   ex:A1 a ex:Model .
+ex:req_speed a ex:Requirement ; ex:name "最高速度" ; ex:inModel ex:R1 .
+ex:req_brake a ex:Requirement ; ex:name "制動距離" ; ex:inModel ex:R1 .
+ex:engine a ex:Block ; ex:name "Engine" ; ex:inModel ex:A1 ;
+    ex:satisfies ex:req_speed .
+    

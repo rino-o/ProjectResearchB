@@ -6,9 +6,10 @@ SysML v2 API (パイロット実装) からモデル要素を取得し、JSON-LD
     python fetch_sysml.py --input sample/vehicle_api_response.json   # サーバーなし（ファイルから）
     python fetch_sysml.py                          # 最初のプロジェクトの最新コミットを取得
     python fetch_sysml.py --project-name Vehicle   # プロジェクト名で指定
-    python fetch_sysml.py --api http://localhost:9000 --out model.jsonld
+    python fetch_sysml.py --api http://localhost:9000   # 出力は ../output/model.jsonld
 """
 import argparse
+import os
 import json
 import sys
 
@@ -96,7 +97,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--api", default="http://localhost:9000")
     ap.add_argument("--project-name")
-    ap.add_argument("--out", default="model.jsonld")
+    ap.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "model.jsonld"))
     ap.add_argument("--input", help="APIサーバーの代わりに、APIの応答JSONファイルを読む")
     a = ap.parse_args()
 
