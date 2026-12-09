@@ -1,0 +1,35 @@
+## パイロット実装（API サーバー＋データベース＋Jupyter）をまとめて起動する設定。
+## サービス名（postgresdbserver、sysmlapiserver）は、API サーバーのイメージに書き込まれた
+## 接続先と同じにしてある（変えると動かない）。
+##
+## API サーバー：sysml.api:2024-02（2026/12/03 にビルド済み。DB は postgresdbserver:5432/sysml2）
+## Jupyter      ：sysml.jupyter:2024-05（tools/pilot_local/Dockerfile.jupyter でビルドする）
+services:
+  postgresdbserver:
+    image: postgres:15
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=mysecretpassword
+      - POSTGRES_DB=sysml2
+    volumes:
+      - pilot-db:/var/lib/postgresql/data
+
+  sysmlapiserver:
+    image: "sysml.api:2024-02"
+    tty: true
+    depends_on:
+      - postgresdbserver
+    ports:
+      - "9000:9000"
+
+  sysmljupyter:
+    image: "sysml.jupyter:2024-05"
+    depends_on:
+      - sysmlapiserver
+    ports:
+      - "8888:8888"
+    volumes:
+      - "./mydata:/home/sysml/SysML-v2-Release-2024-05/mydata"
+
+volumes:
+  pilot-db:

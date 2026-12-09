@@ -5,3 +5,9 @@ __pycache__/
 # 生成物・一時フォルダ
 output/
 _to_delete/
+
+# パイロット実装の元リポジトリ（ダウンロードしたもの。自分の設定は tools/pilot_local/ に置く）
+tools/pilot/
+
+# Jupyter の自動保存の控え
+.ipynb_checkpoints/

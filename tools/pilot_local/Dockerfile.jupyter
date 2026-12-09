@@ -1,0 +1,63 @@
+##
+## gorenje/sysmlv2-jupyter-docker の Dockerfile.jupyter を、2026年の環境で動くように直したもの。
+## 元のファイル：tools/pilot/Dockerfile.jupyter
+##
+## 主な変更点：
+##   1. 土台のイメージ openjdk:17-slim（配布終了）→ eclipse-temurin:17-jdk-jammy
+##   2. Java の場所を /usr/local/openjdk-17 → /opt/java/openjdk に変更
+##   3. PDF 出力用の inkscape・LaTeX、端末用の euporie を外した（重く、研究には不要）
+##   4. conda の利用規約への同意を追加（2025年以降、同意しないとインストールが止まる）
+##
+FROM eclipse-temurin:17-jdk-jammy
+
+RUN apt-get --quiet --yes update && apt-get install -yqq gcc g++ wget jq
+
+ARG NB_USER=sysml
+ARG NB_UID=1000
+ENV USER ${NB_USER}
+ENV NB_UID ${NB_UID}
+ENV HOME /home/${NB_USER}
+
+RUN adduser --disabled-password --gecos "Default user" --uid ${NB_UID} ${NB_USER}
+
+USER root
+RUN chown -R ${NB_UID} ${HOME}
+USER ${NB_USER}
+WORKDIR ${HOME}
+
+RUN wget -q https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-$(uname -m).sh
+
+ARG RELEASE=2024-05
+RUN wget -q https://github.com/Systems-Modeling/SysML-v2-Release/archive/${RELEASE}.tar.gz -O ${RELEASE}.tar.gz
+
+RUN chmod 755 ${HOME}/Miniconda3-latest-Linux-$(uname -m).sh
+RUN mkdir ${HOME}/conda
+RUN ${HOME}/Miniconda3-latest-Linux-$(uname -m).sh -f -b -p ${HOME}/conda
+RUN ${HOME}/conda/condabin/conda init
+
+## conda の利用規約に同意（古い conda ではこのコマンドがないので、失敗しても続ける）
+RUN ${HOME}/conda/condabin/conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main || true
+RUN ${HOME}/conda/condabin/conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r || true
+
+RUN ${HOME}/conda/condabin/conda install -n base conda-libmamba-solver
+RUN ${HOME}/conda/condabin/conda config --set solver libmamba
+
+RUN tar xzf ${RELEASE}.tar.gz
+WORKDIR ${HOME}/SysML-v2-Release-${RELEASE}/install/jupyter
+
+ENV PATH="${HOME}/conda/bin:${HOME}/conda/condabin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
+## SysML v2 を Jupyter のカーネルとしてインストール（公式の手順）
+RUN ./install.sh
+
+## %publish の送り先を、手元の API サーバー（同じ Docker ネットワークの sysmlapiserver）にする
+ARG SYSML_API_SERVER=http://sysmlapiserver:9000
+RUN jq --arg api_server "${SYSML_API_SERVER}" '.env.ISYSML_API_BASE_PATH = $api_server' ${HOME}/conda/share/jupyter/kernels/sysml/kernel.json > .tmp.kernel.json && mv .tmp.kernel.json ${HOME}/conda/share/jupyter/kernels/sysml/kernel.json
+
+RUN pip uninstall -y terminado || true
+
+WORKDIR ${HOME}/SysML-v2-Release-${RELEASE}/
+RUN mkdir -p mydata
+
+EXPOSE 8888
+ENTRYPOINT jupyter lab --ip 0.0.0.0 --port 8888
