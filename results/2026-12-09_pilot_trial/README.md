@@ -21,6 +21,7 @@ SysON の出力が正しいかを確かめる比較役として、パイロッ�
 | ファイル | 中身 |
 | --- | --- |
 | `pilot_elements_vehicle.json` | `vehicle.sysml` を公開して取り出した全要素（64要素、RDF にすると 1662 トリプル） |
+| `pilot_elements_vertical_test.json` | `vertical_test.sysml`（書き方A の最終版）を公開して取り出した全要素（76要素、`@context` 付き）。2026/12/10 に取り出し |
 | `pilot_elements_satisfy_test.json` | `satisfy_test.sysml` を公開して取り出した全要素（33要素、`@context` 付き）。`tools/pilot_local/save_elements.py` で取り出し |
 
 ## SysON との比較（同じ vehicle.sysml）
@@ -47,4 +48,14 @@ SysON の出力が正しいかを確かめる比較役として、パイロッ�
 ## うまくいかなかったこと
 
 - API サーバーがメモリ不足で2回強制終了した（ログの最後に `Killed`）。Jupyter を止めて API サーバーだけにすると取り出せた
-- `vertical_test.sysml` は、API サーバーが止まっている間に公開したため、中身（コミット）が空のプロジェクトしかできなかった。公開し直しが必要（未完了）
+- `vertical_test.sysml` は、API サーバーが止まっている間に公開したため、中身（コミット）が空のプロジェクトしかできなかった
+- → 2026/12/10 に、Docker が使えるメモリを 2GB → 6GB に増やしてから公開し直し、取り出せた（下の「詳細化の比較」）
+
+## 詳細化の比較（vertical_test.sysml、書き方A）
+
+| 項目 | パイロット実装 | SysON |
+| --- | --- | --- |
+| 要求どうしの詳細化（brakeDistanceReq → stopReq） | シールが `ModelingMetadata::Refinement` に解決 | 同じく解決 |
+| ブロックどうしの詳細化（hydraulicBrake → brake） | シールが `ModelingMetadata::Refinement` に解決 | 同じく解決 |
+| シールの定義そのもの | 出力に含まれる（`MetadataDefinition ModelingMetadata::Refinement`） | 含まれない（ID だけの外部参照） |
+| satisfy の `satisfyingFeature` | 2つとも、ブロックを直接指す | 空 |
