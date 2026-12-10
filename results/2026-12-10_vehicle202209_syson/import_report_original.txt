@@ -1,0 +1,1054 @@
+[WARNING] The file contains a syntax error. The elements that follow it may be missing from the imported model.
+There are validation errors:
+line 636: Expecting token of type 'to' but found `[`. [[]
+line 636: Expecting: one of these possible Token sequences:
+  1. [ID]
+  2. [UNRESTRICTED_NAME]
+  3. [ID, ::, ID]
+  4. [ID, ::, UNRESTRICTED_NAME]
+  5. [UNRESTRICTED_NAME, ::, ID]
+  6. [UNRESTRICTED_NAME, ::, UNRESTRICTED_NAME]
+  7. [ID, .]
+  8. [UNRESTRICTED_NAME, .]
+  9. [ID, ::, ID]
+  10. [ID, ::, UNRESTRICTED_NAME]
+  11. [UNRESTRICTED_NAME, ::, ID]
+  12. [UNRESTRICTED_NAME, ::, UNRESTRICTED_NAME]
+but found: 'to' [to]
+line 636: Expecting: one of these possible Token sequences:
+  1. [;]
+  2. [{]
+but found: 'to' [to]
+line 636: Expecting token of type '}' but found `to`. [to]
+line 636: Expecting token of type '}' but found `to`. [to]
+line 636: Expecting token of type '}' but found `to`. [to]
+line 636: Expecting token of type '}' but found `to`. [to]
+line 636: Expecting token of type '}' but found `to`. [to]
+line 636: Expecting token of type '}' but found `to`. [to]
+line 636: Expecting end of file but found `to`. [to]
+line 414: Could not resolve reference to Namespace named 'ScalarValues'. [ScalarValues]
+line 414: Could not resolve reference to Namespace named 'ScalarValues'. [ScalarValues]
+line 415: Could not resolve reference to Namespace named 'Quantities'. [Quantities]
+line 415: Could not resolve reference to Namespace named 'Quantities'. [Quantities]
+line 416: Could not resolve reference to Element named 'MeasurementReferences'. [MeasurementReferences]
+line 416: Could not resolve reference to Element named 'MeasurementReferences'. [MeasurementReferences]
+line 417: Could not resolve reference to Element named 'SIPrefixes'. [SIPrefixes]
+line 417: Could not resolve reference to Element named 'SIPrefixes'. [SIPrefixes]
+line 419: Could not resolve reference to Namespace named 'NumericalFunctions'. [NumericalFunctions]
+line 419: Could not resolve reference to Namespace named 'NumericalFunctions'. [NumericalFunctions]
+line 420: Could not resolve reference to Namespace named 'SI'. [SI]
+line 420: Could not resolve reference to Namespace named 'SI'. [SI]
+line 421: Could not resolve reference to Namespace named 'USCustomaryUnits'. [USCustomaryUnits]
+line 421: Could not resolve reference to Namespace named 'USCustomaryUnits'. [USCustomaryUnits]
+line 463: Could not resolve reference to Element named 'Metaobjects'. [Metaobjects]
+line 463: Could not resolve reference to Element named 'Metaobjects'. [Metaobjects]
+line 3: Could not resolve reference to Namespace named 'ISQ'. [ISQ]
+line 3: Could not resolve reference to Namespace named 'ISQ'. [ISQ]
+line 216: Could not resolve reference to Element named 'Parts'. [Parts]
+line 19: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 20: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 21: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 22: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 23: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 24: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 25: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 26: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 27: Could not resolve reference to Element named 'Time'. [Time]
+line 28: Could not resolve reference to Type named 'Boolean'. [Boolean]
+line 108: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 109: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 110: Could not resolve reference to Type named 'Real'. [Real]
+line 111: Could not resolve reference to Type named 'Real'. [Real]
+line 112: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 133: Could not resolve reference to Type named 'Real'. [Real]
+line 140: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 143: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 151: Could not resolve reference to Type named 'LengthValue'. [LengthValue]
+line 188: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 288: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 193: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 205: Could not resolve reference to Type named 'Real'. [Real]
+line 206: Could not resolve reference to Type named 'Real'. [Real]
+line 218: Could not resolve reference to Element named 'Parts'. [Parts]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 240: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 284: Could not resolve reference to Type named 'Real'. [Real]
+line 291: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 312: Could not resolve reference to Classifier named 'Real'. [Real]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 329: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 356: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 360: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 363: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 364: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 367: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 368: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 371: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 372: Could not resolve reference to Type named 'Torque', instead found Membership. [Torque]
+line 377: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 388: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 389: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 394: Could not resolve reference to Type named 'Real'. [Real]
+line 395: Could not resolve reference to Type named 'Real'. [Real]
+line 434: Could not resolve reference to Feature named 'scalarQuantities'. [scalarQuantities]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 425: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 426: Could not resolve reference to Feature named 'mm'. [mm]
+line 427: Could not resolve reference to Feature named 'mm'. [mm]
+line 428: Could not resolve reference to Feature named 'mm'. [mm]
+line 430: Could not resolve reference to Feature named 'mm'. [mm]
+line 434: Could not resolve reference to Feature named 'distance'. [distance]
+line 434: Could not resolve reference to Feature named 'volume'. [volume]
+line 435: Could not resolve reference to Feature named 'scalarQuantities'. [scalarQuantities]
+line 435: Could not resolve reference to Feature named 'time'. [time]
+line 435: Could not resolve reference to Feature named 'distance'. [distance]
+line 436: Could not resolve reference to Feature named 'scalarQuantities'. [scalarQuantities]
+line 436: Could not resolve reference to Feature named 'volume'. [volume]
+line 436: Could not resolve reference to Feature named 'distance'. [distance]
+line 437: Could not resolve reference to Feature named 'scalarQuantities'. [scalarQuantities]
+line 437: Could not resolve reference to Feature named 'volume'. [volume]
+line 437: Could not resolve reference to Feature named 'time'. [time]
+line 440: Could not resolve reference to Type named 'DerivedUnit'. [DerivedUnit]
+line 440: Could not resolve reference to Feature named 'km'. [km]
+line 440: Could not resolve reference to Feature named 'L'. [L]
+line 441: Could not resolve reference to Type named 'DerivedUnit'. [DerivedUnit]
+line 441: Could not resolve reference to Element named 'SI'. [SI]
+line 441: Could not resolve reference to Element named 'SI'. [SI]
+line 441: Could not resolve reference to Element named 'SI'. [SI]
+line 442: Could not resolve reference to Type named 'DerivedUnit'. [DerivedUnit]
+line 442: Could not resolve reference to Feature named 'kilo'. [kilo]
+line 442: Could not resolve reference to Feature named 'W'. [W]
+line 456: Could not resolve reference to Namespace named 'AnalysisTooling'. [AnalysisTooling]
+line 456: Could not resolve reference to Namespace named 'AnalysisTooling'. [AnalysisTooling]
+line 458: Could not resolve reference to Type named 'Boolean'. [Boolean]
+line 469: Could not resolve reference to Classifier named 'SemanticMetadata'. [SemanticMetadata]
+line 470: Could not resolve reference to Feature named 'baseType'. [baseType]
+line 470: Could not resolve reference to Element named 'SysML'. [SysML]
+line 470: Could not resolve reference to Element named 'SysML'. [SysML]
+line 476: Could not resolve reference to Type named 'TimeValue'. [TimeValue]
+line 477: Could not resolve reference to Type named 'Cartesian3dSpatialCoordinateFrame'. [Cartesian3dSpatialCoordinateFrame]
+line 477: Could not resolve reference to Feature named 'mRefs'. [mRefs]
+line 477: Could not resolve reference to Feature named 'm'. [m]
+line 477: Could not resolve reference to Feature named 'm'. [m]
+line 477: Could not resolve reference to Feature named 'm'. [m]
+line 478: Could not resolve reference to Type named 'Cartesian3dVelocityCoordinateFrame'. [Cartesian3dVelocityCoordinateFrame]
+line 478: Could not resolve reference to Feature named 's'. [s]
+line 479: Could not resolve reference to Type named 'Cartesian3dAccelerationCoordinateFrame'. [Cartesian3dAccelerationCoordinateFrame]
+line 479: Could not resolve reference to Feature named 's'. [s]
+line 485: Could not resolve reference to Type named 'VehicleLogical'. [VehicleLogical]
+line 486: Could not resolve reference to Type named 'TorqueGenerator'. [TorqueGenerator]
+line 489: Could not resolve reference to Type named 'ElectricalGenerator'. [ElectricalGenerator]
+line 492: Could not resolve reference to Type named 'SteeringSubsystem'. [SteeringSubsystem]
+line 493: Could not resolve reference to Type named 'BrakingSubsystem'. [BrakingSubsystem]
+line 546: Could not resolve reference to Element named 'ShapeItems'. [ShapeItems]
+line 546: Could not resolve reference to Element named 'ShapeItems'. [ShapeItems]
+line 547: Could not resolve reference to Element named 'ParametersOfInterestMetadata'. [ParametersOfInterestMetadata]
+line 547: Could not resolve reference to Element named 'ParametersOfInterestMetadata'. [ParametersOfInterestMetadata]
+line 548: Could not resolve reference to Namespace named 'ModelingMetadata'. [ModelingMetadata]
+line 548: Could not resolve reference to Namespace named 'ModelingMetadata'. [ModelingMetadata]
+line 551: Could not resolve reference to Type named 'Vehicle'. [Vehicle]
+line 554: Could not resolve reference to Feature named 'cargoMass'. [cargoMass]
+line 565: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 565: Could not resolve reference to Feature named 'providePower'. [providePower]
+line 566: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 566: Could not resolve reference to Feature named 'performSelfTest'. [performSelfTest]
+line 567: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 567: Could not resolve reference to Feature named 'applyParkingBrake'. [applyParkingBrake]
+line 568: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 568: Could not resolve reference to Feature named 'senseTemperature'. [senseTemperature]
+line 572: Could not resolve reference to Feature named 'envelopingShapes'. [envelopingShapes]
+line 572: Could not resolve reference to Type named 'Box'. [Box]
+line 502: Could not resolve reference to Feature named 'engine'. [engine]
+line 503: Could not resolve reference to Feature named 'engine'. [engine]
+line 503: Could not resolve reference to Feature named 'generateTorque'. [generateTorque]
+line 505: Could not resolve reference to Feature named 'engine'. [engine]
+line 506: Could not resolve reference to Feature named 'engine'. [engine]
+line 506: Could not resolve reference to Feature named 'alternator'. [alternator]
+line 506: Could not resolve reference to Feature named 'generateElectricity'. [generateElectricity]
+line 513: Could not resolve reference to Type named 'Vehicle'. [Vehicle]
+line 516: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 514: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 514: Could not resolve reference to Feature named 'cargoMass'. [cargoMass]
+line 518: Could not resolve reference to Type named 'FuelTank'. [FuelTank]
+line 520: Could not resolve reference to Feature named 'fuel'. [fuel]
+line 521: Could not resolve reference to Feature named 'fuelMass'. [fuelMass]
+line 514: Could not resolve reference to Feature named 'fuel'. [fuel]
+line 514: Could not resolve reference to Feature named 'fuelMass'. [fuelMass]
+line 515: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 515: Could not resolve reference to Type named 'sum'. [sum]
+line 516: Could not resolve reference to Feature named 'kg'. [kg]
+line 517: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 519: Could not resolve reference to Feature named 'kg'. [kg]
+line 521: Could not resolve reference to Feature named 'kg'. [kg]
+line 524: Could not resolve reference to Type named 'AxleAssembly'. [AxleAssembly]
+line 525: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 525: Could not resolve reference to Feature named 'kg'. [kg]
+line 526: Could not resolve reference to Type named 'Axle'. [Axle]
+line 527: Could not resolve reference to Type named 'Wheel'. [Wheel]
+line 529: Could not resolve reference to Type named 'AxleAssembly'. [AxleAssembly]
+line 530: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 530: Could not resolve reference to Feature named 'kg'. [kg]
+line 531: Could not resolve reference to Type named 'Real'. [Real]
+line 532: Could not resolve reference to Type named 'Axle'. [Axle]
+line 533: Could not resolve reference to Type named 'Wheel'. [Wheel]
+line 534: Could not resolve reference to Feature named 'diameter'. [diameter]
+line 552: Could not resolve reference to Metaclass named 'mop'. [mop]
+line 552: Could not resolve reference to Feature named 'mass'. [mass]
+line 552: Could not resolve reference to Feature named 'cargoMass'. [cargoMass]
+line 578: Could not resolve reference to Type named 'FuelTank'. [FuelTank]
+line 580: Could not resolve reference to Feature named 'fuel'. [fuel]
+line 581: Could not resolve reference to Feature named 'fuelMass'. [fuelMass]
+line 583: Could not resolve reference to Feature named 'fuelMassMax'. [fuelMassMax]
+line 552: Could not resolve reference to Feature named 'fuel'. [fuel]
+line 552: Could not resolve reference to Feature named 'fuelMass'. [fuelMass]
+line 553: Could not resolve reference to Feature named 'dryMass'. [dryMass]
+line 553: Could not resolve reference to Type named 'sum'. [sum]
+line 554: Could not resolve reference to Feature named 'kg'. [kg]
+line 585: Could not resolve reference to Type named 'AxleAssembly'. [AxleAssembly]
+line 592: Could not resolve reference to Type named 'AxleAssembly'. [AxleAssembly]
+line 596: Could not resolve reference to Feature named 'providePower'. [providePower]
+line 596: Could not resolve reference to Feature named 'distributeTorque'. [distributeTorque]
+line 555: Could not resolve reference to Feature named 'engine'. [engine]
+line 555: Could not resolve reference to Feature named 'mass'. [mass]
+line 555: Could not resolve reference to Feature named 'transmission'. [transmission]
+line 555: Could not resolve reference to Feature named 'mass'. [mass]
+line 555: Could not resolve reference to Feature named 'driveshaft'. [driveshaft]
+line 555: Could not resolve reference to Feature named 'mass'. [mass]
+line 556: Could not resolve reference to Feature named 'distancePerVolume'. [distancePerVolume]
+line 557: Could not resolve reference to Type named 'FuelCmdPort'. [FuelCmdPort]
+line 557: Could not resolve reference to Feature named 'pwrCmdPort'. [pwrCmdPort]
+line 558: Could not resolve reference to Feature named 'pwrCmd'. [pwrCmd]
+line 560: Could not resolve reference to ConjugatedPortDefinition named 'SetSpeedPort'. [SetSpeedPort]
+line 561: Could not resolve reference to Feature named 'vehicleToRoadPort'. [vehicleToRoadPort]
+line 562: Could not resolve reference to Type named 'WheelToRoadPort'. [WheelToRoadPort]
+line 563: Could not resolve reference to Type named 'WheelToRoadPort'. [WheelToRoadPort]
+line 569: Could not resolve reference to Feature named 'vehicleStates'. [vehicleStates]
+line 573: Could not resolve reference to Feature named 'length'. [length]
+line 573: Could not resolve reference to Feature named 'mm'. [mm]
+line 574: Could not resolve reference to Feature named 'width'. [width]
+line 574: Could not resolve reference to Feature named 'mm'. [mm]
+line 575: Could not resolve reference to Feature named 'height'. [height]
+line 575: Could not resolve reference to Feature named 'mm'. [mm]
+line 579: Could not resolve reference to Feature named 'kg'. [kg]
+line 581: Could not resolve reference to Feature named 'kg'. [kg]
+line 583: Could not resolve reference to Feature named 'kg'. [kg]
+line 586: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 586: Could not resolve reference to Feature named 'kg'. [kg]
+line 587: Could not resolve reference to Type named 'ShaftPort_d'. [ShaftPort_d]
+line 588: Could not resolve reference to Type named 'FrontAxle'. [FrontAxle]
+line 589: Could not resolve reference to Type named 'Wheel'. [Wheel]
+line 593: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 593: Could not resolve reference to Feature named 'kg'. [kg]
+line 594: Could not resolve reference to Type named 'Real'. [Real]
+line 595: Could not resolve reference to Type named 'ShaftPort_d'. [ShaftPort_d]
+line 597: Could not resolve reference to Type named 'Wheel'. [Wheel]
+line 598: Could not resolve reference to Feature named 'diameter'. [diameter]
+line 599: Could not resolve reference to Type named 'WheelToRoadPort'. [WheelToRoadPort]
+line 600: Could not resolve reference to Feature named 'lugNutCompositePort'. [lugNutCompositePort]
+line 601: Could not resolve reference to Feature named 'lugNutPort'. [lugNutPort]
+line 604: Could not resolve reference to Type named 'Wheel'. [Wheel]
+line 605: Could not resolve reference to Feature named 'diameter'. [diameter]
+line 606: Could not resolve reference to Type named 'WheelToRoadPort'. [WheelToRoadPort]
+line 607: Could not resolve reference to Feature named 'lugNutCompositePort'. [lugNutCompositePort]
+line 608: Could not resolve reference to Feature named 'lugNutPort'. [lugNutPort]
+line 611: Could not resolve reference to Type named 'Differential'. [Differential]
+line 612: Could not resolve reference to Type named 'ShaftPort_d'. [ShaftPort_d]
+line 613: Could not resolve reference to Type named 'DiffPort'. [DiffPort]
+line 614: Could not resolve reference to Type named 'DiffPort'. [DiffPort]
+line 617: Could not resolve reference to Type named 'HalfAxle'. [HalfAxle]
+line 618: Could not resolve reference to Type named 'AxlePort'. [AxlePort]
+line 619: Could not resolve reference to Feature named 'shankCompositePort'. [shankCompositePort]
+line 620: Could not resolve reference to Feature named 'shankPort'. [shankPort]
+line 623: Could not resolve reference to Type named 'HalfAxle'. [HalfAxle]
+line 624: Could not resolve reference to Type named 'AxlePort'. [AxlePort]
+line 625: Could not resolve reference to Feature named 'shankCompositePort'. [shankCompositePort]
+line 626: Could not resolve reference to Feature named 'shankPort'. [shankPort]
+line 635: Could not resolve reference to Type named 'WheelHubInterface'. [WheelHubInterface]
+line 48: Could not resolve reference to Feature named 'W'. [W]
+line 19: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 19: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 20: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 20: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 21: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 21: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 22: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 22: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 23: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 23: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 24: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 24: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 25: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 25: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 26: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 26: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 27: Could not resolve reference to Element named 'Time'. [Time]
+line 27: Could not resolve reference to Element named 'Time'. [Time]
+line 108: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 108: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 109: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 109: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 112: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 112: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 140: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 140: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 143: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 143: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 188: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 188: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 193: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 193: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 216: Could not resolve reference to Element named 'Parts'. [Parts]
+line 216: Could not resolve reference to Element named 'Parts'. [Parts]
+line 218: Could not resolve reference to Element named 'Parts'. [Parts]
+line 218: Could not resolve reference to Element named 'Parts'. [Parts]
+line 288: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 288: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 291: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 291: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 377: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 377: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 388: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 388: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 389: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 389: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 416: Could not resolve reference to Element named 'MeasurementReferences'. [MeasurementReferences]
+line 416: Could not resolve reference to Element named 'MeasurementReferences'. [MeasurementReferences]
+line 417: Could not resolve reference to Element named 'SIPrefixes'. [SIPrefixes]
+line 417: Could not resolve reference to Element named 'SIPrefixes'. [SIPrefixes]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 422: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 425: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 425: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 441: Could not resolve reference to Element named 'SI'. [SI]
+line 441: Could not resolve reference to Element named 'SI'. [SI]
+line 441: Could not resolve reference to Element named 'SI'. [SI]
+line 463: Could not resolve reference to Element named 'Metaobjects'. [Metaobjects]
+line 463: Could not resolve reference to Element named 'Metaobjects'. [Metaobjects]
+line 470: Could not resolve reference to Element named 'SysML'. [SysML]
+line 470: Could not resolve reference to Element named 'SysML'. [SysML]
+line 514: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 514: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 515: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 515: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 516: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 516: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 517: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 517: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 525: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 525: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 530: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 530: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 546: Could not resolve reference to Element named 'ShapeItems'. [ShapeItems]
+line 546: Could not resolve reference to Element named 'ShapeItems'. [ShapeItems]
+line 547: Could not resolve reference to Element named 'ParametersOfInterestMetadata'. [ParametersOfInterestMetadata]
+line 547: Could not resolve reference to Element named 'ParametersOfInterestMetadata'. [ParametersOfInterestMetadata]
+line 565: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 565: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 566: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 566: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 567: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 567: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 568: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 568: Could not resolve reference to Element named 'ActionTree'. [ActionTree]
+line 586: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 586: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 593: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 593: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 51: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition initial then off;]
+line 51: A Feature must be typed by at least one type. [transition initial then off;]
+line 53: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 53: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 53: Could not find implicit redefinition 'TransitionPerformances::TransitionPerformance::guard' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 53: Could not find implicit redefinition 'Actions::TransitionAction::effect' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 53: A Feature must be typed by at least one type. [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 56: Could not find operator expression type 'ControlFunctions::'and'' [ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed]
+line 56: TransitionFeature of kind guard must be a boolean expression. [ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed]
+line 56: A Feature must be typed by at least one type. [ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed]
+line 56: Could not find operator expression type 'BaseFunctions::'=='' [ignitionCmd.ignitionOnOff==IgnitionOnOff::on]
+line 56: A Feature must be typed by at least one type. [ignitionCmd.ignitionOnOff==IgnitionOnOff::on]
+line 56: Could not find operator expression type 'ControlFunctions::'.'' [ignitionCmd.ignitionOnOff]
+line 56: A Feature must be typed by at least one type. [ignitionCmd.ignitionOnOff]
+line 60: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;]
+line 60: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;]
+line 60: A Feature must be typed by at least one type. [transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;]
+line 65: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 65: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 65: Could not find implicit redefinition 'Actions::TransitionAction::effect' [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 65: A Feature must be typed by at least one type. [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 82: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition initial then normal;]
+line 82: A Feature must be typed by at least one type. [transition initial then normal;]
+line 84: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition normal_To_maintenance
+                            first normal
+                            accept at maintenanceTime
+                            then maintenance;]
+line 84: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition normal_To_maintenance
+                            first normal
+                            accept at maintenanceTime
+                            then maintenance;]
+line 84: A Feature must be typed by at least one type. [transition normal_To_maintenance
+                            first normal
+                            accept at maintenanceTime
+                            then maintenance;]
+line 89: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition normal_To_degraded
+                            first normal
+                            accept when senseTemperature.temp > Tmax 
+                            do send OverTemp() to controller
+                            then degraded;]
+line 89: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition normal_To_degraded
+                            first normal
+                            accept when senseTemperature.temp > Tmax 
+                            do send OverTemp() to controller
+                            then degraded;]
+line 89: Could not find implicit redefinition 'Actions::TransitionAction::effect' [transition normal_To_degraded
+                            first normal
+                            accept when senseTemperature.temp > Tmax 
+                            do send OverTemp() to controller
+                            then degraded;]
+line 89: A Feature must be typed by at least one type. [transition normal_To_degraded
+                            first normal
+                            accept when senseTemperature.temp > Tmax 
+                            do send OverTemp() to controller
+                            then degraded;]
+line 91: Could not find operator expression type 'DataFunctions::'>'' [senseTemperature.temp > Tmax]
+line 91: A Feature must be typed by at least one type. [senseTemperature.temp > Tmax]
+line 91: Could not find operator expression type 'ControlFunctions::'.'' [senseTemperature.temp]
+line 91: A Feature must be typed by at least one type. [senseTemperature.temp]
+line 95: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition maintenance_To_normal
+                            first maintenance
+                            accept ReturnToNormal
+                            then normal;]
+line 95: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition maintenance_To_normal
+                            first maintenance
+                            accept ReturnToNormal
+                            then normal;]
+line 95: A Feature must be typed by at least one type. [transition maintenance_To_normal
+                            first maintenance
+                            accept ReturnToNormal
+                            then normal;]
+line 100: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition degraded_To_normal
+                            first degraded
+                            accept ReturnToNormal
+                            then normal;]
+line 100: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition degraded_To_normal
+                            first degraded
+                            accept ReturnToNormal
+                            then normal;]
+line 100: A Feature must be typed by at least one type. [transition degraded_To_normal
+                            first degraded
+                            accept ReturnToNormal
+                            then normal;]
+line 166: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition initial then off;]
+line 166: A Feature must be typed by at least one type. [transition initial then off;]
+line 167: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition 'off-on'
+                            first off
+                            accept StartSignal
+                            then on;]
+line 167: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition 'off-on'
+                            first off
+                            accept StartSignal
+                            then on;]
+line 167: A Feature must be typed by at least one type. [transition 'off-on'
+                            first off
+                            accept StartSignal
+                            then on;]
+line 171: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition 'on-off'
+                            first on
+                            accept OffSignal
+                            then off;]
+line 171: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition 'on-off'
+                            first on
+                            accept OffSignal
+                            then off;]
+line 171: A Feature must be typed by at least one type. [transition 'on-off'
+                            first on
+                            accept OffSignal
+                            then off;]
+line 318: Could not find implicit item flow end redefinition 'Transfers::Transfer::source::sourceOutput' [p1.torque]
+line 318: Could not find implicit item flow end redefinition 'Transfers::Transfer::target::targetInput' [p2.torque]
+line 323: Could not find implicit item flow end redefinition 'Transfers::Transfer::source::sourceOutput' [fuelOutPort.fuel]
+line 323: Could not find implicit item flow end redefinition 'Transfers::Transfer::target::targetInput' [fuelInPort.fuel]
+line 426: Could not find library type 'Quantities::ScalarQuantityValue' [enum = 60 [mm];]
+line 427: Could not find library type 'Quantities::ScalarQuantityValue' [enum = 80 [mm];]
+line 428: Could not find library type 'Quantities::ScalarQuantityValue' [enum = 100 [mm];]
+line 434: Could not find operator expression type 'DataFunctions::'/'' [distance / volume]
+line 434: A Feature must be typed by at least one type. [distance / volume]
+line 435: Could not find operator expression type 'DataFunctions::'/'' [time / distance]
+line 435: A Feature must be typed by at least one type. [time / distance]
+line 436: Could not find operator expression type 'DataFunctions::'/'' [volume / distance]
+line 436: A Feature must be typed by at least one type. [volume / distance]
+line 437: Could not find operator expression type 'DataFunctions::'/'' [volume / time]
+line 437: A Feature must be typed by at least one type. [volume / time]
+line 440: Could not find operator expression type 'DataFunctions::'/'' [km / L]
+line 440: A Feature must be typed by at least one type. [km / L]
+line 441: Could not find operator expression type 'DataFunctions::'/'' [1 / SI::min]
+line 441: A Feature must be typed by at least one type. [1 / SI::min]
+line 442: Could not find operator expression type 'DataFunctions::'*'' [kilo * W]
+line 442: A Feature must be typed by at least one type. [kilo * W]
+line 470: Could not find operator expression type 'BaseFunctions::'meta'' [failureModes meta SysML::StateUsage]
+line 470: A Feature must be typed by at least one type. [failureModes meta SysML::StateUsage]
+line 477: Could not find operator expression type 'BaseFunctions::','' [(m, m, m)]
+line 477: A Feature must be typed by at least one type. [(m, m, m)]
+line 477: Could not find operator expression type 'BaseFunctions::','' [m, m]
+line 477: A Feature must be typed by at least one type. [m, m]
+line 478: Could not find operator expression type 'DataFunctions::'/'' [spatialCF/s]
+line 478: A Feature must be typed by at least one type. [spatialCF/s]
+line 479: Could not find operator expression type 'DataFunctions::'/'' [velocityCF/s]
+line 479: A Feature must be typed by at least one type. [velocityCF/s]
+line 514: Could not find operator expression type 'DataFunctions::'+'' [dryMass+cargoMass+fuelTank.fuel.fuelMass]
+line 514: A Feature must be typed by at least one type. [dryMass+cargoMass+fuelTank.fuel.fuelMass]
+line 514: Could not find operator expression type 'DataFunctions::'+'' [dryMass+cargoMass]
+line 514: A Feature must be typed by at least one type. [dryMass+cargoMass]
+line 514: Could not find operator expression type 'ControlFunctions::'.'' [fuelTank.fuel.fuelMass]
+line 514: A Feature must be typed by at least one type. [fuelTank.fuel.fuelMass]
+line 552: Could not find operator expression type 'DataFunctions::'+'' [dryMass+cargoMass+fuelTank.fuel.fuelMass]
+line 552: A Feature must be typed by at least one type. [dryMass+cargoMass+fuelTank.fuel.fuelMass]
+line 552: Could not find operator expression type 'DataFunctions::'+'' [dryMass+cargoMass]
+line 552: A Feature must be typed by at least one type. [dryMass+cargoMass]
+line 552: Could not find operator expression type 'ControlFunctions::'.'' [fuelTank.fuel.fuelMass]
+line 552: A Feature must be typed by at least one type. [fuelTank.fuel.fuelMass]
+line 555: Could not find operator expression type 'BaseFunctions::','' [(fuelTank.mass,frontAxleAssembly.mass,rearAxleAssembly.mass,engine.mass,transmission.mass,driveshaft.mass)]
+line 555: A Feature must be typed by at least one type. [(fuelTank.mass,frontAxleAssembly.mass,rearAxleAssembly.mass,engine.mass,transmission.mass,driveshaft.mass)]
+line 555: Could not find operator expression type 'ControlFunctions::'.'' [fuelTank.mass]
+line 555: A Feature must be typed by at least one type. [fuelTank.mass]
+line 555: Could not find operator expression type 'BaseFunctions::','' [frontAxleAssembly.mass,rearAxleAssembly.mass,engine.mass,transmission.mass,driveshaft.mass]
+line 555: A Feature must be typed by at least one type. [frontAxleAssembly.mass,rearAxleAssembly.mass,engine.mass,transmission.mass,driveshaft.mass]
+line 555: Could not find operator expression type 'ControlFunctions::'.'' [frontAxleAssembly.mass]
+line 555: A Feature must be typed by at least one type. [frontAxleAssembly.mass]
+line 555: Could not find operator expression type 'BaseFunctions::','' [rearAxleAssembly.mass,engine.mass,transmission.mass,driveshaft.mass]
+line 555: A Feature must be typed by at least one type. [rearAxleAssembly.mass,engine.mass,transmission.mass,driveshaft.mass]
+line 555: Could not find operator expression type 'ControlFunctions::'.'' [rearAxleAssembly.mass]
+line 555: A Feature must be typed by at least one type. [rearAxleAssembly.mass]
+line 555: Could not find operator expression type 'BaseFunctions::','' [engine.mass,transmission.mass,driveshaft.mass]
+line 555: A Feature must be typed by at least one type. [engine.mass,transmission.mass,driveshaft.mass]
+line 555: Could not find operator expression type 'ControlFunctions::'.'' [engine.mass]
+line 555: A Feature must be typed by at least one type. [engine.mass]
+line 555: Could not find operator expression type 'BaseFunctions::','' [transmission.mass,driveshaft.mass]
+line 555: A Feature must be typed by at least one type. [transmission.mass,driveshaft.mass]
+line 555: Could not find operator expression type 'ControlFunctions::'.'' [transmission.mass]
+line 555: A Feature must be typed by at least one type. [transmission.mass]
+line 555: Could not find operator expression type 'ControlFunctions::'.'' [driveshaft.mass]
+line 555: A Feature must be typed by at least one type. [driveshaft.mass]
+line 48: Could not find operator expression type 'DataFunctions::'<='' [electricalPower<=500[W]]
+line 194: Could not find operator expression type 'DataFunctions::'<='' [fuel.fuelMass<=fuelMassMax]
+line 194: Could not find operator expression type 'ControlFunctions::'.'' [fuel.fuelMass]
+line 330: Could not find operator expression type 'BaseFunctions::'=='' [lugNutPort.threadDia == shankPort.threadDia]
+line 330: Could not find operator expression type 'ControlFunctions::'.'' [lugNutPort.threadDia]
+line 330: Could not find operator expression type 'ControlFunctions::'.'' [shankPort.threadDia]
+line 390: Could not find operator expression type 'DataFunctions::'<='' [massActual<=massRequired]
+line 396: Could not find operator expression type 'DataFunctions::'>='' [reliabilityActual>=reliabilityRequired]
+line 410: Could not find operator expression type 'DataFunctions::'>='' [actualFuelEconomy >= requiredFuelEconomy]
+line 519: Cannot override a non-default feature value. [=75[kg]]
+line 579: Cannot override a non-default feature value. [=75[kg]]
+line 2: An Import must have explicit visibility. [import Definitions::*;]
+line 3: An Import must have explicit visibility. [import ISQ::*;]
+line 5: An Import must have explicit visibility. [import PartDefinitions::*;]
+line 6: An Import must have explicit visibility. [import PortDefinitions::*;]
+line 7: An Import must have explicit visibility. [import ItemDefinitions::*;]
+line 8: An Import must have explicit visibility. [import SignalDefinitions::*;]
+line 9: An Import must have explicit visibility. [import InterfaceDefinitions::*;]
+line 10: An Import must have explicit visibility. [import ActionDefinitions::*;]
+line 11: An Import must have explicit visibility. [import StateDefinitions::*;]
+line 12: An Import must have explicit visibility. [import RequirementDefinitions::*;]
+line 13: An Import must have explicit visibility. [import AttributeDefinitions::*;]
+line 14: An Import must have explicit visibility. [import IndividualDefinitions::*;]
+line 15: An Import must have explicit visibility. [import MetadataDefinitions::**;]
+line 16: An Import must have explicit visibility. [import KeyWord_MetadataDefinitions::*;]
+line 414: An Import must have explicit visibility. [import ScalarValues::*;]
+line 415: An Import must have explicit visibility. [import Quantities::*;]
+line 416: An Import must have explicit visibility. [import MeasurementReferences::DerivedUnit;]
+line 417: An Import must have explicit visibility. [import SIPrefixes::kilo;]
+line 419: An Import must have explicit visibility. [import NumericalFunctions::*;]
+line 420: An Import must have explicit visibility. [import SI::*;]
+line 421: An Import must have explicit visibility. [import USCustomaryUnits::*;]
+line 456: An Import must have explicit visibility. [import AnalysisTooling::*;]
+line 463: An Import must have explicit visibility. [import Metaobjects::SemanticMetadata;]
+line 498: An Import must have explicit visibility. [import VehicleLogicalConfiguration::PartsTree::*;]
+line 499: An Import must have explicit visibility. [import VehicleConfigurations::VehicleConfiguration_b::PartsTree::**;]
+line 546: An Import must have explicit visibility. [import ShapeItems::Box;]
+line 547: An Import must have explicit visibility. [import ParametersOfInterestMetadata::mop;]
+line 548: An Import must have explicit visibility. [import ModelingMetadata::*;]
+line 55: A Feature must be typed by at least one type. [ignitionCmdPort]
+line 56: A Feature must be typed by at least one type. [ignitionCmd]
+line 56: A Feature must be typed by at least one type. [IgnitionOnOff::on]
+line 56: A Feature must be typed by at least one type. [brakePedalDepressed]
+line 56: A Feature must be typed by at least one type. [brakePedalDepressed]
+line 57: A Feature must be typed by at least one type. [controller]
+line 68: A Feature must be typed by at least one type. [controller]
+line 86: A Feature must be typed by at least one type. [at maintenanceTime]
+line 86: An at expression must be a TimeInstantValue. [at maintenanceTime]
+line 86: A Feature must be typed by at least one type. [maintenanceTime]
+line 91: A Feature must be typed by at least one type. [when senseTemperature.temp > Tmax]
+line 91: A when expression must be Boolean. [when senseTemperature.temp > Tmax]
+line 91: A Feature must be typed by at least one type. [senseTemperature.temp > Tmax]
+line 91: A Feature must be typed by at least one type. [senseTemperature]
+line 91: A Feature must be typed by at least one type. [Tmax]
+line 92: A Feature must be typed by at least one type. [controller]
+line 253: A Feature must be typed by at least one type. [*]
+line 256: A Feature must be typed by at least one type. [*]
+line 275: A Feature must be typed by at least one type. [*]
+line 335: A Feature must be typed by at least one type. [5]
+line 356: A Feature must be typed by at least one type. [2]
+line 372: A Feature must be typed by at least one type. [2]
+line 426: A Feature must be typed by at least one type. [60 [mm]]
+line 426: A Feature must be typed by at least one type. [60]
+line 426: A Feature must be typed by at least one type. [mm]
+line 427: A Feature must be typed by at least one type. [80 [mm]]
+line 427: A Feature must be typed by at least one type. [80]
+line 427: A Feature must be typed by at least one type. [mm]
+line 428: A Feature must be typed by at least one type. [100 [mm]]
+line 428: A Feature must be typed by at least one type. [100]
+line 428: A Feature must be typed by at least one type. [mm]
+line 430: A Feature must be typed by at least one type. [80 [mm]]
+line 430: A Feature must be typed by at least one type. [80]
+line 430: A Feature must be typed by at least one type. [mm]
+line 434: A Feature must be typed by at least one type. [distance]
+line 434: A Feature must be typed by at least one type. [volume]
+line 435: A Feature must be typed by at least one type. [time]
+line 435: A Feature must be typed by at least one type. [distance]
+line 436: A Feature must be typed by at least one type. [volume]
+line 436: A Feature must be typed by at least one type. [distance]
+line 437: A Feature must be typed by at least one type. [volume]
+line 437: A Feature must be typed by at least one type. [time]
+line 440: A Feature must be typed by at least one type. [km]
+line 440: A Feature must be typed by at least one type. [L]
+line 441: A Feature must be typed by at least one type. [1]
+line 441: A Feature must be typed by at least one type. [SI::min]
+line 442: A Feature must be typed by at least one type. [kilo]
+line 442: A Feature must be typed by at least one type. [W]
+line 466: A Feature must be typed by at least one type. [*]
+line 470: A Feature must be typed by at least one type. [failureModes]
+line 477: A Feature must be typed by at least one type. [1]
+line 477: A Feature must be typed by at least one type. [m]
+line 477: A Feature must be typed by at least one type. [m]
+line 477: A Feature must be typed by at least one type. [m]
+line 478: A Feature must be typed by at least one type. [1]
+line 478: A Feature must be typed by at least one type. [spatialCF]
+line 478: A Feature must be typed by at least one type. [s]
+line 479: A Feature must be typed by at least one type. [1]
+line 479: A Feature must be typed by at least one type. [velocityCF]
+line 479: A Feature must be typed by at least one type. [s]
+line 514: A Feature must be typed by at least one type. [dryMass]
+line 514: A Feature must be typed by at least one type. [cargoMass]
+line 514: A Feature must be typed by at least one type. [fuelTank]
+line 515: A Feature must be typed by at least one type. [sum]
+line 515: A Feature must be typed by at least one type. [partMasses]
+line 516: A Feature must be typed by at least one type. [0 [kg]]
+line 516: A Feature must be typed by at least one type. [0]
+line 516: A Feature must be typed by at least one type. [kg]
+line 517: A Feature must be typed by at least one type. [*]
+line 519: A Feature must be typed by at least one type. [75[kg]]
+line 519: A Feature must be typed by at least one type. [75]
+line 519: A Feature must be typed by at least one type. [kg]
+line 521: A Feature must be typed by at least one type. [50[kg]]
+line 521: A Feature must be typed by at least one type. [50]
+line 521: A Feature must be typed by at least one type. [kg]
+line 525: A Feature must be typed by at least one type. [800[kg]]
+line 525: A Feature must be typed by at least one type. [800]
+line 525: A Feature must be typed by at least one type. [kg]
+line 527: A Feature must be typed by at least one type. [2]
+line 530: A Feature must be typed by at least one type. [875[kg]]
+line 530: A Feature must be typed by at least one type. [875]
+line 530: A Feature must be typed by at least one type. [kg]
+line 531: A Feature must be typed by at least one type. [0.6]
+line 533: A Feature must be typed by at least one type. [2]
+line 552: A Feature must be typed by at least one type. [dryMass]
+line 552: A Feature must be typed by at least one type. [cargoMass]
+line 552: A Feature must be typed by at least one type. [fuelTank]
+line 553: A Feature must be typed by at least one type. [sum]
+line 553: A Feature must be typed by at least one type. [partMasses]
+line 554: A Feature must be typed by at least one type. [0 [kg]]
+line 554: A Feature must be typed by at least one type. [0]
+line 554: A Feature must be typed by at least one type. [kg]
+line 555: A Feature must be typed by at least one type. [fuelTank]
+line 555: A Feature must be typed by at least one type. [frontAxleAssembly]
+line 555: A Feature must be typed by at least one type. [rearAxleAssembly]
+line 555: A Feature must be typed by at least one type. [engine]
+line 555: A Feature must be typed by at least one type. [transmission]
+line 555: A Feature must be typed by at least one type. [driveshaft]
+line 572: A Feature must be typed by at least one type. [1]
+line 573: A Feature must be typed by at least one type. [4800 [mm]]
+line 573: A Feature must be typed by at least one type. [4800]
+line 573: A Feature must be typed by at least one type. [mm]
+line 574: A Feature must be typed by at least one type. [1840 [mm]]
+line 574: A Feature must be typed by at least one type. [1840]
+line 574: A Feature must be typed by at least one type. [mm]
+line 575: A Feature must be typed by at least one type. [1350 [mm]]
+line 575: A Feature must be typed by at least one type. [1350]
+line 575: A Feature must be typed by at least one type. [mm]
+line 579: A Feature must be typed by at least one type. [75[kg]]
+line 579: A Feature must be typed by at least one type. [75]
+line 579: A Feature must be typed by at least one type. [kg]
+line 581: A Feature must be typed by at least one type. [60[kg]]
+line 581: A Feature must be typed by at least one type. [60]
+line 581: A Feature must be typed by at least one type. [kg]
+line 583: A Feature must be typed by at least one type. [60 [kg]]
+line 583: A Feature must be typed by at least one type. [60]
+line 583: A Feature must be typed by at least one type. [kg]
+line 586: A Feature must be typed by at least one type. [800[kg]]
+line 586: A Feature must be typed by at least one type. [800]
+line 586: A Feature must be typed by at least one type. [kg]
+line 589: A Feature must be typed by at least one type. [2]
+line 593: A Feature must be typed by at least one type. [875[kg]]
+line 593: A Feature must be typed by at least one type. [875]
+line 593: A Feature must be typed by at least one type. [kg]
+line 594: A Feature must be typed by at least one type. [0.6]
+line 601: A Feature must be typed by at least one type. [5]
+line 608: A Feature must be typed by at least one type. [5]
+line 620: A Feature must be typed by at least one type. [5]
+line 626: A Feature must be typed by at least one type. [5]
+line 636: A Feature must be typed by at least one type. [1]
+line 19: A Feature must be typed by at least one type. [ISQ::mass]
+line 20: A Feature must be typed by at least one type. [ISQ::mass]
+line 21: A Feature must be typed by at least one type. [ISQ::mass]
+line 22: A Feature must be typed by at least one type. [ISQ::length]
+line 23: A Feature must be typed by at least one type. [ISQ::speed]
+line 24: A Feature must be typed by at least one type. [ISQ::acceleration]
+line 25: A Feature must be typed by at least one type. [ISQ::power]
+line 26: A Feature must be typed by at least one type. [ISQ::temperature]
+line 27: A Feature must be typed by at least one type. [Time::DateTime]
+line 28: A Feature must be typed by at least one type. [Boolean]
+line 32: A Feature must be typed by at least one type. [perform action providePower;]
+line 33: A Feature must be typed by at least one type. [perform action provideBraking;]
+line 34: A Feature must be typed by at least one type. [perform action controlDirection;]
+line 35: A Feature must be typed by at least one type. [perform action performSelfTest;]
+line 36: A Feature must be typed by at least one type. [perform action applyParkingBrake;]
+line 37: A Feature must be typed by at least one type. [perform action senseTemperature;]
+line 38: A Feature must be typed by at least one type. [exhibit state vehicleStates parallel {
+                    ref controller : VehicleController;
+                    state operatingStates {
+                        entry action initial;
+                        state off;                    
+                        state starting;                    
+                        state on {
+                            entry performSelfTest;
+                            do providePower;
+                            exit applyParkingBrake;
+                            constraint {electricalPower<=500[W]}
+                        }
+
+                        transition initial then off;
+
+                        transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;
+                        
+                        transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;
+                        
+                        transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;
+                    }
+
+                    state healthStates {
+                        entry action initial;
+                        do senseTemperature{
+                            out temp;
+                        }
+
+                        state normal;
+                        state maintenance;
+                        state degraded;                    
+
+                        transition initial then normal;
+
+                        transition normal_To_maintenance
+                            first normal
+                            accept at maintenanceTime
+                            then maintenance;
+
+                        transition normal_To_degraded
+                            first normal
+                            accept when senseTemperature.temp > Tmax 
+                            do send OverTemp() to controller
+                            then degraded;
+
+                        transition maintenance_To_normal
+                            first maintenance
+                            accept ReturnToNormal
+                            then normal;
+
+                        transition degraded_To_normal
+                            first degraded
+                            accept ReturnToNormal
+                            then normal;
+                    }
+                }]
+line 40: A Feature must be typed by at least one type. [state operatingStates {
+                        entry action initial;
+                        state off;                    
+                        state starting;                    
+                        state on {
+                            entry performSelfTest;
+                            do providePower;
+                            exit applyParkingBrake;
+                            constraint {electricalPower<=500[W]}
+                        }
+
+                        transition initial then off;
+
+                        transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;
+                        
+                        transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;
+                        
+                        transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;
+                    }]
+line 41: A Feature must be typed by at least one type. [action initial;]
+line 42: A Feature must be typed by at least one type. [state off;]
+line 43: A Feature must be typed by at least one type. [state starting;]
+line 44: A Feature must be typed by at least one type. [state on {
+                            entry performSelfTest;
+                            do providePower;
+                            exit applyParkingBrake;
+                            constraint {electricalPower<=500[W]}
+                        }]
+line 45: A Feature must be typed by at least one type. [performSelfTest]
+line 46: A Feature must be typed by at least one type. [providePower]
+line 47: A Feature must be typed by at least one type. [applyParkingBrake]
+line 48: A Feature must be typed by at least one type. [constraint {electricalPower<=500[W]}]
+line 48: ConstraintUsages must be typed by exactly one Predicate. [constraint {electricalPower<=500[W]}]
+line 1: A Feature must be typed by at least one type. []
+line 51: A Feature must be typed by at least one type. [off]
+line 51: A Feature must be typed by at least one type. [off]
+line 51: A Feature must be typed by at least one type. [off]
+line 1: A Feature must be typed by at least one type. []
+line 55: A Feature must be typed by at least one type. [ignitionCmd:IgnitionCmd via ignitionCmdPort]
+line 55: A Feature must be typed by at least one type. [ignitionCmdPort]
+line 57: A Feature must be typed by at least one type. [send StartSignal() to controller]
+line 57: A Feature must be typed by at least one type. [StartSignal()]
+line 57: A Feature must be typed by at least one type. [send StartSignal() to controller]
+line 57: A Feature must be typed by at least one type. [controller]
+line 58: A Feature must be typed by at least one type. [starting]
+line 58: A Feature must be typed by at least one type. [starting]
+line 58: A Feature must be typed by at least one type. [starting]
+line 1: A Feature must be typed by at least one type. []
+line 62: A Feature must be typed by at least one type. [VehicleOnSignal]
+line 62: A Feature must be typed by at least one type. [VehicleOnSignal]
+line 63: A Feature must be typed by at least one type. [on]
+line 63: A Feature must be typed by at least one type. [on]
+line 63: A Feature must be typed by at least one type. [on]
+line 1: A Feature must be typed by at least one type. []
+line 67: A Feature must be typed by at least one type. [VehicleOffSignal]
+line 67: A Feature must be typed by at least one type. [VehicleOffSignal]
+line 68: A Feature must be typed by at least one type. [send OffSignal() to controller]
+line 68: A Feature must be typed by at least one type. [OffSignal()]
+line 68: A Feature must be typed by at least one type. [send OffSignal() to controller]
+line 68: A Feature must be typed by at least one type. [controller]
+line 69: A Feature must be typed by at least one type. [off]
+line 69: A Feature must be typed by at least one type. [off]
+line 69: A Feature must be typed by at least one type. [off]
+line 72: A Feature must be typed by at least one type. [state healthStates {
+                        entry action initial;
+                        do senseTemperature{
+                            out temp;
+                        }
+
+                        state normal;
+                        state maintenance;
+                        state degraded;                    
+
+                        transition initial then normal;
+
+                        transition normal_To_maintenance
+                            first normal
+                            accept at maintenanceTime
+                            then maintenance;
+
+                        transition normal_To_degraded
+                            first normal
+                            accept when senseTemperature.temp > Tmax 
+                            do send OverTemp() to controller
+                            then degraded;
+
+                        transition maintenance_To_normal
+        
+[Report shortened]
+Following messages have been reported during conversion: 
+[Warning] Unable to resolve name 'Real' for reference 'superclassifier' on element '[Subclassification] SimpleVehicleModel::Definitions::SignalDefinitions::SetSpeed::<Subclassification>'
+[Warning] Unable to resolve name 'VehicleLogical' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleLogicalConfiguration::PartsTree::vehicleLogical::<FeatureTyping>'
+[Warning] Unable to resolve name 'Boolean' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::PartDefinitions::Vehicle::brakePedalDepressed::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::PartDefinitions::Engine::fuelEfficiency::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::PartDefinitions::Engine::cost::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::PartDefinitions::Transmission::gearRatio::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::PartDefinitions::Road::incline::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::PartDefinitions::Road::friction::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::ItemDefinitions::PwrCmd::throttleLevel::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::RequirementDefinitions::ReliabilityRequirement::reliabilityRequired::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::RequirementDefinitions::ReliabilityRequirement::reliabilityActual::<FeatureTyping>'
+[Warning] Unable to resolve name 'Boolean' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::MetadataDefinitions::Safety::isMandatory::<FeatureTyping>'
+[Warning] Unable to resolve name 'Cartesian3dSpatialCoordinateFrame' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::GenericContext::Context::spatialCF::<FeatureTyping>'
+[Warning] Unable to resolve name 'Cartesian3dVelocityCoordinateFrame' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::GenericContext::Context::velocityCF::<FeatureTyping>'
+[Warning] Unable to resolve name 'Cartesian3dAccelerationCoordinateFrame' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::Definitions::GenericContext::Context::accelarationCF::<FeatureTyping>'
+[Warning] Unable to resolve name 'TorqueGenerator' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleLogicalConfiguration::PartsTree::vehicleLogical::torqueGenerator::<FeatureTyping>'
+[Warning] Unable to resolve name 'ElectricalGenerator' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleLogicalConfiguration::PartsTree::vehicleLogical::electricalGenerator::<FeatureTyping>'
+[Warning] Unable to resolve name 'SteeringSubsystem' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleLogicalConfiguration::PartsTree::vehicleLogical::steeringSystem::<FeatureTyping>'
+[Warning] Unable to resolve name 'BrakingSubsystem' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleLogicalConfiguration::PartsTree::vehicleLogical::brakingSubsystem::<FeatureTyping>'
+[Warning] Unable to resolve name 'Vehicle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::<FeatureTyping>'
+[Warning] Unable to resolve name 'Vehicle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureTyping>'
+[Warning] Unable to resolve name 'mRefs' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::Definitions::GenericContext::Context::spatialCF::<FeatureMembership>::<ReferenceUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'engine' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'engine' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'Vehicle::mass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::mass::<Redefinition>'
+[Warning] Unable to resolve name 'Vehicle::dryMass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::dryMass::<Redefinition>'
+[Warning] Unable to resolve name 'Vehicle::cargoMass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::<FeatureMembership>::<AttributeUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'FuelTank' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::fuelTank::<FeatureTyping>'
+[Warning] Unable to resolve name 'AxleAssembly' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::frontAxleAssembly::<FeatureTyping>'
+[Warning] Unable to resolve name 'AxleAssembly' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::rearAxleAssembly::<FeatureTyping>'
+[Warning] Unable to resolve name 'dryMass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::dryMass::<Redefinition>'
+[Warning] Unable to resolve name 'cargoMass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<AttributeUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'distancePerVolume' for reference 'subsettedFeature' on element '[Subsetting] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::avgFuelEconomy::<Subsetting>'
+[Warning] Unable to resolve name 'FuelCmdPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelCmdPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'pwrCmdPort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelCmdPort::<Redefinition>'
+[Warning] Unable to resolve name 'SetSpeedPort' for reference 'conjugatedPortDefinition' on element '[ConjugatedPortTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::setSpeedPort::<ConjugatedPortTyping>'
+[Warning] Unable to resolve name 'vehicleToRoadPort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::vehicleToRoadPort::<Redefinition>'
+[Warning] Unable to resolve name 'ActionTree::providePower' for reference 'referencedFeature' on element '[ReferenceSubsetting] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<ReferenceSubsetting>'
+[Warning] Unable to resolve name 'providePower' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'ActionTree::performSelfTest' for reference 'referencedFeature' on element '[ReferenceSubsetting] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<ReferenceSubsetting>'
+[Warning] Unable to resolve name 'performSelfTest' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'ActionTree::applyParkingBrake' for reference 'referencedFeature' on element '[ReferenceSubsetting] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<ReferenceSubsetting>'
+[Warning] Unable to resolve name 'applyParkingBrake' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'ActionTree::senseTemperature' for reference 'referencedFeature' on element '[ReferenceSubsetting] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<ReferenceSubsetting>'
+[Warning] Unable to resolve name 'senseTemperature' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::<FeatureMembership>::<PerformActionUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'vehicleStates' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::vehicleStates::<Redefinition>'
+[Warning] Unable to resolve name 'FuelTank' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelTank::<FeatureTyping>'
+[Warning] Unable to resolve name 'AxleAssembly' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::frontAxleAssembly::<FeatureTyping>'
+[Warning] Unable to resolve name 'AxleAssembly' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::<FeatureTyping>'
+[Warning] Unable to resolve name 'engine' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'generateTorque' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'engine' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'alternator' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'generateElectricity' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleLogicalToPhysicalAllocation::vehicleLogicalToPhysicalAllocation::<FeatureMembership>::<AllocationUsage>::<FeatureMembership>::<AllocationUsage>::<EndFeatureMembership>::<ReferenceUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'sum' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::dryMass::<FeatureValue>::<InvocationExpression>::<FeatureTyping>'
+[Warning] Unable to resolve name 'fuel' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::fuelTank::<FeatureMembership>::<ItemUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'Axle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::frontAxleAssembly::frontAxle::<FeatureTyping>'
+[Warning] Unable to resolve name 'Wheel' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::frontAxleAssembly::frontWheels::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::rearAxleAssembly::driveTrainEfficiency::<FeatureTyping>'
+[Warning] Unable to resolve name 'Axle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::rearAxleAssembly::rearAxle::<FeatureTyping>'
+[Warning] Unable to resolve name 'Wheel' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::rearAxleAssembly::rearWheels::<FeatureTyping>'
+[Warning] Unable to resolve name 'sum' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::dryMass::<FeatureValue>::<InvocationExpression>::<FeatureTyping>'
+[Warning] Unable to resolve name 'pwrCmd' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelCmdPort::fuelCmd::<Redefinition>'
+[Warning] Unable to resolve name 'WheelToRoadPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::vehicleToRoadPort::wheelToRoadPort1::<FeatureTyping>'
+[Warning] Unable to resolve name 'WheelToRoadPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::vehicleToRoadPort::wheelToRoadPort2::<FeatureTyping>'
+[Warning] Unable to resolve name 'fuel' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelTank::<FeatureMembership>::<ItemUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'fuelMassMax' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelTank::<FeatureMembership>::<AttributeUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'ShaftPort_d' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::frontAxleAssembly::shaftPort_d::<FeatureTyping>'
+[Warning] Unable to resolve name 'FrontAxle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::frontAxleAssembly::frontAxle::<FeatureTyping>'
+[Warning] Unable to resolve name 'Wheel' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::frontAxleAssembly::frontWheels::<FeatureTyping>'
+[Warning] Unable to resolve name 'Real' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::driveTrainEfficiency::<FeatureTyping>'
+[Warning] Unable to resolve name 'ShaftPort_d' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::shaftPort_d::<FeatureTyping>'
+[Warning] Unable to resolve name 'Wheel' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel1::<FeatureTyping>'
+[Warning] Unable to resolve name 'Wheel' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel2::<FeatureTyping>'
+[Warning] Unable to resolve name 'Differential' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::differential::<FeatureTyping>'
+[Warning] Unable to resolve name 'WheelHubInterface' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::wheelToleftHalAxleInterface::<FeatureTyping>'
+[Warning] Unable to resolve name 'fuelMass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::fuelTank::<FeatureMembership>::<ItemUsage>::<FeatureMembership>::<AttributeUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'fuelMass' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::fuelTank::<FeatureMembership>::<ItemUsage>::<FeatureMembership>::<AttributeUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'providePower' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::<FeatureMembership>::<PerformActionUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'distributeTorque' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::<FeatureMembership>::<PerformActionUsage>::<ReferenceSubsetting>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'WheelToRoadPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel1::wheelToRoadPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'lugNutCompositePort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel1::lugNutCompositePort::<Redefinition>'
+[Warning] Unable to resolve name 'WheelToRoadPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel2::wheelToRoadPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'lugNutCompositePort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel2::lugNutCompositePort::<Redefinition>'
+[Warning] Unable to resolve name 'ShaftPort_d' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::differential::shaftPort_d::<FeatureTyping>'
+[Warning] Unable to resolve name 'DiffPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::differential::leftDiffPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'DiffPort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::differential::rightDiffPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'HalfAxle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::leftHalfAxle::<FeatureTyping>'
+[Warning] Unable to resolve name 'HalfAxle' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::rightHalfAxle::<FeatureTyping>'
+[Warning] Unable to resolve name 'lugNutPort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel1::lugNutCompositePort::lugNutPort::<Redefinition>'
+[Warning] Unable to resolve name 'lugNutPort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearWheel2::lugNutCompositePort::lugNutPort::<Redefinition>'
+[Warning] Unable to resolve name 'AxlePort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::leftHalfAxle::leftAxleToDiffPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'shankCompositePort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::leftHalfAxle::shankCompositePort::<Redefinition>'
+[Warning] Unable to resolve name 'AxlePort' for reference 'type' on element '[FeatureTyping] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::rightHalfAxle::rightAxleToDiffPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'shankCompositePort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::rightHalfAxle::shankCompositePort::<Redefinition>'
+[Warning] Unable to resolve name 'fuel' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<OwningMembership>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'fuelMass' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<OwningMembership>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'fuel' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<OwningMembership>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'fuelMass' for reference 'chainingFeature' on element '[FeatureChaining] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<OwningMembership>::<Feature>::<FeatureChaining>'
+[Warning] Unable to resolve name 'shankPort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::leftHalfAxle::shankCompositePort::shankPort::<Redefinition>'
+[Warning] Unable to resolve name 'shankPort' for reference 'redefinedFeature' on element '[Redefinition] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::rearAxleAssembly::rearAxle::rightHalfAxle::shankCompositePort::shankPort::<Redefinition>'
+[Warning] Unable to resolve name 'cargoMass' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_a::PartsTree::vehicle_a::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'cargoMass' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'ignitionOnOff' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::off_To_starting::<TransitionFeatureMembership>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<Membership>'
+[Warning] Unable to resolve name 'ignitionCmd' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::off_To_starting::<TransitionFeatureMembership>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'mass' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::partMasses::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<Membership>'
+[Warning] Unable to resolve name 'engine' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::partMasses::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'mass' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::partMasses::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<Membership>'
+[Warning] Unable to resolve name 'mass' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::partMasses::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<Membership>'
+[Warning] Unable to resolve name 'transmission' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::partMasses::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'driveshaft' for reference 'memberElement' on element '[Membership] SimpleVehicleModel::VehicleConfigurations::VehicleConfiguration_b::PartsTree::vehicle_b::partMasses::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
