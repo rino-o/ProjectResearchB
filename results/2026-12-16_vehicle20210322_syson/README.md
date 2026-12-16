@@ -62,5 +62,16 @@
 
 - 満たす側の部品（`by` の右側）は、`satisfy` の `subjectParameter`（主語）→ `FeatureValue`（値）→ `FeatureReferenceExpression` の `referent` に入っていた
 - `by vehicle_b` の `referent` は `Requirements::vehicle_b_SpecificationContext::vehicle_b`。これは部品ツリーの `vehicle_b` そのものではなく、`part redefines vehicle_b;` で作った別の要素。部品ツリーの `vehicle_b` に着くには、上書き（`Redefinition`）をもう1歩たどる必要がある
-- `by vehicle_b.engine` の `referent` は名前のない `Feature`。`vehicle_b` → `engine` とたどる鎖（`FeatureChaining`）の先を見る必要がある（中はまだ確かめていない）
+- `by vehicle_b.engine` の `referent` は名前のない `Feature`。その `chainingFeature`（鎖）は `[Requirements::vehicle_b_SpecificationContext::vehicle_b, PartsTree::vehicle_b::engine]` の2つで、**最後の1つが部品ツリーの `engine` そのもの**だった（2026/12/16 に確かめた）
+- `by vehicle_b` の場合、要求のパッケージの `vehicle_b` の `ownedRedefinition`（上書き）の `redefinedFeature` が部品ツリーの `vehicle_b`
+
+まとめると、満たす側の部品への道は次の2通り。
+
+```txt
+satisfy ─subjectParameter→ 主語 ─(ownedRelationship)→ FeatureValue ─value→ FeatureReferenceExpression ─referent→ X
+  X が名前のある部品（by vehicle_b）     : X ─ownedRedefinition→ Redefinition ─redefinedFeature→ 部品ツリーの部品
+  X が名前のない Feature（by vehicle_b.engine）: X ─chainingFeature→ 鎖の最後の要素 = 部品ツリーの部品
+```
+
+**注意**：`chainingFeature` は順番に意味がある（最後が行き先）が、JSON-LD を RDF にすると、ふつうの配列は順番のない集まりになる（JSON-LD の決まり。`fetch_sysml.py` は `@list` を使っていない）。RDF の上で「最後の要素」を選ぶには、順番を残す工夫か、別の見分け方（例：部品ツリーの中にある方）が必要
 - したがって、満たす関係のルールは `satisfyingFeature` を使わず、上の道筋をたどる必要がある。上の層（平坦化した矢印）を足すかどうかの判断材料になる
