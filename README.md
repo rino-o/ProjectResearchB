@@ -8,7 +8,7 @@
 | フォルダ | 役割 | 中身 |
 | --- | --- | --- |
 | `docs/` | 計画・メモ | `プロ研方向性.md`（研究計画書） |
-| `models/` | 入力：SysML v2 モデル | `sysml_input/`（2021年3月→11月の修正の入力一式：部品ツリー・図・要求。今の検出の対象）、`vehicle/`（車両モデル3版＋SysON 用に書き方を直したコピー）、`vehicle_b_other/`（`sysml_input/` にない vehicle_b の部品ツリー：2021年4月版など）、`test/`（テストモデル） |
+| `models/` | 入力：SysML v2 モデル | `sysml_input/`（2021年3月→11月の修正の入力一式：部品ツリー・図・要求。今の検出の対象）、`vehicle/`（車両モデルの全体ファイル＋SysON 用に書き方を直したコピー。直した規則は `vehicle/README.md`）、`vehicle_b_other/`（`sysml_input/` にない vehicle_b の部品ツリー：2021年4月版など）、`test/`（テストモデル） |
 | `sysml2kg/` | 変換：SysML v2 → JSON-LD → Neo4j | `fetch_sysml.py`、`load_neo4j.py`、`queries.cypher`、Neo4j の起動設定、`sample/` |
 | `shacl/` | 検証：研究の本体（SHACL 制約） | `practice/`（練習用の data / shapes / run.py） |
 | `output/` | 生成物（Git 管理外） | `model.jsonld` など。スクリプトを動かすとできる |
