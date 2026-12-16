@@ -36,3 +36,31 @@
 - コマンド：`curl.exe -o output\vehicle20210322_syson_elements.json "http://localhost:8080/api/rest/projects/d18bf395-7922-4c4b-a12a-dd8d9656a940/commits/d18bf395-7922-4c4b-a12a-dd8d9656a940/elements"`
 - かかった時間：約1分3秒、4.24MB
 - ファイル：`vehicle20210322_syson_elements.json`。SysON の要素 ID は取り込むたびに変わるため、同じものは作り直せない
+
+## 数（`fetch_sysml.py --input` で JSON-LD にしたもの。2026/12/16）
+
+| 項目 | 数 |
+| --- | --- |
+| 要素 | 2194 |
+| 要素の種類 | 69 |
+| トリプル（rdflib） | 60739 |
+| 一番上のパッケージ | `VehicleModel` と、SysON のテンプレートの空の `Package1` |
+| PartDefinition / PartUsage | 33 / 28（`vehicle_a` の部品も含む） |
+| PortUsage | 29 |
+| RequirementDefinition / RequirementUsage | 5 / 9 |
+| SatisfyRequirementUsage | 3（`vehicleMassRequirement`・`vehicleFuelEconomyRequirements` を `vehicle_b` が、`torqueGeneration` を `vehicle_b.engine` が満たす。元のファイルの3つと一致） |
+| ConnectionUsage / InterfaceUsage / BindingConnectorAsUsage / FlowUsage | 4 / 1 / 4 / 3 |
+| Dependency | 1（`vehicleSpecification` → `marketSurvey`） |
+
+## わかったこと：満たす関係の「満たす側」がどこに入っているか
+
+研究ログのやること「`satisfyingFeature` が何を指しているか」を、この JSON と 2022年版の JSON（`results/2026-12-10_vehicle202209_syson/vehicle202209_syson_elements.json`）で確かめた。
+
+| | この3月版 | 2022年版 |
+| --- | --- | --- |
+| `satisfyingFeature` | 3つとも**空** | 要求の主語（`engineSpecification::engine1`、`vehicleSpecification::vehicle`）を指していた。満たす側の部品ではない |
+
+- 満たす側の部品（`by` の右側）は、`satisfy` の `subjectParameter`（主語）→ `FeatureValue`（値）→ `FeatureReferenceExpression` の `referent` に入っていた
+- `by vehicle_b` の `referent` は `Requirements::vehicle_b_SpecificationContext::vehicle_b`。これは部品ツリーの `vehicle_b` そのものではなく、`part redefines vehicle_b;` で作った別の要素。部品ツリーの `vehicle_b` に着くには、上書き（`Redefinition`）をもう1歩たどる必要がある
+- `by vehicle_b.engine` の `referent` は名前のない `Feature`。`vehicle_b` → `engine` とたどる鎖（`FeatureChaining`）の先を見る必要がある（中はまだ確かめていない）
+- したがって、満たす関係のルールは `satisfyingFeature` を使わず、上の道筋をたどる必要がある。上の層（平坦化した矢印）を足すかどうかの判断材料になる
