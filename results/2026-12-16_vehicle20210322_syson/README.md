@@ -7,7 +7,7 @@
 
 - ツール：Eclipse SysON v2026.11.0（`tools/syson/docker-compose.yml` の既定値）
 - プロジェクト：新しい空のプロジェクト
-- JSON の取り出しはまだしていない
+- プロジェクト ID：`d18bf395-7922-4c4b-a12a-dd8d9656a940`（2回目の取り込みのプロジェクト。コミット ID も同じ）
 
 ## 1回目（規則 R1〜R9 で直したもの）
 
@@ -30,3 +30,9 @@
 - 文法エラー：0件
 - 名前が見つからない警告：6件。`sum` の2件が消え、残りは1回目と同じ6件（分析と状態の中だけ。研究で使う部品ツリー・要求には警告なし）
 - **このプロジェクトを3月版（R1・A1）の取り出しに使う**
+
+## JSON の取り出し
+
+- コマンド：`curl.exe -o output\vehicle20210322_syson_elements.json "http://localhost:8080/api/rest/projects/d18bf395-7922-4c4b-a12a-dd8d9656a940/commits/d18bf395-7922-4c4b-a12a-dd8d9656a940/elements"`
+- かかった時間：約1分3秒、4.24MB
+- ファイル：`vehicle20210322_syson_elements.json`。SysON の要素 ID は取り込むたびに変わるため、同じものは作り直せない
