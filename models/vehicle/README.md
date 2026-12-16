@@ -29,7 +29,7 @@
 | R8 | `individual def X :> Y;` | `individual part def X :> Y;` | 変わらない見込み（どれも部品の定義の個体。推測） | 20210322（9か所） | 20210322 の1回目の取り込み（2026/12/16）で文法エラー・関係する警告なし |
 | R9 | `do vehicle::senseTemperature(out temp);` | `do vehicle.senseTemperature;` | **変わる**：`out temp` の受け取りが消える。`temp` は引用符つきの名前 `'when(temp>vehicle::Tmax)'` の中にしか出てこないので、検査には影響しない見込み。元の行はコメントに残した | 20210322（1か所、`States` の中） | 20210322 の1回目の取り込み（2026/12/16）で文法エラー・関係する警告なし |
 | R10 | 接続の端の後ろの多重度 `connect a [1] to b [1];` | `connect [1] a to [1] b;` | 変わらない | 202209（6か所） | 202209 で確認済み |
-| R11 | `sum(...)` を `import ScalarFunctions::*;` で使う | `public import NumericalFunctions::*;` を足す（元の import は残す） | 変わらない（今の標準ライブラリでは `sum` が `NumericalFunctions` にある。GitHub の SysML-v2-Release で確かめた） | 20210322（1行足した） | 未確認 |
+| R11 | `sum(...)` を `import ScalarFunctions::*;` で使う | `public import NumericalFunctions::*;` を足す（元の import は残す） | 変わらない（今の標準ライブラリでは `sum` が `NumericalFunctions` にある。GitHub の SysML-v2-Release で確かめた） | 20210322（1行足した） | 20210322 の2回目の取り込み（2026/12/16）で `sum` の警告が消えた |
 
 ### 直していないもの（意図して残した）
 
