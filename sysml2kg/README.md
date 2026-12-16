@@ -13,6 +13,7 @@ APIの応答JSON（サンプル or 本物のAPIサーバー）
 |---|---|
 | `sample/vehicle_api_response.json` | SysML v2 API が返すのと同じ形のサンプル（`sample/vehicle.sysml` の車両モデル相当） |
 | `fetch_sysml.py` | APIの応答 → JSON-LD に変換（ファイルからでもAPIサーバーからでも可） |
+| `vocab/SysML-vocab.ttl` | SysML v2 の公式の語彙。`fetch_sysml.py` が項目名の住所を決めるのに使う |
 | `load_neo4j.py` | JSON-LD → Neo4j に取り込み |
 | `docker-compose.neo4j.yml` | Neo4j（n10s プラグイン付き）の起動設定 |
 | `queries.cypher` | Neo4j で試す検索クエリ集 |
@@ -55,6 +56,7 @@ python fetch_sysml.py --api http://localhost:9000 --project-name Vehicle
 ```
 
 ## メモ
+- 項目名・型の名前は、公式の語彙（`vocab/SysML-vocab.ttl`）にあれば公式の住所 `https://www.omg.org/spec/sysml/vocabulary#`、なければ仮の住所 `https://www.omg.org/spec/SysML/vocab#` になる。どの名前が仮の住所になったかは実行時に `names` の行に出る（2026/12/16）。
 - 要素 IRI は `https://example.org/sysml/element/<UUID>`。変える場合は `fetch_sysml.py` の `BASE` を編集。
 - `ScalarValues::Real` などの標準ライブラリ要素は API の応答に含まれないため、名前のない参照先ノードとして残ります。
 - サンプルを作り直すときは `python sample\make_sample.py`。
