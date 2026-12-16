@@ -195,6 +195,7 @@ package VehicleModel {
             public import ScalarValues::*;
             // Scalar Functions provides Sum expression
             public import ScalarFunctions::*;
+            public import NumericalFunctions::*; // 足した：今の標準ライブラリでは sum は NumericalFunctions にある
             public import ISQ::*;
             public import SI::*;
             alias Torque for ISQ::TorqueValue;
