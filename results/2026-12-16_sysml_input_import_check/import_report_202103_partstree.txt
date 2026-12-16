@@ -1,0 +1,73 @@
+[WARNING] The file contains a syntax error. The elements that follow it may be missing from the imported model.
+There are validation errors:
+line 8: Expecting token of type '}' but found `,`. [,]
+line 8: Expecting: one of these possible Token sequences:
+  1. [;]
+  2. [{]
+but found: ',' [,]
+line 8: Expecting token of type '}' but found `,`. [,]
+line 8: Expecting token of type '}' but found `,`. [,]
+line 8: Expecting end of file but found `,`. [,]
+line 2: Could not resolve reference to Type named 'Vehicle'. [Vehicle]
+line 6: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 3: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 4: Could not resolve reference to Feature named 'cargoMass'. [cargoMass]
+line 4: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 4: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 4: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 5: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 5: Could not resolve reference to Type named 'sum'. [sum]
+line 8: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 8: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 8: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 3: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 3: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 4: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 4: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 4: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 5: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 5: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 6: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 6: Could not resolve reference to Element named 'Vehicle'. [Vehicle]
+line 8: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 8: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 8: Could not resolve reference to Element named 'fuelTank'. [fuelTank]
+line 4: Could not find operator expression type 'DataFunctions::'+'' [dryMass + cargoMass + fuelTank::fuel::fuelMass]
+line 4: A Feature must be typed by at least one type. [dryMass + cargoMass + fuelTank::fuel::fuelMass]
+line 4: Could not find operator expression type 'DataFunctions::'+'' [dryMass + cargoMass]
+line 4: A Feature must be typed by at least one type. [dryMass + cargoMass]
+line 4: A Feature must be typed by at least one type. [dryMass]
+line 4: A Feature must be typed by at least one type. [cargoMass]
+line 4: A Feature must be typed by at least one type. [fuelTank::fuel::fuelMass]
+line 5: A Feature must be typed by at least one type. [sum]
+line 5: A Feature must be typed by at least one type. [partMasses]
+line 6: A Feature must be typed by at least one type. [0]
+line 7: A Feature must be typed by at least one type. [{
+            fuelTank::mass]
+line 8: A Feature must be typed by at least one type. [fuelTank::mass]
+line 2: A Feature must be typed by at least one type. [Vehicle]
+line 2: At least one of the itemDefinitions of a PartUsage must be a PartDefinition. [part vehicle_b: Vehicle {
+        attribute mass redefines Vehicle::mass =
+            dryMass + cargoMass + fuelTank::fuel::fuelMass;
+        attribute dryMass redefines Vehicle::dryMass = sum(partMasses);
+        attribute redefines Vehicle::cargoMass = 0;
+        attribute partMasses = {
+            fuelTank::mass]
+line 3: A Feature must be typed by at least one type. [Vehicle::mass]
+line 5: A Feature must be typed by at least one type. [Vehicle::dryMass]
+line 5: A Feature must be typed by at least one type. [partMasses]
+line 6: A Feature must be typed by at least one type. [Vehicle::cargoMass]
+line 7: A Feature must be typed by at least one type. [attribute partMasses = {
+            fuelTank::mass]
+line 7: A Feature must be typed by at least one type. [{
+            fuelTank::mass]
+
+Following messages have been reported during conversion: 
+[Warning] Unable to resolve name 'Vehicle' for reference 'type' on element '[FeatureTyping] PartsTree::vehicle_b::<FeatureTyping>'
+[Warning] Unable to resolve name 'Vehicle::mass' for reference 'redefinedFeature' on element '[Redefinition] PartsTree::vehicle_b::mass::<Redefinition>'
+[Warning] Unable to resolve name 'Vehicle::dryMass' for reference 'redefinedFeature' on element '[Redefinition] PartsTree::vehicle_b::dryMass::<Redefinition>'
+[Warning] Unable to resolve name 'Vehicle::cargoMass' for reference 'redefinedFeature' on element '[Redefinition] PartsTree::vehicle_b::<FeatureMembership>::<AttributeUsage>::<Redefinition>'
+[Warning] Unable to resolve name 'sum' for reference 'type' on element '[FeatureTyping] PartsTree::vehicle_b::dryMass::<FeatureValue>::<InvocationExpression>::<FeatureTyping>'
+[Warning] Unable to resolve name 'fuelTank::fuel::fuelMass' for reference 'memberElement' on element '[Membership] PartsTree::vehicle_b::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'fuelTank::mass' for reference 'memberElement' on element '[Membership] PartsTree::vehicle_b::partMasses::<FeatureValue>::<FeatureReferenceExpression>::<FeatureMembership>::<Expression>::<ResultExpressionMembership>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'cargoMass' for reference 'memberElement' on element '[Membership] PartsTree::vehicle_b::mass::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
