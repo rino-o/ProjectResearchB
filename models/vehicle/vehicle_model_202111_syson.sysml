@@ -76,7 +76,7 @@ package sfriedenthal_VehicleModel_1_simplified{
 
                     state healthStates {
                         entry action initial;
-                        do senseTemperature (out temp);
+                        do senseTemperature; // 元：do senseTemperature (out temp);（引数の書き方は今の文法にない）
 
                         state normal;
                         state maintenance;
