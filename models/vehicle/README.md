@@ -9,8 +9,10 @@
 | --- | --- |
 | `vehicle_model_20210322.sysml` | 2021年3月版の全体ファイル（596行）。中の `VehicleConfiguration_b::PartsTree` と `Requirements` は、`models/sysml_input/` の3月版（部品ツリー・要求）と字下げ以外同じ（2026/12/16 に確かめた） |
 | `vehicle_model_20210322_syson.sysml` | 上のコピーの書き方を直したもの（2026/12/16）。直した規則は下の R1〜R9・R11 |
-| `vehiclemodell_202104.sysml` | 2021年4月版 |
-| `vehicle_model_202209.sysml` | 2022年9月版 |
+| `vehicle_model_202103_annexB.sysml` | 2021年3月版の全体ファイル。2026/12/17 に先輩から改めてもらったもの（元の名前 `202103_SysML v2 Spec Annex B VehicleModel.sysml`）。`vehicle_model_20210322.sysml` とは**燃費の要求の2行（511・517行）だけ違う**：こちらは `25@[km/L]`・`30@[km/L]`、`vehicle_model_20210322.sysml` と `sysml_input` は `25; //@[mpg]`・`30; //@[mpg]`（単位なし）。どちらが正しい3月版かは先輩に確認中 |
+| `vehiclemodell_202104.sysml` | 2021年4月版（2026/12/17 に先輩から改めてもらったものと同じだった） |
+| `vehicle_model_202111.sysml` | **2021年11月版の全体ファイル**（1706行、`Definitions` 入り）。2026/12/17 に先輩からもらった（元の名前 `202111_.sysml`）。中の `VehicleConfiguration_b::PartsTree` と `Requirements` は `sysml_input` の11月版（A2・R2）と字下げ以外同じ |
+| `vehicle_model_202209.sysml` | 2022年9月版（2026/12/17 に先輩から改めてもらったものと同じだった） |
 | `vehicle_model_202209_syson.sysml` | 2022年9月版の書き方を直したもの（2026/12/10）。直した規則は下の R1・R10 |
 
 ## 直した規則（古い書き方 → 今の書き方）
