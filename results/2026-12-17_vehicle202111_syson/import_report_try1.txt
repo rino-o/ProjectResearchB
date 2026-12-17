@@ -1,0 +1,337 @@
+[WARNING] The file contains a syntax error. The elements that follow it may be missing from the imported model.
+There are validation errors:
+line 79: Expecting: one of these possible Token sequences:
+  1. [;]
+  2. [{]
+but found: '(' [(]
+line 79: Expecting token of type '}' but found `(`. [(]
+line 79: Expecting token of type '}' but found `(`. [(]
+line 79: Expecting token of type '}' but found `(`. [(]
+line 79: Expecting token of type '}' but found `(`. [(]
+line 79: Expecting token of type '}' but found `(`. [(]
+line 79: Expecting token of type '}' but found `(`. [(]
+line 79: Expecting end of file but found `(`. [(]
+line 9: Could not resolve reference to Namespace named 'PortDefinitions'. [PortDefinitions]
+line 9: Could not resolve reference to Namespace named 'PortDefinitions'. [PortDefinitions]
+line 10: Could not resolve reference to Namespace named 'ItemDefinitions'. [ItemDefinitions]
+line 10: Could not resolve reference to Namespace named 'ItemDefinitions'. [ItemDefinitions]
+line 11: Could not resolve reference to Namespace named 'SignalDefinitions'. [SignalDefinitions]
+line 11: Could not resolve reference to Namespace named 'SignalDefinitions'. [SignalDefinitions]
+line 12: Could not resolve reference to Namespace named 'InterfaceDefinitions'. [InterfaceDefinitions]
+line 12: Could not resolve reference to Namespace named 'InterfaceDefinitions'. [InterfaceDefinitions]
+line 13: Could not resolve reference to Namespace named 'ActionDefinitions'. [ActionDefinitions]
+line 13: Could not resolve reference to Namespace named 'ActionDefinitions'. [ActionDefinitions]
+line 14: Could not resolve reference to Namespace named 'StateDefinitions'. [StateDefinitions]
+line 14: Could not resolve reference to Namespace named 'StateDefinitions'. [StateDefinitions]
+line 15: Could not resolve reference to Namespace named 'RequirementDefinitions'. [RequirementDefinitions]
+line 15: Could not resolve reference to Namespace named 'RequirementDefinitions'. [RequirementDefinitions]
+line 16: Could not resolve reference to Namespace named 'AttributeDefinitions'. [AttributeDefinitions]
+line 16: Could not resolve reference to Namespace named 'AttributeDefinitions'. [AttributeDefinitions]
+line 17: Could not resolve reference to Namespace named 'IndividualDefinitions'. [IndividualDefinitions]
+line 17: Could not resolve reference to Namespace named 'IndividualDefinitions'. [IndividualDefinitions]
+line 18: Could not resolve reference to Membership named 'AnnotationDefinitions'. [AnnotationDefinitions]
+line 18: Could not resolve reference to Membership named 'AnnotationDefinitions'. [AnnotationDefinitions]
+line 3: Could not resolve reference to Namespace named 'ModelingMetadata'. [ModelingMetadata]
+line 3: Could not resolve reference to Namespace named 'ModelingMetadata'. [ModelingMetadata]
+line 4: Could not resolve reference to Namespace named 'RiskMetadata'. [RiskMetadata]
+line 4: Could not resolve reference to Namespace named 'RiskMetadata'. [RiskMetadata]
+line 5: Could not resolve reference to Namespace named 'RiskLevelEnum'. [RiskLevelEnum]
+line 5: Could not resolve reference to Namespace named 'RiskLevelEnum'. [RiskLevelEnum]
+line 20: Could not resolve reference to Classifier named 'PhysicalComponent'. [PhysicalComponent]
+line 21: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 22: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 23: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 25: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 26: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 27: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 28: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 29: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 30: Could not resolve reference to Element named 'Time'. [Time]
+line 31: Could not resolve reference to Type named 'Boolean'. [Boolean]
+line 32: Could not resolve reference to Type named 'IgnitionCmdPort'. [IgnitionCmdPort]
+line 33: Could not resolve reference to Type named 'PwrCmdPort'. [PwrCmdPort]
+line 34: Could not resolve reference to Type named 'VehicleToRoadPort'. [VehicleToRoadPort]
+line 44: Could not resolve reference to Type named 'VehicleController'. [VehicleController]
+line 60: Could not resolve reference to Type named 'IgnitionCmd'. [IgnitionCmd]
+line 61: Could not resolve reference to Feature named 'ignitionOnOff'. [ignitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 62: Could not resolve reference to Type named 'StartSignal'. [StartSignal]
+line 67: Could not resolve reference to Type named 'VehicleOnSignal'. [VehicleOnSignal]
+line 72: Could not resolve reference to Type named 'VehicleOffSignal'. [VehicleOffSignal]
+line 73: Could not resolve reference to Type named 'OffSignal'. [OffSignal]
+line 53: Could not resolve reference to Feature named 'W'. [W]
+line 21: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 21: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 22: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 22: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 23: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 23: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 25: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 25: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 26: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 26: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 27: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 27: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 28: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 28: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 29: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 29: Could not resolve reference to Element named 'ISQ'. [ISQ]
+line 30: Could not resolve reference to Element named 'Time'. [Time]
+line 30: Could not resolve reference to Element named 'Time'. [Time]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 61: Could not resolve reference to Element named 'IgnitionOnOff'. [IgnitionOnOff]
+line 56: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition initial then off;]
+line 56: A Feature must be typed by at least one type. [transition initial then off;]
+line 58: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 58: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 58: Could not find implicit redefinition 'TransitionPerformances::TransitionPerformance::guard' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 58: Could not find implicit redefinition 'Actions::TransitionAction::effect' [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 58: A Feature must be typed by at least one type. [transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;]
+line 61: Could not find operator expression type 'ControlFunctions::'and'' [ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed]
+line 61: TransitionFeature of kind guard must be a boolean expression. [ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed]
+line 61: A Feature must be typed by at least one type. [ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed]
+line 61: Could not find operator expression type 'BaseFunctions::'=='' [ignitionCmd.ignitionOnOff==IgnitionOnOff::on]
+line 61: A Feature must be typed by at least one type. [ignitionCmd.ignitionOnOff==IgnitionOnOff::on]
+line 61: Could not find operator expression type 'ControlFunctions::'.'' [ignitionCmd.ignitionOnOff]
+line 61: A Feature must be typed by at least one type. [ignitionCmd.ignitionOnOff]
+line 65: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;]
+line 65: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;]
+line 65: A Feature must be typed by at least one type. [transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;]
+line 70: Could not find implicit transition link feature 'TransitionPerformances::TransitionPerformance::transitionLink' [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 70: Could not find implicit redefinition 'Actions::TransitionAction::accepter' [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 70: Could not find implicit redefinition 'Actions::TransitionAction::effect' [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 70: A Feature must be typed by at least one type. [transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;]
+line 53: Could not find operator expression type 'DataFunctions::'<='' [electricalPower<=500[W]]
+line 60: A Feature must be typed by at least one type. [ignitionCmdPort]
+line 61: A Feature must be typed by at least one type. [ignitionCmd]
+line 61: A Feature must be typed by at least one type. [IgnitionOnOff::on]
+line 61: A Feature must be typed by at least one type. [brakePedalDepressed]
+line 61: A Feature must be typed by at least one type. [brakePedalDepressed]
+line 62: A Feature must be typed by at least one type. [StartSignal]
+line 62: A Feature must be typed by at least one type. [controller]
+line 73: A Feature must be typed by at least one type. [OffSignal]
+line 73: A Feature must be typed by at least one type. [controller]
+line 21: A Feature must be typed by at least one type. [ISQ::mass]
+line 22: A Feature must be typed by at least one type. [ISQ::mass]
+line 23: A Feature must be typed by at least one type. [ISQ::mass]
+line 25: A Feature must be typed by at least one type. [ISQ::length]
+line 26: A Feature must be typed by at least one type. [ISQ::speed]
+line 27: A Feature must be typed by at least one type. [ISQ::acceleration]
+line 28: A Feature must be typed by at least one type. [ISQ::power]
+line 29: A Feature must be typed by at least one type. [ISQ::temperature]
+line 30: A Feature must be typed by at least one type. [Time::DateTime]
+line 31: A Feature must be typed by at least one type. [Boolean]
+line 32: A Feature must be typed by at least one type. [IgnitionCmdPort]
+line 33: A Feature must be typed by at least one type. [PwrCmdPort]
+line 34: A Feature must be typed by at least one type. [VehicleToRoadPort]
+line 35: A Feature must be typed by at least one type. [perform action providePower;]
+line 36: A Feature must be typed by at least one type. [perform action provideBraking;]
+line 37: A Feature must be typed by at least one type. [perform action controlDirection;]
+line 38: A Feature must be typed by at least one type. [perform action performSelfTest;]
+line 39: A Feature must be typed by at least one type. [perform action applyParkingBrake;]
+line 40: A Feature must be typed by at least one type. [perform action senseTemperature;]
+line 43: A Feature must be typed by at least one type. [exhibit state vehicleStates parallel {
+                    ref controller : VehicleController;
+                    state operatingStates {
+                        entry action initial;
+                        state off;                    
+                        state starting;                    
+                        state on {
+                            entry performSelfTest;
+                            do providePower;
+                            exit applyParkingBrake;
+                            constraint {electricalPower<=500[W]}
+                        }
+
+                        transition initial then off;
+
+                        transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;
+                        
+                        transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;
+                        
+                        transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;
+                    }
+
+                    state healthStates {
+                        entry action initial;
+                        do senseTemperature]
+line 44: A Feature must be typed by at least one type. [VehicleController]
+line 45: A Feature must be typed by at least one type. [state operatingStates {
+                        entry action initial;
+                        state off;                    
+                        state starting;                    
+                        state on {
+                            entry performSelfTest;
+                            do providePower;
+                            exit applyParkingBrake;
+                            constraint {electricalPower<=500[W]}
+                        }
+
+                        transition initial then off;
+
+                        transition off_To_starting
+                            first off
+                            accept ignitionCmd:IgnitionCmd via ignitionCmdPort
+                                if ignitionCmd.ignitionOnOff==IgnitionOnOff::on and brakePedalDepressed
+                            do send StartSignal() to controller
+                            then starting;
+                        
+                        transition starting_To_on
+                            first starting
+                            accept VehicleOnSignal
+                            then on;
+                        
+                        transition on_To_off
+                            first on
+                            accept VehicleOffSignal
+                            do send OffSignal() to controller
+                            then off;
+                    }]
+line 46: A Feature must be typed by at least one type. [action initial;]
+line 47: A Feature must be typed by at least one type. [state off;]
+line 48: A Feature must be typed by at least one type. [state starting;]
+line 49: A Feature must be typed by at least one type. [state on {
+                            entry performSelfTest;
+                            do providePower;
+                            exit applyParkingBrake;
+                            constraint {electricalPower<=500[W]}
+                        }]
+line 50: A Feature must be typed by at least one type. [performSelfTest]
+line 51: A Feature must be typed by at least one type. [providePower]
+line 52: A Feature must be typed by at least one type. [applyParkingBrake]
+line 53: A Feature must be typed by at least one type. [constraint {electricalPower<=500[W]}]
+line 53: ConstraintUsages must be typed by exactly one Predicate. [constraint {electricalPower<=500[W]}]
+line 1: A Feature must be typed by at least one type. []
+line 56: A Feature must be typed by at least one type. [off]
+line 56: A Feature must be typed by at least one type. [off]
+line 56: A Feature must be typed by at least one type. [off]
+line 1: A Feature must be typed by at least one type. []
+line 1: A Feature must be typed by at least one type. []
+line 60: A Feature must be typed by at least one type. [ignitionCmd:IgnitionCmd via ignitionCmdPort]
+line 60: A Feature must be typed by at least one type. [IgnitionCmd]
+line 60: A Feature must be typed by at least one type. [ignitionCmdPort]
+line 62: A Feature must be typed by at least one type. [send StartSignal() to controller]
+line 62: A Feature must be typed by at least one type. [StartSignal()]
+line 62: A Feature must be typed by at least one type. [send StartSignal() to controller]
+line 62: A Feature must be typed by at least one type. [controller]
+line 63: A Feature must be typed by at least one type. [starting]
+line 63: A Feature must be typed by at least one type. [starting]
+line 63: A Feature must be typed by at least one type. [starting]
+line 1: A Feature must be typed by at least one type. []
+line 1: A Feature must be typed by at least one type. []
+line 67: A Feature must be typed by at least one type. [VehicleOnSignal]
+line 67: A Feature must be typed by at least one type. [VehicleOnSignal]
+line 67: A Feature must be typed by at least one type. [VehicleOnSignal]
+line 68: A Feature must be typed by at least one type. [on]
+line 68: A Feature must be typed by at least one type. [on]
+line 68: A Feature must be typed by at least one type. [on]
+line 1: A Feature must be typed by at least one type. []
+line 1: A Feature must be typed by at least one type. []
+line 72: A Feature must be typed by at least one type. [VehicleOffSignal]
+line 72: A Feature must be typed by at least one type. [VehicleOffSignal]
+line 72: A Feature must be typed by at least one type. [VehicleOffSignal]
+line 73: A Feature must be typed by at least one type. [send OffSignal() to controller]
+line 73: A Feature must be typed by at least one type. [OffSignal()]
+line 73: A Feature must be typed by at least one type. [send OffSignal() to controller]
+line 73: A Feature must be typed by at least one type. [controller]
+line 74: A Feature must be typed by at least one type. [off]
+line 74: A Feature must be typed by at least one type. [off]
+line 74: A Feature must be typed by at least one type. [off]
+line 77: A Feature must be typed by at least one type. [state healthStates {
+                        entry action initial;
+                        do senseTemperature]
+line 78: A Feature must be typed by at least one type. [action initial;]
+line 79: A Feature must be typed by at least one type. [senseTemperature]
+
+Following messages have been reported during conversion: 
+[Warning] Unable to resolve name 'PortDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'ItemDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'SignalDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'InterfaceDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'ActionDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'StateDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'RequirementDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'AttributeDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'IndividualDefinitions' for reference 'importedNamespace' on element '[NamespaceImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<NamespaceImport>'
+[Warning] Unable to resolve name 'AnnotationDefinitions' for reference 'importedMembership' on element '[MembershipImport] sfriedenthal_VehicleModel_1_simplified::Definitions::<MembershipImport>'
+[Warning] Unable to resolve name 'PhysicalComponent' for reference 'superclassifier' on element '[Subclassification] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::<Subclassification>'
+[Warning] Unable to resolve name 'Boolean' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::brakePedalDepressed::<FeatureTyping>'
+[Warning] Unable to resolve name 'IgnitionCmdPort' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::ignitionCmdPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'PwrCmdPort' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::pwrCmdPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'VehicleToRoadPort' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleToRoadPort::<FeatureTyping>'
+[Warning] Unable to resolve name 'VehicleController' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::controller::<FeatureTyping>'
+[Warning] Unable to resolve name 'IgnitionCmd' for reference 'type' on element '[FeatureTyping] ignitionCmd::<FeatureTyping>'
+[Warning] Unable to resolve name 'VehicleOnSignal' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::starting_To_on::<TransitionFeatureMembership>::<AcceptActionUsage>::<ParameterMembership>::<ReferenceUsage>::<FeatureTyping>'
+[Warning] Unable to resolve name 'VehicleOffSignal' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::on_To_off::<TransitionFeatureMembership>::<AcceptActionUsage>::<ParameterMembership>::<ReferenceUsage>::<FeatureTyping>'
+[Warning] Unable to resolve name 'StartSignal' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::off_To_starting::<TransitionFeatureMembership>::<SendActionUsage>::<ParameterMembership>::<ReferenceUsage>::<FeatureValue>::<InvocationExpression>::<FeatureTyping>'
+[Warning] Unable to resolve name 'OffSignal' for reference 'type' on element '[FeatureTyping] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::on_To_off::<TransitionFeatureMembership>::<SendActionUsage>::<ParameterMembership>::<ReferenceUsage>::<FeatureValue>::<InvocationExpression>::<FeatureTyping>'
+[Warning] Unable to resolve name 'ignitionOnOff' for reference 'memberElement' on element '[Membership] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::off_To_starting::<TransitionFeatureMembership>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<Membership>'
+[Warning] Unable to resolve name 'IgnitionOnOff::on' for reference 'memberElement' on element '[Membership] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::off_To_starting::<TransitionFeatureMembership>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'
+[Warning] Unable to resolve name 'ignitionCmd' for reference 'memberElement' on element '[Membership] sfriedenthal_VehicleModel_1_simplified::Definitions::PartDefinitions::Vehicle::vehicleStates::operatingStates::off_To_starting::<TransitionFeatureMembership>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<OperatorExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureChainExpression>::<ParameterMembership>::<Feature>::<FeatureValue>::<FeatureReferenceExpression>::<Membership>'

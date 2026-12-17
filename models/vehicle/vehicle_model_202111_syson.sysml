@@ -1082,277 +1082,278 @@ package sfriedenthal_VehicleModel_1_simplified{
             }
         }
     }
-    package VehicleAnalysis{
-        // recursive import uses double asterisk **
-        public import VehicleConfigurations::VehicleConfiguration_b::**;
-        package FuelEconomyAnalysisModel_ModelCenter{
-            // metadata library
-            public import AnalysisTooling::*;
-            
-            // create indviduals to record analysis results (e.g., output values)
-            individual def Vehicle_2:>Vehicle;
-            individual def Engine_2:>Engine;
-            //individual vehicle_b2:Vehicle_2{
-            individual vehicle_b2:Vehicle_2:>PartsTree::vehicle_b{
-                //attribute fuelEconomy:Real; 
-                attribute :>>avgFuelEconomy;
-                attribute distanceTraveled:LengthValue = 1000 [m];
-                individual engine_b2:Engine_2 redefines PartsTree::vehicle_b::engine {
-                    attribute :>> peakHorsePower = 200*745.7[W];
-                    attribute :>> fuelEfficiency = .4;                  
-                }
-            }
-           analysis fuelEconomyAnalysis  {
-                //return attribute calculatedFuelEconomy:KilometersPerLitre;
-                return attribute calculatedFuelEconomy:>distancePerVolume;               
-                subject v:>vehicle_b2;
-                
-                objective fuelEconomyAnalysisObjective {
-                    /* the objective of this analysis is to determine whether the vehicle design configuration can 
-                    satisfy the fuel economy requirements */
-                    require vehicleSpecification::vehicleFuelEconomyRequirements;
-                }
-                
-                action fuelConsumption {
-                    metadata ToolExecution {
-                        toolName = "ModelCenter";
-                        uri = "aserv://localhost/sysml2/vehicleModel/fuelConsumption";
-                    }
-                    in power:PowerValue=v.engine_b2.peakHorsePower                  { @ToolVariable { name = "pv"; } }
-                    in fuelEfficiency:Real=v.engine_b2.fuelEfficiency               { @ToolVariable { name = "fuelEff"; } }
-                    in distanceTraveled:LengthValue=v.distanceTraveled              { @ToolVariable { name = "distance"; } }
-                    out fuelEconomy:>distancePerVolume=v.avgFuelEconomy                { @ToolVariable { name = "fuelEconomy"; }}
-                }
-           }
-        }
-        package FuelEconomyAnalysisModel{
-            public import SampledFunctions::SampledFunction;
-              
-            /*
-            This analysis model was provided by Hisashi Miyashita on January 27, 2021
-              We use the simplest fuel consumption analysis model introduced in:
-              Akcelik, R. "Fuel efficiency and other objectives in traffic system management." Traffic Engineering and Control 22.2 (1981): 54-65. 
-
-              Fuel consumption rate f can be decomposed to:
-              f = f_a + f_b * tpd_avg,
-              where tpd_avg is average interrupted travel time per unit distance, actually the inverse of the average velocity [t/km];
-              f_a is the best fuel consumption per distance; and
-              f_b is the additional fuel consumption per distance and average travel time, which can be regarded as the idling fuel consumption.
-              Approximately, it is proportional to engine displacement and it ranges from 0.5 to 0.6 [l/hour/litre of engine displacement]
-              according to:
-              Review of the Incidence, Energy Use and Costs of Passenger Vehicle Idling; Gordon W. Taylor, P.Eng. Prepared for the Office of Energy Efficiency, Natural Resources Canada, 2003
-
-              We assume f_a can be approximated to
-              fuel_consumption / distance = BSFC * SGG * required_power_avg * tpd_avg,
-              where required_power_avg is the required power, and it can be approximately derived from:
-                  total_energy == P_req * tpd_avg * distance == 1/2 * mass / tpd_avg^2
-              This part is computed with BestFuelConsumptionPerDistance calc def.
-
-              BSFC means Brake-Specific Fuel Consumption, defined as gram/power.  SGG is the specific gravity of gasoline.
-              The high octane gasoline is about 0.76[l/kg].
-            */
-            
-            attribute def Scenario :> SampledFunction {
-                attribute wayPoint[1..*] {
-                    attribute elapseTime[1] :> ISQ::time;
-                    attribute position[1] :> ISQ::distance;
-                }
-            }
-
-            //calc def FuelConsumption (bestFuelConsumption: Real, idlingFuelConsumption: Real, tpd_avg: Real) : KilometersPerLitre {
-            calc def FuelConsumption (bestFuelConsumption: Real, idlingFuelConsumption: Real, tpd_avg:>timePerDistance) :> distancePerVolume {
-                attribute f = bestFuelConsumption + idlingFuelConsumption * tpd_avg;
-                1/f
-            }
-            calc def AverageTravelTimePerDistance(scenario: Scenario) tpd_avg:>timePerDistance;
-            calc def TraveledDistance(scenario: Scenario) distance:> length;
-            calc def IdlingFuelConsumptionPerTime(engine: Engine) f_a : Real {
-                attribute idlingFuelConsumptionPerDisplacement: Real = 0.5;
-                engine.displacement * idlingFuelConsumptionPerDisplacement
-            }
-
-            attribute specificGravityOfGasoline: Real = 0.76;
-            calc def BestFuelConsumptionPerDistance(mass: MassValue, bsfc: Real, tpd_avg:> timePerDistance, distance:>length) f_b : Real {
-                attribute required_power_avg:> power;
-                constraint {
-                    required_power_avg == 1/2 * mass * tpd_avg **(-3) / distance
-                }
-                bsfc * specificGravityOfGasoline * required_power_avg * tpd_avg
-            }
-
-            calc def ComputeBSFC(engine: Engine): Real;
-
-            analysis fuelEconomyAnalysis  {
-                
-                // metadata defined in Annotation Definitions
-                metadata ToolExecution {
-                    toolName = "ModelCenter";
-                    uri = "aserv://localhost/Vehicle/Equation1";
-                }             
-                
-                in attribute scenario: Scenario;
-                // define a series of waypoints
-                
-                subject = vehicle_b;
-                
-                objective fuelEconomyAnalysisObjective {
-                    doc /*the objective of this analysis is to determine whether the vehicle design configuration can 
-                    satisfy the fuel economy requirements*/
-                    require vehicleSpecification::vehicleFuelEconomyRequirements;
-                }
-                /* this is the longhand for a calc
-                calc calc1:TraveledDistance(in=scenario) result;
-                attribute distance=calc1::result;
-                */
-                
-                // specify vehicle_b.engine.displacement;
-                
-                attribute distance = TraveledDistance(scenario);
-                attribute tpd_avg = AverageTravelTimePerDistance(scenario);
-                attribute bsfc = ComputeBSFC(vehicle_b.engine);
-                attribute f_a = BestFuelConsumptionPerDistance(vehicle_b.mass, bsfc, tpd_avg, distance);
-                attribute f_b = IdlingFuelConsumptionPerTime(vehicle_b.engine);
-
-                //return attribute calculatedFuelEconomy:KilometersPerLitre=FuelConsumption(f_a, f_b, tpd_avg) ;
-                return attribute calculatedFuelEconomy:>distancePerVolume=FuelConsumption(f_a, f_b, tpd_avg);
-            }
-        }
-        package ElectricalPowerAnalysis{
-        }
-        package ReliabilityAnalyis{
-        }
-        package VehicleTradeOffAnalysis{
-            /* The following example provides the rationale for selecting the engine4cyl. 
-            The rationale could be contained in the vehicle configuration with the selected engine.
-            The rationale and risk are contained in a metadata library. */
-            
-            @Rationale about engineTradeOffAnalysis::vehicle_b_engine4cyl{
-                explanation = VehicleAnalysis::VehicleTradeOffAnalysis::engineTradeOffAnalysis;          
-                text = "the engine4cyl was evaluated to have a higher objective function compared to the engine6cyl based on the trade-off analyiss"; 
-            }
-            
-            // The following risk for the engine4cyl could have been included as part of the objective evaluaiton criteria
-            
-            @Risk about engineTradeOffAnalysis::vehicle_b_engine4cyl {
-                totalRisk = RiskLevelEnum::medium;
-                technicalRisk = RiskLevelEnum::medium;
-                scheduleRisk = RiskLevelEnum::medium;
-                costRisk = RiskLevelEnum::low;
-            }
-            @RiskLevel about engineTradeOffAnalysis::vehicle_b_engine4cyl::engine::fuelEfficiency {
-                Risk::technicalRisk.probability = 0.3;
-                Risk::technicalRisk.impact = 0.5;
-            }
-            
-            /*
-            The following did not parse.
-            
-            @Risk about engineTradeOffAnalysis::vehicle_b_engine4cyl::engine::fuelEfficiency {
-                technicalRisk {
-                    technicalRisk.probability = 0.3;
-                    technicalRisk.impact = 0.5;
-                }
-            }
-            */
-                
-            public import TradeStudies::*;
-            //objective function with criterion engine mass, engine power, and engine cost
-            calc def EngineEvaluation (engineMass:>ISQ::mass, enginePower:>ISQ::power, engineFuelEfficiency:Real,engineCost:Real) eval:Real;
-            calc def EngineEvaluation_4cyl (engineMass:>ISQ::mass, enginePower:>ISQ::power, engineFuelEfficiency:Real,engineCost:Real) eval:Real;
-            calc def EngineEvaluation_6cyl (engineMass:>ISQ::mass, enginePower:>ISQ::power, engineFuelEfficiency:Real,engineCost:Real) eval:Real;
-            analysis engineTradeOffAnalysis:TradeStudy{
-                subject vehicleAlternatives[2]:>vehicle_b;   
-                
-                part vehicle_b_engine4cyl:>vehicleAlternatives{   
-                    part engine redefines engine{
-                        part cylinders :>> cylinders [4];
-                        attribute mass redefines mass=180 [kg];
-                        attribute peakHorsePower redefines peakHorsePower = 180 [W];
-                        attribute fuelEfficiency redefines fuelEfficiency=.6;
-                        attribute cost redefines cost = 1000;                     
-                    }
-                }
-                part vehicle_b_engine6cyl:>vehicleAlternatives{   
-                    part engine redefines engine{  
-                        part cylinders redefines cylinders [6];
-                        attribute mass redefines mass=220 [kg];
-                        attribute peakHorsePower redefines peakHorsePower = 220 [W];
-                        attribute fuelEfficiency redefines fuelEfficiency=.5;
-                        attribute cost redefines cost = 1500;
-                    }
-                }
-                
-                // the objective includes the objectiveFunction to select the maximum
-                objective :MaximizeObjective;
-                    /*Select vehicle alternative with the engine whose evaluation function returns the max value*/
-                
-                // Use the following if the evaluation function is the same for each alternative
-                /*
-                calc :>> objectiveFunction {
-                    in part vehicle:>vehicle_b;
-                    return attribute eval:Real=EngineEvaluation (vehicle::engine::mass, vehicle::engine::peakHorsePower, vehicle::engine::fuelEfficiency, vehicle::engine::cost);               
-                }
-                */
-                
-                // Use the following if the evaluation function is different for each alternative
-                calc :> evaluationFunction{
-                    in part vehicle:>vehicle_b_engine4cyl;
-                    return attribute eval:Real=EngineEvaluation_4cyl (vehicle.engine.mass, vehicle.engine.peakHorsePower, vehicle.engine.fuelEfficiency, vehicle.engine.cost); 
-                }
-                calc :> evaluationFunction{
-                    in part vehicle:>vehicle_b_engine6cyl;
-                    return attribute eval:Real=EngineEvaluation_6cyl (vehicle.engine.mass, vehicle.engine.peakHorsePower, vehicle.engine.fuelEfficiency, vehicle.engine.cost); 
-                }                                                  
-                return part selectedVehicle:>vehicle_b;
-            }
-        }
-    }
-    package VehicleVerification{
-        public import VehicleConfigurations::VehicleConfiguration_b::**;
-        public import VerificationCaseDefinitions::*;
-        public import VerificationCases1::*;
-        // the following is a model library which contains VerdictKind
-        public import VerificationCases::*;
-        public import VerificationCases::VerificationMethodKind::*;
-        package VerificationCaseDefinitions{
-            verification def MassTest;
-            verification def AccelerationTest;
-            verification def ReliabilityTest;
-        }
-        package VerificationCases1{
-            verification massTests:MassTest {
-                subject = vehicle_b;
-                objective {
-                    verify vehicleSpecification.vehicleMassRequirement{
-                        redefines massActual=weighVehicle.massMeasured;
-                    }
-                }
-                // @ is shorthand for metadata
-                // method kindes are test, demo, analyze, should also include inspection, similarity
-               @ VerificationMethod{
-                    kind = (test, analyze);
-                }
-                action weighVehicle (
-                    out massMeasured:>ISQ::mass);
-                then action evaluatePassFail {
-                    in massMeasured:>ISQ::mass;
-                    out verdict = PassIf(vehicleSpecification::vehicleMassRequirement(vehicle_b));
-                }
-                //return :>> verdict = PassIf(vehicleSpecification::vehicleMassRequirement(vehicle_b));
-            }
-        }
-        package VerificationSystem{
-            part massVerificationSystem{
-                perform massTests;
-                part scale{
-                    perform massTests.weighVehicle;
-                }
-                part operator{
-                    perform massTests.evaluatePassFail;
-                }
-            }
-        }
-    }
+    // R12：研究で使わない分析（VehicleAnalysis）と検証（VehicleVerification）のパッケージを、古い calc def の書き方で文法エラーになるため、各行の頭に //R12 を付けてコメントにした（元の1085〜1355行）
+//R12     package VehicleAnalysis{
+//R12         // recursive import uses double asterisk **
+//R12         public import VehicleConfigurations::VehicleConfiguration_b::**;
+//R12         package FuelEconomyAnalysisModel_ModelCenter{
+//R12             // metadata library
+//R12             public import AnalysisTooling::*;
+//R12             
+//R12             // create indviduals to record analysis results (e.g., output values)
+//R12             individual def Vehicle_2:>Vehicle;
+//R12             individual def Engine_2:>Engine;
+//R12             //individual vehicle_b2:Vehicle_2{
+//R12             individual vehicle_b2:Vehicle_2:>PartsTree::vehicle_b{
+//R12                 //attribute fuelEconomy:Real; 
+//R12                 attribute :>>avgFuelEconomy;
+//R12                 attribute distanceTraveled:LengthValue = 1000 [m];
+//R12                 individual engine_b2:Engine_2 redefines PartsTree::vehicle_b::engine {
+//R12                     attribute :>> peakHorsePower = 200*745.7[W];
+//R12                     attribute :>> fuelEfficiency = .4;                  
+//R12                 }
+//R12             }
+//R12            analysis fuelEconomyAnalysis  {
+//R12                 //return attribute calculatedFuelEconomy:KilometersPerLitre;
+//R12                 return attribute calculatedFuelEconomy:>distancePerVolume;               
+//R12                 subject v:>vehicle_b2;
+//R12                 
+//R12                 objective fuelEconomyAnalysisObjective {
+//R12                     /* the objective of this analysis is to determine whether the vehicle design configuration can 
+//R12                     satisfy the fuel economy requirements */
+//R12                     require vehicleSpecification::vehicleFuelEconomyRequirements;
+//R12                 }
+//R12                 
+//R12                 action fuelConsumption {
+//R12                     metadata ToolExecution {
+//R12                         toolName = "ModelCenter";
+//R12                         uri = "aserv://localhost/sysml2/vehicleModel/fuelConsumption";
+//R12                     }
+//R12                     in power:PowerValue=v.engine_b2.peakHorsePower                  { @ToolVariable { name = "pv"; } }
+//R12                     in fuelEfficiency:Real=v.engine_b2.fuelEfficiency               { @ToolVariable { name = "fuelEff"; } }
+//R12                     in distanceTraveled:LengthValue=v.distanceTraveled              { @ToolVariable { name = "distance"; } }
+//R12                     out fuelEconomy:>distancePerVolume=v.avgFuelEconomy                { @ToolVariable { name = "fuelEconomy"; }}
+//R12                 }
+//R12            }
+//R12         }
+//R12         package FuelEconomyAnalysisModel{
+//R12             public import SampledFunctions::SampledFunction;
+//R12               
+//R12             /*
+//R12             This analysis model was provided by Hisashi Miyashita on January 27, 2021
+//R12               We use the simplest fuel consumption analysis model introduced in:
+//R12               Akcelik, R. "Fuel efficiency and other objectives in traffic system management." Traffic Engineering and Control 22.2 (1981): 54-65. 
+//R12 
+//R12               Fuel consumption rate f can be decomposed to:
+//R12               f = f_a + f_b * tpd_avg,
+//R12               where tpd_avg is average interrupted travel time per unit distance, actually the inverse of the average velocity [t/km];
+//R12               f_a is the best fuel consumption per distance; and
+//R12               f_b is the additional fuel consumption per distance and average travel time, which can be regarded as the idling fuel consumption.
+//R12               Approximately, it is proportional to engine displacement and it ranges from 0.5 to 0.6 [l/hour/litre of engine displacement]
+//R12               according to:
+//R12               Review of the Incidence, Energy Use and Costs of Passenger Vehicle Idling; Gordon W. Taylor, P.Eng. Prepared for the Office of Energy Efficiency, Natural Resources Canada, 2003
+//R12 
+//R12               We assume f_a can be approximated to
+//R12               fuel_consumption / distance = BSFC * SGG * required_power_avg * tpd_avg,
+//R12               where required_power_avg is the required power, and it can be approximately derived from:
+//R12                   total_energy == P_req * tpd_avg * distance == 1/2 * mass / tpd_avg^2
+//R12               This part is computed with BestFuelConsumptionPerDistance calc def.
+//R12 
+//R12               BSFC means Brake-Specific Fuel Consumption, defined as gram/power.  SGG is the specific gravity of gasoline.
+//R12               The high octane gasoline is about 0.76[l/kg].
+//R12             */
+//R12             
+//R12             attribute def Scenario :> SampledFunction {
+//R12                 attribute wayPoint[1..*] {
+//R12                     attribute elapseTime[1] :> ISQ::time;
+//R12                     attribute position[1] :> ISQ::distance;
+//R12                 }
+//R12             }
+//R12 
+//R12             //calc def FuelConsumption (bestFuelConsumption: Real, idlingFuelConsumption: Real, tpd_avg: Real) : KilometersPerLitre {
+//R12             calc def FuelConsumption (bestFuelConsumption: Real, idlingFuelConsumption: Real, tpd_avg:>timePerDistance) :> distancePerVolume {
+//R12                 attribute f = bestFuelConsumption + idlingFuelConsumption * tpd_avg;
+//R12                 1/f
+//R12             }
+//R12             calc def AverageTravelTimePerDistance(scenario: Scenario) tpd_avg:>timePerDistance;
+//R12             calc def TraveledDistance(scenario: Scenario) distance:> length;
+//R12             calc def IdlingFuelConsumptionPerTime(engine: Engine) f_a : Real {
+//R12                 attribute idlingFuelConsumptionPerDisplacement: Real = 0.5;
+//R12                 engine.displacement * idlingFuelConsumptionPerDisplacement
+//R12             }
+//R12 
+//R12             attribute specificGravityOfGasoline: Real = 0.76;
+//R12             calc def BestFuelConsumptionPerDistance(mass: MassValue, bsfc: Real, tpd_avg:> timePerDistance, distance:>length) f_b : Real {
+//R12                 attribute required_power_avg:> power;
+//R12                 constraint {
+//R12                     required_power_avg == 1/2 * mass * tpd_avg **(-3) / distance
+//R12                 }
+//R12                 bsfc * specificGravityOfGasoline * required_power_avg * tpd_avg
+//R12             }
+//R12 
+//R12             calc def ComputeBSFC(engine: Engine): Real;
+//R12 
+//R12             analysis fuelEconomyAnalysis  {
+//R12                 
+//R12                 // metadata defined in Annotation Definitions
+//R12                 metadata ToolExecution {
+//R12                     toolName = "ModelCenter";
+//R12                     uri = "aserv://localhost/Vehicle/Equation1";
+//R12                 }             
+//R12                 
+//R12                 in attribute scenario: Scenario;
+//R12                 // define a series of waypoints
+//R12                 
+//R12                 subject = vehicle_b;
+//R12                 
+//R12                 objective fuelEconomyAnalysisObjective {
+//R12                     doc /*the objective of this analysis is to determine whether the vehicle design configuration can 
+//R12                     satisfy the fuel economy requirements*/
+//R12                     require vehicleSpecification::vehicleFuelEconomyRequirements;
+//R12                 }
+//R12                 /* this is the longhand for a calc
+//R12                 calc calc1:TraveledDistance(in=scenario) result;
+//R12                 attribute distance=calc1::result;
+//R12                 */
+//R12                 
+//R12                 // specify vehicle_b.engine.displacement;
+//R12                 
+//R12                 attribute distance = TraveledDistance(scenario);
+//R12                 attribute tpd_avg = AverageTravelTimePerDistance(scenario);
+//R12                 attribute bsfc = ComputeBSFC(vehicle_b.engine);
+//R12                 attribute f_a = BestFuelConsumptionPerDistance(vehicle_b.mass, bsfc, tpd_avg, distance);
+//R12                 attribute f_b = IdlingFuelConsumptionPerTime(vehicle_b.engine);
+//R12 
+//R12                 //return attribute calculatedFuelEconomy:KilometersPerLitre=FuelConsumption(f_a, f_b, tpd_avg) ;
+//R12                 return attribute calculatedFuelEconomy:>distancePerVolume=FuelConsumption(f_a, f_b, tpd_avg);
+//R12             }
+//R12         }
+//R12         package ElectricalPowerAnalysis{
+//R12         }
+//R12         package ReliabilityAnalyis{
+//R12         }
+//R12         package VehicleTradeOffAnalysis{
+//R12             /* The following example provides the rationale for selecting the engine4cyl. 
+//R12             The rationale could be contained in the vehicle configuration with the selected engine.
+//R12             The rationale and risk are contained in a metadata library. */
+//R12             
+//R12             @Rationale about engineTradeOffAnalysis::vehicle_b_engine4cyl{
+//R12                 explanation = VehicleAnalysis::VehicleTradeOffAnalysis::engineTradeOffAnalysis;          
+//R12                 text = "the engine4cyl was evaluated to have a higher objective function compared to the engine6cyl based on the trade-off analyiss"; 
+//R12             }
+//R12             
+//R12             // The following risk for the engine4cyl could have been included as part of the objective evaluaiton criteria
+//R12             
+//R12             @Risk about engineTradeOffAnalysis::vehicle_b_engine4cyl {
+//R12                 totalRisk = RiskLevelEnum::medium;
+//R12                 technicalRisk = RiskLevelEnum::medium;
+//R12                 scheduleRisk = RiskLevelEnum::medium;
+//R12                 costRisk = RiskLevelEnum::low;
+//R12             }
+//R12             @RiskLevel about engineTradeOffAnalysis::vehicle_b_engine4cyl::engine::fuelEfficiency {
+//R12                 Risk::technicalRisk.probability = 0.3;
+//R12                 Risk::technicalRisk.impact = 0.5;
+//R12             }
+//R12             
+//R12             /*
+//R12             The following did not parse.
+//R12             
+//R12             @Risk about engineTradeOffAnalysis::vehicle_b_engine4cyl::engine::fuelEfficiency {
+//R12                 technicalRisk {
+//R12                     technicalRisk.probability = 0.3;
+//R12                     technicalRisk.impact = 0.5;
+//R12                 }
+//R12             }
+//R12             */
+//R12                 
+//R12             public import TradeStudies::*;
+//R12             //objective function with criterion engine mass, engine power, and engine cost
+//R12             calc def EngineEvaluation (engineMass:>ISQ::mass, enginePower:>ISQ::power, engineFuelEfficiency:Real,engineCost:Real) eval:Real;
+//R12             calc def EngineEvaluation_4cyl (engineMass:>ISQ::mass, enginePower:>ISQ::power, engineFuelEfficiency:Real,engineCost:Real) eval:Real;
+//R12             calc def EngineEvaluation_6cyl (engineMass:>ISQ::mass, enginePower:>ISQ::power, engineFuelEfficiency:Real,engineCost:Real) eval:Real;
+//R12             analysis engineTradeOffAnalysis:TradeStudy{
+//R12                 subject vehicleAlternatives[2]:>vehicle_b;   
+//R12                 
+//R12                 part vehicle_b_engine4cyl:>vehicleAlternatives{   
+//R12                     part engine redefines engine{
+//R12                         part cylinders :>> cylinders [4];
+//R12                         attribute mass redefines mass=180 [kg];
+//R12                         attribute peakHorsePower redefines peakHorsePower = 180 [W];
+//R12                         attribute fuelEfficiency redefines fuelEfficiency=.6;
+//R12                         attribute cost redefines cost = 1000;                     
+//R12                     }
+//R12                 }
+//R12                 part vehicle_b_engine6cyl:>vehicleAlternatives{   
+//R12                     part engine redefines engine{  
+//R12                         part cylinders redefines cylinders [6];
+//R12                         attribute mass redefines mass=220 [kg];
+//R12                         attribute peakHorsePower redefines peakHorsePower = 220 [W];
+//R12                         attribute fuelEfficiency redefines fuelEfficiency=.5;
+//R12                         attribute cost redefines cost = 1500;
+//R12                     }
+//R12                 }
+//R12                 
+//R12                 // the objective includes the objectiveFunction to select the maximum
+//R12                 objective :MaximizeObjective;
+//R12                     /*Select vehicle alternative with the engine whose evaluation function returns the max value*/
+//R12                 
+//R12                 // Use the following if the evaluation function is the same for each alternative
+//R12                 /*
+//R12                 calc :>> objectiveFunction {
+//R12                     in part vehicle:>vehicle_b;
+//R12                     return attribute eval:Real=EngineEvaluation (vehicle::engine::mass, vehicle::engine::peakHorsePower, vehicle::engine::fuelEfficiency, vehicle::engine::cost);               
+//R12                 }
+//R12                 */
+//R12                 
+//R12                 // Use the following if the evaluation function is different for each alternative
+//R12                 calc :> evaluationFunction{
+//R12                     in part vehicle:>vehicle_b_engine4cyl;
+//R12                     return attribute eval:Real=EngineEvaluation_4cyl (vehicle.engine.mass, vehicle.engine.peakHorsePower, vehicle.engine.fuelEfficiency, vehicle.engine.cost); 
+//R12                 }
+//R12                 calc :> evaluationFunction{
+//R12                     in part vehicle:>vehicle_b_engine6cyl;
+//R12                     return attribute eval:Real=EngineEvaluation_6cyl (vehicle.engine.mass, vehicle.engine.peakHorsePower, vehicle.engine.fuelEfficiency, vehicle.engine.cost); 
+//R12                 }                                                  
+//R12                 return part selectedVehicle:>vehicle_b;
+//R12             }
+//R12         }
+//R12     }
+//R12     package VehicleVerification{
+//R12         public import VehicleConfigurations::VehicleConfiguration_b::**;
+//R12         public import VerificationCaseDefinitions::*;
+//R12         public import VerificationCases1::*;
+//R12         // the following is a model library which contains VerdictKind
+//R12         public import VerificationCases::*;
+//R12         public import VerificationCases::VerificationMethodKind::*;
+//R12         package VerificationCaseDefinitions{
+//R12             verification def MassTest;
+//R12             verification def AccelerationTest;
+//R12             verification def ReliabilityTest;
+//R12         }
+//R12         package VerificationCases1{
+//R12             verification massTests:MassTest {
+//R12                 subject = vehicle_b;
+//R12                 objective {
+//R12                     verify vehicleSpecification.vehicleMassRequirement{
+//R12                         redefines massActual=weighVehicle.massMeasured;
+//R12                     }
+//R12                 }
+//R12                 // @ is shorthand for metadata
+//R12                 // method kindes are test, demo, analyze, should also include inspection, similarity
+//R12                @ VerificationMethod{
+//R12                     kind = (test, analyze);
+//R12                 }
+//R12                 action weighVehicle (
+//R12                     out massMeasured:>ISQ::mass);
+//R12                 then action evaluatePassFail {
+//R12                     in massMeasured:>ISQ::mass;
+//R12                     out verdict = PassIf(vehicleSpecification::vehicleMassRequirement(vehicle_b));
+//R12                 }
+//R12                 //return :>> verdict = PassIf(vehicleSpecification::vehicleMassRequirement(vehicle_b));
+//R12             }
+//R12         }
+//R12         package VerificationSystem{
+//R12             part massVerificationSystem{
+//R12                 perform massTests;
+//R12                 part scale{
+//R12                     perform massTests.weighVehicle;
+//R12                 }
+//R12                 part operator{
+//R12                     perform massTests.evaluatePassFail;
+//R12                 }
+//R12             }
+//R12         }
+//R12     }
     package VehicleIndividuals{
         // VehicleRoadContext_1 subclasses GenericContext::Context with spatial reference and time attribute
         individual a:VehicleRoadContext_1{

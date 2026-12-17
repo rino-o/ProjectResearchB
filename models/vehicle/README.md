@@ -12,7 +12,7 @@
 | `vehicle_model_202103_annexB.sysml` | 2021年3月版の全体ファイル。2026/12/17 に先輩から改めてもらったもの（元の名前 `202103_SysML v2 Spec Annex B VehicleModel.sysml`）。`vehicle_model_20210322.sysml` とは**燃費の要求の2行（511・517行）だけ違う**：こちらは `25@[km/L]`・`30@[km/L]`、`vehicle_model_20210322.sysml` と `sysml_input` は `25; //@[mpg]`・`30; //@[mpg]`（単位なし）。どちらが正しい3月版かは先輩に確認中 |
 | `vehiclemodell_202104.sysml` | 2021年4月版（2026/12/17 に先輩から改めてもらったものと同じだった） |
 | `vehicle_model_202111.sysml` | **2021年11月版の全体ファイル**（1706行、`Definitions` 入り）。2026/12/17 に先輩からもらった（元の名前 `202111_.sysml`）。中の `VehicleConfiguration_b::PartsTree` と `Requirements` は `sysml_input` の11月版（A2・R2）と字下げ以外同じ |
-| `vehicle_model_202111_syson.sysml` | 11月版の全体ファイルのコピーの書き方を直したもの（2026/12/17）。直した規則は R1（49か所）・R9（1か所、78行）・R10（1か所、1062行）・R11（1行足した） |
+| `vehicle_model_202111_syson.sysml` | 11月版の全体ファイルのコピーの書き方を直したもの（2026/12/17）。直した規則は R1（49か所）・R9（1か所、78行）・R10（1か所、1062行）・R11（1行足した）・R12（元の1085〜1355行をコメントにした） |
 | `vehicle_model_202209.sysml` | 2022年9月版（2026/12/17 に先輩から改めてもらったものと同じだった） |
 | `vehicle_model_202209_syson.sysml` | 2022年9月版の書き方を直したもの（2026/12/10）。直した規則は下の R1・R10 |
 
@@ -33,6 +33,7 @@
 | R9 | `do vehicle::senseTemperature(out temp);` | `do vehicle.senseTemperature;` | **変わる**：`out temp` の受け取りが消える。`temp` は引用符つきの名前 `'when(temp>vehicle::Tmax)'` の中にしか出てこないので、検査には影響しない見込み。元の行はコメントに残した | 20210322（1か所、`States` の中）、202111（1か所、`Vehicle` の定義の中の状態） | 20210322 の1回目の取り込み（2026/12/16）で文法エラー・関係する警告なし |
 | R10 | 接続の端の後ろの多重度 `connect a [1] to b [1];` | `connect [1] a to [1] b;` | 変わらない | 202209（6か所）、202111（1か所） | 202209 で確認済み |
 | R11 | `sum(...)` を `import ScalarFunctions::*;` で使う | `public import NumericalFunctions::*;` を足す（元の import は残す） | 変わらない（今の標準ライブラリでは `sum` が `NumericalFunctions` にある。GitHub の SysML-v2-Release で確かめた） | 20210322・202111（1行ずつ足した） | 20210322 の2回目の取り込み（2026/12/16）で `sum` の警告が消えた |
+| R12 | 研究で使わないパッケージの中に、今の文法で読めない書き方が多い（例：`calc def F (a: Real, b: Real) : Real { ... }` のような引数の書き方） | そのパッケージの各行の頭に `//R12 ` を付けてコメントにする | **変わる**：そのパッケージがモデルから消える。部品ツリー・要求には関係しない場所に限る | 202111（`VehicleAnalysis`・`VehicleVerification`、元の1085〜1355行） | 未確認 |
 
 ### 直していないもの（意図して残した）
 
