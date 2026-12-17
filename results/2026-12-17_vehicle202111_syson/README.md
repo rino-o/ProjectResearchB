@@ -13,4 +13,5 @@
 | --- | --- | --- | --- |
 | 1 | R1・R10・R11 | 79行目で文法エラー（`do senseTemperature (out temp);`）。後ろが捨てられ、名前が見つからない警告が大量に出た | `import_report_try1.txt` |
 | 2 | ＋R9 | 1163行目で文法エラー（`calc def FuelConsumption (a: Real, ...) :> ... { }` の古い引数の書き方）。分析のパッケージ `VehicleAnalysis` の中 | `import_report_try2.txt` |
-| 3 | ＋R12（`VehicleAnalysis`・`VehicleVerification` をコメントにした） | 未実施 | |
+| 3 | ＋R12（`VehicleAnalysis`・`VehicleVerification` をコメントにした） | 1658行目で文法エラー（`filter @Safety && Safety::isMandatory;` の `&&`）。`SafetyandSecurityGroups` の中で、ほぼ最後の部分。名前が見つからない警告は15件（定義の中の単位・座標系・状態の遷移など。部品ツリー・要求には出ていない） | `import_report_try3.txt` |
+| 4 | ＋R13（`&&` → `and`） | 未実施 | |
