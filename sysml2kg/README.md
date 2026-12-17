@@ -64,3 +64,11 @@ python fetch_sysml.py --api http://localhost:9000 --project-name Vehicle
 ## link_unchanged.py（2026/12/17）
 
 抽象と具体のモデル（SysON の API の JSON）を読み、見る範囲の中の部品・要求で「名前の道と型が同じ」ものを `prb:unchanged`（具体 → 抽象）で結ぶ。結果は TTL（矢印）と CSV（全要素の一覧。結ばれなかったものも入る）。使い方はファイルの先頭と `results/2026-12-17_unchanged_202103_202111/README.md` にある。
+
+## add_vertical.py（2026/12/17）
+
+人が決めた詳細化関係・導出関係を CSV に書いて渡すと、qualifiedName から要素を探して `prb:refines`・`prb:derives`（具体 → 抽象）の TTL にする。例：`results/2026-12-17_vertical_202103_202111/`。
+
+## build_kg.py（2026/12/17）
+
+モデルの JSON-LD と矢印の TTL を1つの KG（Turtle、`.gz` なら縮める）にまとめ、矢印の両端が KG の中にあるかを確かめる。例：`results/2026-12-17_kg_202103_202111/`。

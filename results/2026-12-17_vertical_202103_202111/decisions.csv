@@ -1,0 +1,3 @@
+relation,concrete,abstract,note
+refines,sfriedenthal_VehicleModel_1_simplified::VehicleConfigurations::VehicleConfiguration_b::Requirements::engineSpecification::torqueGenerationRequirement,VehicleModel::VehicleConfigurations::VehicleConfiguration_b::Requirements::vehicle_b_SpecificationContext::engineSpecification::torqueGeneration,2026/12/17 決定。同じ要求を、どの動きの話かまで決めて言い直したもの
+refines,sfriedenthal_VehicleModel_1_simplified::VehicleConfigurations::VehicleConfiguration_b::Requirements::engineSpecification::drivePowerOutputRequirement,VehicleModel::VehicleConfigurations::VehicleConfiguration_b::Requirements::vehicle_b_SpecificationContext::engineSpecification::drivePowerInterface,2026/12/17 決定。トルクを変速機に渡す要求を、接続口を用意すると具体的に言い直したもの
