@@ -60,3 +60,7 @@ python fetch_sysml.py --api http://localhost:9000 --project-name Vehicle
 - 要素 IRI は `https://example.org/sysml/element/<UUID>`。変える場合は `fetch_sysml.py` の `BASE` を編集。
 - `ScalarValues::Real` などの標準ライブラリ要素は API の応答に含まれないため、名前のない参照先ノードとして残ります。
 - サンプルを作り直すときは `python sample\make_sample.py`。
+
+## link_unchanged.py（2026/12/17）
+
+抽象と具体のモデル（SysON の API の JSON）を読み、見る範囲の中の部品・要求で「名前の道と型が同じ」ものを `prb:unchanged`（具体 → 抽象）で結ぶ。結果は TTL（矢印）と CSV（全要素の一覧。結ばれなかったものも入る）。使い方はファイルの先頭と `results/2026-12-17_unchanged_202103_202111/README.md` にある。
