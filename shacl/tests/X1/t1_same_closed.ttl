@@ -1,0 +1,14 @@
+# X1 の単体テスト：きちんと対応している
+# 中身：3月版：エンジンが「トルクを出す」を満たす。11月版：同じエンジンが同じ「トルクを出す」を満たす（どちらも同じ関係）
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# 3月版（R1・A1）
+ex:torque_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engine_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torque_mar .
+# 11月版（R2・A2）
+ex:torque_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torque_mar .
+ex:engine_nov  a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:engine_mar ; prb:satisfies ex:torque_nov .

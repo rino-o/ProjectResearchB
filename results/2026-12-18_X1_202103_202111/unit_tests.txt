@@ -1,0 +1,23 @@
+== H1（ルール：/home/user/ProjectResearchB/shacl/rules/H1.ttl）
+  OK  t1_direct              直接満たす        期待：報告なし
+  OK  t2_group_two_levels    2段上のまとめ経由    期待：報告なし
+  OK  t3_partial             一部だけ満たす      期待：Violation r2
+  OK  t4_no_arrow            矢印なし         期待：Violation r
+  OK  t5_other_level_only    別の段の部品だけ     期待：Violation r
+  OK  t6_out_of_scope        範囲の外は見ない     期待：報告なし
+== H2（ルール：/home/user/ProjectResearchB/shacl/rules/H2.ttl）
+  OK  t1_direct              直接満たす        期待：報告なし
+  OK  t2_group_two_levels    2段上のまとめ経由    期待：報告なし
+  OK  t3_partial             一部だけ満たす      期待：Violation r2
+  OK  t4_no_arrow            矢印なし         期待：Violation r
+  OK  t5_other_level_only    別の段の部品だけ     期待：Violation r
+  OK  t6_out_of_scope        範囲の外は見ない     期待：報告なし
+== X1（ルール：/home/user/ProjectResearchB/shacl/rules/X1.ttl）
+  OK  t1_same_closed         きちんと対応している   期待：報告なし
+  OK  t2_group_refines_closed まとめの要求を通して対応している 期待：報告なし
+  OK  t3_left_to_other_rules 他のルールが報告するもの 期待：報告なし
+  OK  t4_mismatch_same       対応がずれている     期待：Violation torque_nov・motor_nov
+  OK  t5_one_of_two_mismatch 2つの部品のうち1つだけずれている 期待：Violation torque_nov・motor_nov
+  OK  t6_mismatch_derived    導出された要求で、対応がずれている 期待：Violation maxTorque_nov・motor_nov
+
+結果：すべて一致

@@ -1,0 +1,15 @@
+# X1 の単体テスト：対応がずれている
+# 中身：3月版：エンジンが「トルクを出す」を満たす。11月版：「トルクを出す」（同じ関係）を満たすのはモーターで、モーターは3月版のバッテリーを詳細化したもの
+# 期待する結果：違反 1 件（torque_nov と motor_nov）
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# 3月版
+ex:torque_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engine_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torque_mar .
+ex:battery_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+# 11月版
+ex:torque_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torque_mar .
+ex:motor_nov   a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:battery_mar ; prb:satisfies ex:torque_nov .

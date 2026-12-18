@@ -1,0 +1,7 @@
+test,example,rule,focus,value,severity
+t1_same_closed,きちんと対応している,X1,,,
+t2_group_refines_closed,まとめの要求を通して対応している,X1,,,
+t3_left_to_other_rules,他のルールが報告するもの,X1,,,
+t4_mismatch_same,対応がずれている,X1,torque_nov,motor_nov,Violation
+t5_one_of_two_mismatch,2つの部品のうち1つだけずれている,X1,torque_nov,motor_nov,Violation
+t6_mismatch_derived,導出された要求で、対応がずれている,X1,maxTorque_nov,motor_nov,Violation

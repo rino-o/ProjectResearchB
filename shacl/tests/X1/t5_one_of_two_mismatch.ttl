@@ -1,0 +1,20 @@
+# X1 の単体テスト：2つの部品のうち1つだけずれている
+# 中身：11月版でエンジンとモーターの両方が「トルクを出す」を満たす。エンジンは「トルクを出す」を直接満たし、3月版のエンジンとつながる（対応している）。
+#       モーターはまとめの要求「エンジンの要求」を満たし（中の「トルクを出す」も満たす）、3月版のバッテリーとつながる（ずれ）
+#       （11月版の側でまとめを数え忘れると、モーターのずれを見逃すので、それに気づくため）
+# 期待する結果：違反 1 件（torque_nov と motor_nov）
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# 3月版
+ex:engineReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:torque_mar    a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:engineReq_mar .
+ex:engine_mar    a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torque_mar .
+ex:battery_mar   a sysml:PartUsage ; prb:inModel prb:A1 .
+# 11月版
+ex:engineReq_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:engineReq_mar .
+ex:torque_nov    a sysml:RequirementUsage ; prb:inModel prb:R2 ; sysml:owningType ex:engineReq_nov ; prb:unchanged ex:torque_mar .
+ex:engine_nov    a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:engine_mar ; prb:satisfies ex:torque_nov .
+ex:motor_nov     a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:battery_mar ; prb:satisfies ex:engineReq_nov .
