@@ -72,3 +72,11 @@ python fetch_sysml.py --api http://localhost:9000 --project-name Vehicle
 ## build_kg.py（2026/12/17）
 
 モデルの JSON-LD と矢印の TTL を1つの KG（Turtle、`.gz` なら縮める）にまとめ、矢印の両端が KG の中にあるかを確かめる。例：`results/2026-12-17_kg_202103_202111/`。
+
+## mark_models.py（2026/12/18）
+
+モデルごとの入口（`--part-entry`・`--req-entry` に `モデル名=qualifiedName`）を受け取り、入口の下の部品の使用・要求の使用に所属の印 `prb:inModel`（`prb:R1`・`prb:A1`・`prb:R2`・`prb:A2`）を付ける TTL を作る。部品の入口からは部品の使用だけ、要求の入口からは要求の使用だけに付ける。例：`results/2026-12-18_kg_202103_202111/`。
+
+## add_satisfies.py（2026/12/18）
+
+満たす関係（`SatisfyRequirementUsage`）を元の JSON から読み、上の層の短い矢印 `prb:satisfies`（部品 → 要求）と、どの satisfy から作ったかを指す `prb:source`（`rdf:Statement` に付ける）の TTL を作る。鎖（`vehicle_b.engine`）はたどり着く先、上書きした部品は上書きの元へたどる。例：`results/2026-12-18_kg_202103_202111/`。

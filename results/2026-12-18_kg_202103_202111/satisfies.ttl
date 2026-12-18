@@ -1,0 +1,23 @@
+@prefix prb: <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+<https://example.org/sysml/element/d482e3d2-bbe2-4372-9847-2aa12a339cea> prb:satisfies <https://example.org/sysml/element/21b6974b-8022-4b1c-be89-e7df1437099e> .
+[] a rdf:Statement ; rdf:subject <https://example.org/sysml/element/d482e3d2-bbe2-4372-9847-2aa12a339cea> ; rdf:predicate prb:satisfies ;
+   rdf:object <https://example.org/sysml/element/21b6974b-8022-4b1c-be89-e7df1437099e> ; prb:source <https://example.org/sysml/element/c2e27faa-c06b-4906-b16c-844928f3c938> .
+
+<https://example.org/sysml/element/d482e3d2-bbe2-4372-9847-2aa12a339cea> prb:satisfies <https://example.org/sysml/element/8229b86d-8154-434a-b475-36f86e057cb2> .
+[] a rdf:Statement ; rdf:subject <https://example.org/sysml/element/d482e3d2-bbe2-4372-9847-2aa12a339cea> ; rdf:predicate prb:satisfies ;
+   rdf:object <https://example.org/sysml/element/8229b86d-8154-434a-b475-36f86e057cb2> ; prb:source <https://example.org/sysml/element/e64d0941-ebf9-4ea4-85bf-d9ef2a7f4009> .
+
+<https://example.org/sysml/element/abb37907-3513-45d1-b1e3-708bdadc185e> prb:satisfies <https://example.org/sysml/element/95cc0419-ee32-484f-a5f0-a9deae725036> .
+[] a rdf:Statement ; rdf:subject <https://example.org/sysml/element/abb37907-3513-45d1-b1e3-708bdadc185e> ; rdf:predicate prb:satisfies ;
+   rdf:object <https://example.org/sysml/element/95cc0419-ee32-484f-a5f0-a9deae725036> ; prb:source <https://example.org/sysml/element/00946469-3ffa-4290-b73d-9347cc873996> .
+
+<https://example.org/sysml/element/2b80fc11-7d4a-443b-9eaa-e22f47937028> prb:satisfies <https://example.org/sysml/element/b48f12a9-a516-4eb3-b55d-752b74209205> .
+[] a rdf:Statement ; rdf:subject <https://example.org/sysml/element/2b80fc11-7d4a-443b-9eaa-e22f47937028> ; rdf:predicate prb:satisfies ;
+   rdf:object <https://example.org/sysml/element/b48f12a9-a516-4eb3-b55d-752b74209205> ; prb:source <https://example.org/sysml/element/22012cf1-6024-47f6-8337-09d0e7a80120> .
+
+<https://example.org/sysml/element/ff93638a-7d64-4b89-9d5b-180dae2d2dda> prb:satisfies <https://example.org/sysml/element/31e6f958-c2f3-4225-b87a-9db2577f6e61> .
+[] a rdf:Statement ; rdf:subject <https://example.org/sysml/element/ff93638a-7d64-4b89-9d5b-180dae2d2dda> ; rdf:predicate prb:satisfies ;
+   rdf:object <https://example.org/sysml/element/31e6f958-c2f3-4225-b87a-9db2577f6e61> ; prb:source <https://example.org/sysml/element/1f70c05f-1301-4041-8264-8c9461beb8b5> .
+

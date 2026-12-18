@@ -6,6 +6,8 @@
     --jsonld output/vehicle20210322.jsonld --jsonld output/vehicle202111.jsonld \
     --ttl results/2026-12-17_unchanged_202103_202111/unchanged.ttl \
     --ttl results/2026-12-17_vertical_202103_202111/vertical.ttl \
+    --ttl results/2026-12-18_kg_202103_202111/in_model.ttl \
+    --ttl results/2026-12-18_kg_202103_202111/satisfies.ttl \
     --out output/kg.ttl.gz
 
 --out の名前が .gz で終わるときは gzip で縮めて書く。
@@ -41,6 +43,25 @@ def main():
         dangling = [(s, o) for s, o in pairs
                     if (s, RDF.type, None) not in g or (o, RDF.type, None) not in g]
         print(f"prb:{p:<9} {len(pairs):>4} 本（端が見つからないもの {len(dangling)}）")
+
+    # 上の層の満たす関係（部品 → 要求）と、元の satisfy を指す prb:source
+    pairs = list(g.subject_objects(PRB.satisfies))
+    dangling = [(s, o) for s, o in pairs
+                if (s, RDF.type, None) not in g or (o, RDF.type, None) not in g]
+    sources = list(g.subject_objects(PRB.source))
+    no_src = [(s, o) for s, o in sources if (o, RDF.type, None) not in g]
+    print(f"prb:satisfies {len(pairs):>4} 本（端が見つからないもの {len(dangling)}、"
+          f"prb:source {len(sources)} 本、元が見つからないもの {len(no_src)}）")
+
+    # 4モデルの印
+    marks = {}
+    for s, o in g.subject_objects(PRB.inModel):
+        key = str(o).split("#")[-1]
+        marks[key] = marks.get(key, 0) + 1
+    no_type = [s for s in g.subjects(PRB.inModel, None) if (s, RDF.type, None) not in g]
+    if marks:
+        print("prb:inModel  " + "、".join(f"{k} {v}" for k, v in sorted(marks.items()))
+              + f"（型のない要素 {len(no_type)}）")
 
     os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
     data = g.serialize(format="turtle").encode("utf-8")
