@@ -1,0 +1,12 @@
+# V3 の単体テスト：まとめの基準：入ってこない
+# 中身：3月版のまとめ「ブレーキの要求」に、どこからも矢印が入ってこない。中の「止まる」には11月版から同じ関係で入ってくる
+#       （一番下のルールから見ると「一番下ではない」に変えた例）
+# 期待する結果：Warning brakeReq_mar
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:brakeReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:stop_mar a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:brakeReq_mar .
+ex:stop_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:stop_mar .

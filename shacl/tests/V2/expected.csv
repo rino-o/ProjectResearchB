@@ -1,0 +1,6 @@
+test,example,rule,focus,severity
+t1_base_new_part,基準：増えた部品,V2,cruise_nov,Warning
+t2_unchanged,矢印が同じ関係,V2,,
+t3_refines,矢印が詳細化関係,V2,,
+t4_other_level_only,つながる先が11月版の部品だけ,V2,cruise_nov,Warning
+t5_not_A2,11月版の部品ではない,V2,,

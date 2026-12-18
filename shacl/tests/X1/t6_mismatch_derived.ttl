@@ -1,0 +1,15 @@
+# X1 の単体テスト：導出された要求で、対応がずれている
+# 中身：テスト4と同じだが、11月版の要求は3月版の「トルクを出す」から導出された新しい要求「最大トルク 300Nm」
+# 期待する結果：違反 1 件（maxTorque_nov と motor_nov）
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# 3月版
+ex:torque_mar     a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engine_mar     a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torque_mar .
+ex:battery_mar    a sysml:PartUsage ; prb:inModel prb:A1 .
+# 11月版
+ex:maxTorque_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:derives ex:torque_mar .
+ex:motor_nov      a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:battery_mar ; prb:satisfies ex:maxTorque_nov .

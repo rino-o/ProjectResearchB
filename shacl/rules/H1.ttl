@@ -1,0 +1,43 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix prbr:  <https://github.com/rino-o/ProjectResearch/rules#> .
+
+# H1（水平・抜け）
+# 条件：R1 の一番下の要求（中に要求を持たないもの）は、自分か、owningType をたどった上のまとめの要求のどれかが、A1（同じ段）の部品に満たされている。まとめの要求そのものは確かめない（2026/12/17 に決定）。
+# 根拠：Cleland-Huang ら 2013 p.24（要求が設計を決め、縛る）
+
+prbr:H1Shape
+    a sh:NodeShape ;
+    rdfs:label "H1" ;
+    sh:targetClass sysml:RequirementUsage ;
+    sh:severity sh:Violation ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "H1：R1 の一番下の要求を満たす A1 の部品がない（上のまとめの要求を通しても）" ;
+        sh:prefixes prbr:prefixes ;
+        sh:select """
+        SELECT $this WHERE {
+            # R1 の要求だけを見る
+            $this prb:inModel prb:R1 .
+            # 一番下の要求だけを見る（中に要求を持つまとめは確かめない）
+            FILTER NOT EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            # 満たされていなければ報告する
+            FILTER NOT EXISTS {
+                $this sysml:owningType* ?req .
+                ?req a sysml:RequirementUsage .
+                ?part prb:satisfies ?req ;
+                      prb:inModel prb:A1 .
+            }
+        }
+        """ ;
+    ] .
+
+prbr:prefixes
+    sh:declare
+        [ sh:prefix "sysml" ; sh:namespace "https://www.omg.org/spec/sysml/vocabulary#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] ,
+        [ sh:prefix "prb" ; sh:namespace "https://github.com/rino-o/ProjectResearch/vocab#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] .

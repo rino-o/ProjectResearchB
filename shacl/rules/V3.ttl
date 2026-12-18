@@ -1,0 +1,67 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix prbr:  <https://github.com/rino-o/ProjectResearch/rules#> .
+
+# V3（垂直・抽象から見た抜け）：R1 のすべての要求は、R2 の要求のどれかと垂直の関係でつながっている（取りこぼしがない）
+# 数え方：その要求自身へ入ってくる矢印（同じ関係・詳細化関係・導出関係、R2 の要求から）だけを数える。まとめの要求も確かめる
+# 重さ（2026/12/18 に決定）：一番下の要求は違反。まとめ（中に要求を持つ要求）は警告。
+#   まとめの中身は中の要求なので、中がすべてつながっていれば中身は失われていない（整理し直しの可能性があり判断が要る）。
+#   中がつながっていなければ、中の要求が違反として出る
+# 根拠：Cleland-Huang ら 2013 p.26。補強に Darimont & van Lamsweerde 1996（詳細化の完全性）
+
+prbr:V3LeafShape
+    a sh:NodeShape ;
+    rdfs:label "V3" ;
+    sh:targetClass sysml:RequirementUsage ;
+    sh:severity sh:Violation ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "V3：R1 の一番下の要求に、R2 のどの要求からも垂直の関係が入ってこない（取りこぼし）" ;
+        sh:prefixes prbr:prefixes ;
+        sh:select """
+        SELECT $this WHERE {
+            $this prb:inModel prb:R1 .
+            # 一番下の要求だけ
+            FILTER NOT EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            FILTER NOT EXISTS {
+                ?r (prb:unchanged|prb:refines|prb:derives) $this .
+                ?r prb:inModel prb:R2 .
+            }
+        }
+        """ ;
+    ] .
+
+prbr:V3GroupShape
+    a sh:NodeShape ;
+    rdfs:label "V3" ;
+    sh:targetClass sysml:RequirementUsage ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "V3：R1 のまとめの要求に、R2 のどの要求からも垂直の関係が入ってこない（中の要求のつながりを見て判断する）" ;
+        sh:prefixes prbr:prefixes ;
+        sh:select """
+        SELECT $this WHERE {
+            $this prb:inModel prb:R1 .
+            # まとめの要求だけ
+            FILTER EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            FILTER NOT EXISTS {
+                ?r (prb:unchanged|prb:refines|prb:derives) $this .
+                ?r prb:inModel prb:R2 .
+            }
+        }
+        """ ;
+    ] .
+
+prbr:prefixes
+    sh:declare
+        [ sh:prefix "sysml" ; sh:namespace "https://www.omg.org/spec/sysml/vocabulary#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] ,
+        [ sh:prefix "prb" ; sh:namespace "https://github.com/rino-o/ProjectResearch/vocab#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] .

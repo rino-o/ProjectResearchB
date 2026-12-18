@@ -1,0 +1,10 @@
+# V3 の単体テスト：一番下：導出関係で入ってくる
+# 中身：「駐車ブレーキを保つ」に、11月版の要求から導出関係で入ってくる
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:parkBrake_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:parkBrake_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:derives ex:parkBrake_mar .

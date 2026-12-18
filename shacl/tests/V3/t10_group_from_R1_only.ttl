@@ -1,0 +1,13 @@
+# V3 の単体テスト：まとめ：3月版の要求からだけ入ってくる
+# 中身：「ブレーキの要求」に、3月版の「ブレーキを保つ」からだけ入ってくる（「ブレーキを保つ」自身には11月版から入ってくる）
+# 期待する結果：Warning brakeReq_mar
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:brakeReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:stop_mar a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:brakeReq_mar .
+ex:stop_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:stop_mar .
+ex:hold_mar a sysml:RequirementUsage ; prb:inModel prb:R1 ; prb:unchanged ex:brakeReq_mar .
+ex:hold_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:hold_mar .

@@ -1,0 +1,124 @@
+@prefix prbr: <https://github.com/rino-o/ProjectResearch/rules#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/e2aca788-06a9-4512-8286-282b4badc568> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/e2aca788-06a9-4512-8286-282b4badc568> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/b0377f38-b567-4076-a355-bf959668e82f> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/b0377f38-b567-4076-a355-bf959668e82f> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/49525ea2-3653-45bb-9797-bbc9739058b0> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/49525ea2-3653-45bb-9797-bbc9739058b0> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/38bfeb31-9b15-45cc-84b8-56d33fef8ea0> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/38bfeb31-9b15-45cc-84b8-56d33fef8ea0> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/aabd6c88-4c3b-4117-88a0-a99d6fdf4335> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/aabd6c88-4c3b-4117-88a0-a99d6fdf4335> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/c0427c85-cb6c-43ae-b055-5c105eb84f51> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/c0427c85-cb6c-43ae-b055-5c105eb84f51> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/c6fd3061-d7f3-4f65-8a57-05a95aad99d6> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/c6fd3061-d7f3-4f65-8a57-05a95aad99d6> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/7950ea5b-d804-4ceb-a5a9-50b39856bf41> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/7950ea5b-d804-4ceb-a5a9-50b39856bf41> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/1d4905e3-f770-4460-b057-a3dfa1fcd2f0> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/1d4905e3-f770-4460-b057-a3dfa1fcd2f0> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/afb47807-84d1-40e0-ac64-e5014161f7ea> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/afb47807-84d1-40e0-ac64-e5014161f7ea> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/01a03c32-f516-4baf-8f4a-e2dc225ceb46> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/01a03c32-f516-4baf-8f4a-e2dc225ceb46> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/c39d2c6a-3b8f-4424-b239-380f5826a641> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/c39d2c6a-3b8f-4424-b239-380f5826a641> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/83aa4218-caff-46d3-b2e6-06b518411f74> ;
+            sh:resultMessage "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+            sh:resultSeverity sh:Warning ;
+            sh:sourceConstraint _:ne200c945a0844aab94aee794838d5b55b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:V2Shape ;
+            sh:value <https://example.org/sysml/element/83aa4218-caff-46d3-b2e6-06b518411f74> ] .
+
+_:ne200c945a0844aab94aee794838d5b55b1 a sh:SPARQLConstraint ;
+    sh:message "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+    sh:prefixes prbr:prefixes ;
+    sh:select """
+        SELECT $this WHERE {
+            $this prb:inModel prb:A2 .
+            FILTER NOT EXISTS {
+                $this (prb:unchanged|prb:refines) ?a .
+                ?a prb:inModel prb:A1 .
+            }
+        }
+        """ .
+

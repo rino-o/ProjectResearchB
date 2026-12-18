@@ -1,0 +1,38 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix prbr:  <https://github.com/rino-o/ProjectResearch/rules#> .
+
+# V1（垂直・具体から見た抜け）：R2 のすべての要求は、R1 の要求のどれかと垂直の関係でつながっている
+# 数え方（2026/12/18 に決定）：その要求自身から出る矢印（同じ関係・詳細化関係・導出関係、向きは具体 → 抽象）だけを数える。
+#   まとめがつながっていても、中の要求もつながっているとはみなさない。まとめの要求も確かめる
+# 重さ：警告（増えた要求。正しい具体化のこともあるので判断が要る。候補は LLM が出す）
+# 根拠：Cleland-Huang ら 2013 p.26（要求と設計の両方が一般的な理解から詳細な理解へ進む）
+
+prbr:V1Shape
+    a sh:NodeShape ;
+    rdfs:label "V1" ;
+    sh:targetClass sysml:RequirementUsage ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "V1：R2 の要求が、R1 のどの要求とも垂直の関係でつながっていない（増えた要求）" ;
+        sh:prefixes prbr:prefixes ;
+        sh:select """
+        SELECT $this WHERE {
+            # R2 の要求を見る（まとめも一番下も）
+            $this prb:inModel prb:R2 .
+            # R1 の要求への垂直の関係がなければ報告する
+            FILTER NOT EXISTS {
+                $this (prb:unchanged|prb:refines|prb:derives) ?r .
+                ?r prb:inModel prb:R1 .
+            }
+        }
+        """ ;
+    ] .
+
+prbr:prefixes
+    sh:declare
+        [ sh:prefix "sysml" ; sh:namespace "https://www.omg.org/spec/sysml/vocabulary#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] ,
+        [ sh:prefix "prb" ; sh:namespace "https://github.com/rino-o/ProjectResearch/vocab#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] .

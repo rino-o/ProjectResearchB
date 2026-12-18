@@ -1,0 +1,11 @@
+# V3 の単体テスト：一番下：3月版の要求からだけ入ってくる
+# 中身：「駐車ブレーキを保つ」に、3月版の「ブレーキを保つ」からだけ入ってくる（「ブレーキを保つ」自身には11月版から入ってくる）
+# 期待する結果：Violation parkBrake_mar
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:parkBrake_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:hold_mar a sysml:RequirementUsage ; prb:inModel prb:R1 ; prb:unchanged ex:parkBrake_mar .
+ex:hold_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:hold_mar .

@@ -1,0 +1,16 @@
+== H1（ルール：/home/user/ProjectResearchB/shacl/rules/H1.ttl）
+  OK  t1_direct              直接満たす        期待：報告なし
+  OK  t2_group_two_levels    2段上のまとめ経由    期待：報告なし
+  OK  t3_partial             一部だけ満たす      期待：Violation r2
+  OK  t4_no_arrow            矢印なし         期待：Violation r
+  OK  t5_other_level_only    別の段の部品だけ     期待：Violation r
+  OK  t6_out_of_scope        範囲の外は見ない     期待：報告なし
+== H2（ルール：/home/user/ProjectResearchB/shacl/rules/H2.ttl）
+  OK  t1_direct              直接満たす        期待：報告なし
+  OK  t2_group_two_levels    2段上のまとめ経由    期待：報告なし
+  OK  t3_partial             一部だけ満たす      期待：Violation r2
+  OK  t4_no_arrow            矢印なし         期待：Violation r
+  OK  t5_other_level_only    別の段の部品だけ     期待：Violation r
+  OK  t6_out_of_scope        範囲の外は見ない     期待：報告なし
+
+結果：すべて一致

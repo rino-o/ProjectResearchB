@@ -1,0 +1,18 @@
+# X1 の単体テスト：まとめの要求を通して対応している
+# 中身：両方の版で、エンジンはまとめの要求「エンジンの要求」（中に「トルクを出す」）を満たす。11月版の「トルクを出す」とエンジンは、3月版を詳細化したもの。
+#       3月版では制御装置（ECU）も「トルクを出す」を直接満たす（3月版の側でまとめを数え忘れると、エンジンが対応先から外れて誤って報告されるので、それに気づくため）
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# 3月版
+ex:engineReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:torque_mar    a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:engineReq_mar .
+ex:engine_mar    a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:engineReq_mar .
+ex:ecu_mar       a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torque_mar .
+# 11月版
+ex:engineReq_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:engineReq_mar .
+ex:torque_nov    a sysml:RequirementUsage ; prb:inModel prb:R2 ; sysml:owningType ex:engineReq_nov ; prb:refines ex:torque_mar .
+ex:engine_nov    a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:engine_mar ; prb:satisfies ex:engineReq_nov .

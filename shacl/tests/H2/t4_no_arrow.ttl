@@ -1,0 +1,10 @@
+# H2 の単体テスト：矢印なし
+# 中身：一番下の要求 r を誰も満たさない（部品 p はあるが矢印がない）
+# 期待する結果：違反 1 件（r）
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:r a sysml:RequirementUsage ; prb:inModel prb:R2 .
+ex:p a sysml:PartUsage ; prb:inModel prb:A2 .

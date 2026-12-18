@@ -1,0 +1,6 @@
+test,example,rule,focus,severity
+t1_base_missing,基準：入ってこない,V4,fuelTank_mar,Violation
+t2_unchanged,同じ関係で入ってくる,V4,,
+t3_refines,詳細化関係で入ってくる,V4,,
+t4_from_A1_only,3月版の部品からだけ入ってくる,V4,fuelTank_mar,Violation
+t5_not_A1,3月版の部品ではない,V4,,

@@ -15,7 +15,11 @@ import sys
 
 import requests
 
-VOCAB = "https://www.omg.org/spec/SysML/vocab#"   # プロパティ・型の名前空間
+# 項目名・型の名前の住所。公式の語彙（vocab/SysML-vocab.ttl）にある名前は公式の住所、
+# ない名前は仮の住所にする（決定事項「⓪ SysML v2 のモデルを KG にする」）
+VOCAB = "https://www.omg.org/spec/sysml/vocabulary#"   # 公式の住所
+TEMP_VOCAB = "https://www.omg.org/spec/SysML/vocab#"   # 仮の住所（公式の語彙にない名前だけ）
+VOCAB_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vocab", "SysML-vocab.ttl")
 BASE = "https://example.org/sysml/element/"        # 要素IRIの接頭辞（UUIDの前に付く）
 
 
@@ -77,20 +81,35 @@ def clean(value):
     return value
 
 
+def official_names():
+    """公式の語彙ファイルにある名前（# の後ろ）の集合"""
+    from rdflib import Graph
+    g = Graph()
+    g.parse(VOCAB_FILE, format="turtle")
+    return {str(s)[len(VOCAB):] for s in g.subjects() if str(s).startswith(VOCAB)}
+
+
 def to_jsonld(elements, project, commit_id):
     graph = []
+    used = set()  # 出てきた項目名と型の名前
     for e in elements:
         e = clean(e)
         e.pop("@context", None)  # サーバー側 context は使わず、下の共通 context に統一
+        used.update(k for k in e if not k.startswith("@"))
+        if isinstance(e.get("@type"), str):
+            used.add(e["@type"])
         graph.append(e)
-    return {
-        "@context": {
-            "@vocab": VOCAB,
-            "@base": BASE,
-            # {"@id": "..."} の参照は JSON-LD ではそのままノード間リンクになる
-        },
-        "@graph": graph,
+    official = official_names()
+    unofficial = sorted(used - official)
+    print(f"names  : {len(used)}（公式の語彙にない名前 {len(unofficial)}: {', '.join(unofficial) or 'なし'}）")
+    context = {
+        "@vocab": VOCAB,
+        "@base": BASE,
+        # {"@id": "..."} の参照は JSON-LD ではそのままノード間リンクになる
     }
+    for name in unofficial:
+        context[name] = TEMP_VOCAB + name
+    return {"@context": context, "@graph": graph}
 
 
 def main():

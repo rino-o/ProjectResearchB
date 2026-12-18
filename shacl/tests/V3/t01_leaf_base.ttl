@@ -1,0 +1,9 @@
+# V3 の単体テスト：一番下の基準：入ってこない
+# 中身：3月版の一番下の要求「駐車ブレーキを保つ」に、どこからも矢印が入ってこない
+# 期待する結果：Violation parkBrake_mar
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:parkBrake_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .

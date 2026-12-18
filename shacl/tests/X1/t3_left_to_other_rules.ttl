@@ -1,0 +1,28 @@
+# X1 の単体テスト：他のルールが報告するもの
+# 中身：欠け方の違う4組。(a) 11月版の「トルクを出す」を誰も満たさない（H2）、(b) 3月版の「トルクを出す」を誰も満たさない（H1）、(c) 11月版の「トルクを出す」が3月版とつながらない（V1）、(d) 11月版で満たしているクルーズコントロールが3月版の何ともつながらない（V2）
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# (a) 11月版の要求を満たす部品がない → H2 が報告
+ex:torqueA_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineA_mar a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueA_mar .
+ex:torqueA_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueA_mar .
+ex:engineA_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:engineA_mar .
+# (b) 3月版の要求を満たす部品がない → H1 が報告
+ex:torqueB_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineB_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:torqueB_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueB_mar .
+ex:engineB_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:engineB_mar ; prb:satisfies ex:torqueB_nov .
+# (c) 11月版の要求が3月版とつながらない → V1 が報告
+ex:torqueC_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineC_mar a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueC_mar .
+ex:torqueC_nov a sysml:RequirementUsage ; prb:inModel prb:R2 .
+ex:engineC_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:engineC_mar ; prb:satisfies ex:torqueC_nov .
+# (d) 11月版で満たす部品が3月版の何ともつながらない → V2 が報告
+ex:torqueD_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineD_mar a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueD_mar .
+ex:torqueD_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueD_mar .
+ex:cruiseD_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:satisfies ex:torqueD_nov .

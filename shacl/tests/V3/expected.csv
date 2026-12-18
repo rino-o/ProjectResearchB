@@ -1,0 +1,13 @@
+test,example,rule,focus,severity
+t01_leaf_base,一番下の基準：入ってこない,V3,parkBrake_mar,Violation
+t02_group_base,まとめの基準：入ってこない,V3,brakeReq_mar,Warning
+t03_leaf_unchanged,一番下：同じ関係で入ってくる,V3,,
+t06_group_unchanged,まとめ：同じ関係で入ってくる,V3,,
+t04_leaf_refines,一番下：詳細化関係で入ってくる,V3,,
+t07_group_refines,まとめ：詳細化関係で入ってくる,V3,,
+t05_leaf_derives,一番下：導出関係で入ってくる,V3,,
+t08_group_derives,まとめ：導出関係で入ってくる,V3,,
+t09_leaf_from_R1_only,一番下：3月版の要求からだけ入ってくる,V3,parkBrake_mar,Violation
+t10_group_from_R1_only,まとめ：3月版の要求からだけ入ってくる,V3,brakeReq_mar,Warning
+t11_leaf_not_R1,一番下：3月版の要求ではない,V3,,
+t12_group_not_R1,まとめ：3月版の要求ではない,V3,,

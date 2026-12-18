@@ -1,0 +1,4 @@
+@prefix prb: <https://github.com/rino-o/ProjectResearch/vocab#> .
+
+<https://example.org/sysml/element/be458880-8e32-4f28-929c-bf04022f54b7> prb:refines <https://example.org/sysml/element/95cc0419-ee32-484f-a5f0-a9deae725036> .
+<https://example.org/sysml/element/6461a84d-4650-4cb5-95e1-0efa3811a887> prb:refines <https://example.org/sysml/element/b03ee055-d0e5-4fa2-bab0-cf3d5380adf6> .

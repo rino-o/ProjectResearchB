@@ -1,0 +1,36 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix prbr:  <https://github.com/rino-o/ProjectResearch/rules#> .
+
+# V2（垂直・具体から見た抜け）：A2 のすべての部品は、A1 の部品のどれかと垂直の関係でつながっている
+# 数え方：その部品自身から出る矢印（同じ関係・詳細化関係。部品どうしに導出関係は使えない）だけを数える。
+#   親の部品がつながっていても、中の部品もつながっているとはみなさない
+# 重さ：警告（増えた部品。2026/12/17 に決定）
+# 根拠：Cleland-Huang ら 2013 p.26
+
+prbr:V2Shape
+    a sh:NodeShape ;
+    rdfs:label "V2" ;
+    sh:targetClass sysml:PartUsage ;
+    sh:severity sh:Warning ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "V2：A2 の部品が、A1 のどの部品とも垂直の関係でつながっていない（増えた部品）" ;
+        sh:prefixes prbr:prefixes ;
+        sh:select """
+        SELECT $this WHERE {
+            $this prb:inModel prb:A2 .
+            FILTER NOT EXISTS {
+                $this (prb:unchanged|prb:refines) ?a .
+                ?a prb:inModel prb:A1 .
+            }
+        }
+        """ ;
+    ] .
+
+prbr:prefixes
+    sh:declare
+        [ sh:prefix "sysml" ; sh:namespace "https://www.omg.org/spec/sysml/vocabulary#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] ,
+        [ sh:prefix "prb" ; sh:namespace "https://github.com/rino-o/ProjectResearch/vocab#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] .

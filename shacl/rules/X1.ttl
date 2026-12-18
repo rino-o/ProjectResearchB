@@ -1,0 +1,73 @@
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix prbr:  <https://github.com/rino-o/ProjectResearch/rules#> .
+
+# X1（交差・ずれ）四角形が閉じる
+# 条件：R2 の一番下の要求 r' を満たす A2 の部品 a' は、r' と垂直の関係でつながる R1 の要求 r を満たす
+#       A1 の部品のどれかと、垂直の関係でつながっている。r' を満たす部品が複数あれば、そのすべて（厳しい版）。
+# 数え方（2026/12/18 に決定。H1・H2 の数え方を X1 に広げたもの）:
+#   (1) r' を満たす A2 の部品：r' か、owningType をたどった上のまとめを満たす部品（H2 と同じ）
+#   (2) r を満たす A1 の部品：r か、その上のまとめを満たす部品（H1 と同じ）
+#   (3) (1) の部品はどれも、(2) の部品のどれかと垂直の関係（同じ関係・詳細化関係）でつながる
+#   (4) 二重に報告しないため、次は見ない：(1) が空（H2）、(2) が空（H1）、r' が R1 とつながっていない（V1）、
+#       (1) の部品が A1 の何ともつながっていない（V2）
+# 報告の単位：r'（focus）と、ずれている部品 a'（sh:value）の組
+# 垂直の関係：要求どうしは prb:unchanged・prb:refines・prb:derives、部品どうしは prb:unchanged・prb:refines（向きは具体 → 抽象）
+# 根拠：Cleland-Huang ら 2013 p.27（要求が下位の部品を決め、要求が部品に割り当てられているかを確かめる）
+
+prbr:X1Shape
+    a sh:NodeShape ;
+    rdfs:label "X1" ;
+    sh:targetClass sysml:RequirementUsage ;
+    sh:severity sh:Violation ;
+    sh:sparql [
+        a sh:SPARQLConstraint ;
+        sh:message "X1：R2 の要求を満たす A2 の部品が、対応する R1 の要求を満たす A1 の部品のどれともつながっていない（四角形が閉じない）" ;
+        sh:prefixes prbr:prefixes ;
+        sh:select """
+        SELECT DISTINCT $this ?value WHERE {
+            # R2 の一番下の要求だけを見る
+            $this prb:inModel prb:R2 .
+            FILTER NOT EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            # (1) r' を満たす A2 の部品 ?value（自分か上のまとめを満たす）。空なら何も出ない（H2 に任せる）
+            $this sysml:owningType* ?req2 .
+            ?req2 a sysml:RequirementUsage .
+            ?value prb:satisfies ?req2 ;
+                   prb:inModel prb:A2 .
+            # (4) r' が R1 の要求とつながっていて、その r を満たす A1 の部品がある（V1・H1 に任せない場合だけ見る）
+            FILTER EXISTS {
+                $this (prb:unchanged|prb:refines|prb:derives) ?r .
+                ?r prb:inModel prb:R1 ;
+                   sysml:owningType* ?req1 .
+                ?req1 a sysml:RequirementUsage .
+                ?a prb:satisfies ?req1 ;
+                   prb:inModel prb:A1 .
+            }
+            # (4) ?value が A1 の部品のどれかとつながっている（V2 に任せない場合だけ見る）
+            FILTER EXISTS {
+                ?value (prb:unchanged|prb:refines) ?x .
+                ?x prb:inModel prb:A1 .
+            }
+            # (3) ?value が (2) の部品のどれともつながっていなければ報告する
+            FILTER NOT EXISTS {
+                $this (prb:unchanged|prb:refines|prb:derives) ?r .
+                ?r prb:inModel prb:R1 ;
+                   sysml:owningType* ?req1 .
+                ?req1 a sysml:RequirementUsage .
+                ?a prb:satisfies ?req1 ;
+                   prb:inModel prb:A1 .
+                ?value (prb:unchanged|prb:refines) ?a .
+            }
+        }
+        """ ;
+    ] .
+
+prbr:prefixes
+    sh:declare
+        [ sh:prefix "sysml" ; sh:namespace "https://www.omg.org/spec/sysml/vocabulary#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] ,
+        [ sh:prefix "prb" ; sh:namespace "https://github.com/rino-o/ProjectResearch/vocab#"^^<http://www.w3.org/2001/XMLSchema#anyURI> ] .

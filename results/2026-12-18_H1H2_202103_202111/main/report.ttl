@@ -1,0 +1,35 @@
+@prefix prbr: <https://github.com/rino-o/ProjectResearch/rules#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/b03ee055-d0e5-4fa2-bab0-cf3d5380adf6> ;
+            sh:resultMessage "H1：R1 の一番下の要求を満たす A1 の部品がない（上のまとめの要求を通しても）" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint [ a sh:SPARQLConstraint ;
+                    sh:message "H1：R1 の一番下の要求を満たす A1 の部品がない（上のまとめの要求を通しても）" ;
+                    sh:prefixes prbr:prefixes ;
+                    sh:select """
+        SELECT $this WHERE {
+            # R1 の要求だけを見る
+            $this prb:inModel prb:R1 .
+            # 一番下の要求だけを見る（中に要求を持つまとめは確かめない）
+            FILTER NOT EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            # 満たされていなければ報告する
+            FILTER NOT EXISTS {
+                $this sysml:owningType* ?req .
+                ?req a sysml:RequirementUsage .
+                ?part prb:satisfies ?req ;
+                      prb:inModel prb:A1 .
+            }
+        }
+        """ ] ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H1Shape ;
+            sh:value <https://example.org/sysml/element/b03ee055-d0e5-4fa2-bab0-cf3d5380adf6> ] .
+

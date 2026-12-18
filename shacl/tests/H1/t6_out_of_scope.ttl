@@ -1,0 +1,11 @@
+# H1 の単体テスト：範囲の外は見ない
+# 中身：印のない要求 u と、もう一方の段の要求 o が、どちらも誰にも満たされない
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:u a sysml:RequirementUsage .
+ex:o a sysml:RequirementUsage ; prb:inModel prb:R2 .
+ex:p a sysml:PartUsage ; prb:inModel prb:A1 .

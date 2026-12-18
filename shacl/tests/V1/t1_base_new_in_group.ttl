@@ -1,0 +1,12 @@
+# V1 の単体テスト：基準：つながるまとめの中に増えた要求
+# 中身：11月版の「エンジンの要求」は3月版と同じ関係でつながる。その中に増えた「排ガスを抑える」は、どこともつながらない
+# 期待する結果：Warning emission_nov
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:engineReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineReq_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:engineReq_mar .
+ex:emission_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:emission_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; sysml:owningType ex:engineReq_nov .
