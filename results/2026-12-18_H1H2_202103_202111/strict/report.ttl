@@ -1,0 +1,111 @@
+@prefix prbr: <https://github.com/rino-o/ProjectResearch/rules#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+[] a sh:ValidationReport ;
+    sh:conforms false ;
+    sh:result [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/c8d7607c-6a80-46e5-8183-3851659c6dc4> ;
+            sh:resultMessage "H1（厳しい版）：R1 の一番下の要求を、A1 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n52ca471e6a8f4426af51c400d4939534b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H1StrictShape ;
+            sh:value <https://example.org/sysml/element/c8d7607c-6a80-46e5-8183-3851659c6dc4> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/c1fd6f2a-4e23-4b2f-8d87-9e94ec514c07> ;
+            sh:resultMessage "H2（厳しい版）：R2 の一番下の要求を、A2 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n98048b6c1f3444e79f947916612c3f25b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H2StrictShape ;
+            sh:value <https://example.org/sysml/element/c1fd6f2a-4e23-4b2f-8d87-9e94ec514c07> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/05939f69-b8c7-44cb-8855-bacc2321f33c> ;
+            sh:resultMessage "H2（厳しい版）：R2 の一番下の要求を、A2 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n98048b6c1f3444e79f947916612c3f25b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H2StrictShape ;
+            sh:value <https://example.org/sysml/element/05939f69-b8c7-44cb-8855-bacc2321f33c> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/be458880-8e32-4f28-929c-bf04022f54b7> ;
+            sh:resultMessage "H2（厳しい版）：R2 の一番下の要求を、A2 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n98048b6c1f3444e79f947916612c3f25b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H2StrictShape ;
+            sh:value <https://example.org/sysml/element/be458880-8e32-4f28-929c-bf04022f54b7> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/6461a84d-4650-4cb5-95e1-0efa3811a887> ;
+            sh:resultMessage "H2（厳しい版）：R2 の一番下の要求を、A2 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n98048b6c1f3444e79f947916612c3f25b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H2StrictShape ;
+            sh:value <https://example.org/sysml/element/6461a84d-4650-4cb5-95e1-0efa3811a887> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/ab93a70b-047c-48c1-8e1a-369a1c544e38> ;
+            sh:resultMessage "H1（厳しい版）：R1 の一番下の要求を、A1 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n52ca471e6a8f4426af51c400d4939534b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H1StrictShape ;
+            sh:value <https://example.org/sysml/element/ab93a70b-047c-48c1-8e1a-369a1c544e38> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/d0db0add-fcff-4174-9695-72fd1e7d5a8b> ;
+            sh:resultMessage "H2（厳しい版）：R2 の一番下の要求を、A2 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n98048b6c1f3444e79f947916612c3f25b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H2StrictShape ;
+            sh:value <https://example.org/sysml/element/d0db0add-fcff-4174-9695-72fd1e7d5a8b> ],
+        [ a sh:ValidationResult ;
+            sh:focusNode <https://example.org/sysml/element/b03ee055-d0e5-4fa2-bab0-cf3d5380adf6> ;
+            sh:resultMessage "H1（厳しい版）：R1 の一番下の要求を、A1 の部品が直接は満たしていない" ;
+            sh:resultSeverity sh:Violation ;
+            sh:sourceConstraint _:n52ca471e6a8f4426af51c400d4939534b1 ;
+            sh:sourceConstraintComponent sh:SPARQLConstraintComponent ;
+            sh:sourceShape prbr:H1StrictShape ;
+            sh:value <https://example.org/sysml/element/b03ee055-d0e5-4fa2-bab0-cf3d5380adf6> ] .
+
+_:n52ca471e6a8f4426af51c400d4939534b1 a sh:SPARQLConstraint ;
+    sh:message "H1（厳しい版）：R1 の一番下の要求を、A1 の部品が直接は満たしていない" ;
+    sh:prefixes prbr:prefixes ;
+    sh:select """
+        SELECT $this WHERE {
+            # R1 の要求だけを見る
+            $this prb:inModel prb:R1 .
+            # 一番下の要求だけを見る（中に要求を持つまとめは確かめない）
+            FILTER NOT EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            # 満たされていなければ報告する
+            FILTER NOT EXISTS {
+                ?part prb:satisfies $this ;
+                      prb:inModel prb:A1 .
+            }
+        }
+        """ .
+
+_:n98048b6c1f3444e79f947916612c3f25b1 a sh:SPARQLConstraint ;
+    sh:message "H2（厳しい版）：R2 の一番下の要求を、A2 の部品が直接は満たしていない" ;
+    sh:prefixes prbr:prefixes ;
+    sh:select """
+        SELECT $this WHERE {
+            # R2 の要求だけを見る
+            $this prb:inModel prb:R2 .
+            # 一番下の要求だけを見る（中に要求を持つまとめは確かめない）
+            FILTER NOT EXISTS {
+                ?child sysml:owningType $this ;
+                       a sysml:RequirementUsage .
+            }
+            # 満たされていなければ報告する
+            FILTER NOT EXISTS {
+                ?part prb:satisfies $this ;
+                      prb:inModel prb:A2 .
+            }
+        }
+        """ .
+

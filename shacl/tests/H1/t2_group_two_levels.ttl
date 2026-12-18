@@ -1,0 +1,12 @@
+# H1 の単体テスト：2段上のまとめ経由
+# 中身：g1 の中に g2、g2 の中に r。同じ段の部品 p が g1 だけを満たす
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:g1 a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:g2 a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:g1 .
+ex:r  a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:g2 .
+ex:p a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:g1 .

@@ -1,0 +1,10 @@
+# H2 の単体テスト：別の段の部品だけ
+# 中身：一番下の要求 r を、もう一方の段の部品 q だけが満たす
+# 期待する結果：違反 1 件（r）
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:r a sysml:RequirementUsage ; prb:inModel prb:R2 .
+ex:q a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:r .

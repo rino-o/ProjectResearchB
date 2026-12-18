@@ -1,0 +1,7 @@
+test,example,rule,focus,severity
+t1_direct,直接満たす,H1,,
+t2_group_two_levels,2段上のまとめ経由,H1,,
+t3_partial,一部だけ満たす,H1,r2,Violation
+t4_no_arrow,矢印なし,H1,r,Violation
+t5_other_level_only,別の段の部品だけ,H1,r,Violation
+t6_out_of_scope,範囲の外は見ない,H1,,
