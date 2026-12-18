@@ -1,0 +1,12 @@
+# V2 の単体テスト：つながる先が11月版の部品だけ
+# 中身：クルーズコントロールが、11月版の速度センサーとだけつながる（速度センサー自身は3月版とつながる）
+# 期待する結果：Warning cruise_nov
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:cruise_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:cruise_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:speed_nov .
+ex:speed_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:speed_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:speed_mar .

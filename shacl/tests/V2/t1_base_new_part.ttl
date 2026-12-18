@@ -1,0 +1,10 @@
+# V2 の単体テスト：基準：増えた部品
+# 中身：11月版で増えたクルーズコントロールが、どこともつながらない
+# 期待する結果：Warning cruise_nov
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:cruise_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:cruise_nov a sysml:PartUsage ; prb:inModel prb:A2 .

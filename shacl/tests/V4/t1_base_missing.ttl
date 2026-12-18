@@ -1,0 +1,9 @@
+# V4 の単体テスト：基準：入ってこない
+# 中身：3月版の燃料タンクに、どこからも矢印が入ってこない
+# 期待する結果：Violation fuelTank_mar
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:fuelTank_mar a sysml:PartUsage ; prb:inModel prb:A1 .

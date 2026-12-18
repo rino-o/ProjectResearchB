@@ -1,0 +1,12 @@
+# V3 の単体テスト：まとめ：同じ関係で入ってくる
+# 中身：「ブレーキの要求」に、11月版の要求から同じ関係で入ってくる
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:brakeReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:stop_mar a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:brakeReq_mar .
+ex:stop_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:stop_mar .
+ex:brakeReq_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:brakeReq_mar .

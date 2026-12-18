@@ -1,0 +1,57 @@
+  H1 検出：印の条件をゆるめる：prb:inModel prb:A1 .（1261文字目） → t5_other_level_only
+  H1 検出：印の条件をゆるめる：$this prb:inModel prb:R1 .（835文字目） → t6_out_of_scope
+  H1 検出：一番下／まとめの条件を外す（918文字目） → t3_partial
+  H1 検出：owningType* を自分だけにする（1139文字目） → t2_group_two_levels
+H1：書き間違い 4 通り中、見逃し 0
+  H2 検出：印の条件をゆるめる：prb:inModel prb:A2 .（1261文字目） → t5_other_level_only
+  H2 検出：印の条件をゆるめる：$this prb:inModel prb:R2 .（835文字目） → t6_out_of_scope
+  H2 検出：一番下／まとめの条件を外す（918文字目） → t3_partial
+  H2 検出：owningType* を自分だけにする（1139文字目） → t2_group_two_levels
+H2：書き間違い 4 通り中、見逃し 0
+  X1 検出：prb:unchanged|prb:refines|prb:derives から prb:unchanged を外す → t4_mismatch_same,t5_one_of_two_mismatch,t7_mismatch_other_paths
+  X1 検出：prb:unchanged|prb:refines|prb:derives から prb:refines を外す → t7_mismatch_other_paths
+  X1 検出：prb:unchanged|prb:refines|prb:derives から prb:derives を外す → t6_mismatch_derived
+  X1 検出：prb:unchanged|prb:refines から prb:unchanged を外す → t4_mismatch_same,t5_one_of_two_mismatch,t7_mismatch_other_paths
+  X1 検出：prb:unchanged|prb:refines から prb:refines を外す → t4_mismatch_same,t5_one_of_two_mismatch,t6_mismatch_derived,t7_mismatch_other_paths
+  X1 検出：印の条件をゆるめる：prb:inModel prb:A1 .（2151文字目） → t8_not_looked_at
+  X1 検出：印の条件をゆるめる：prb:inModel prb:A1 .（2733文字目） → t7_mismatch_other_paths
+  X1 検出：印の条件をゆるめる：prb:inModel prb:A2 .（1764文字目） → t8_not_looked_at
+  X1 検出：印の条件をゆるめる：?r prb:inModel prb:R1 ;（1976文字目） → t8_not_looked_at
+  X1 検出：印の条件をゆるめる：?r prb:inModel prb:R1 ;（2558文字目） → t7_mismatch_other_paths
+  X1 検出：印の条件をゆるめる：?x prb:inModel prb:A1 .（2351文字目） → t8_not_looked_at
+  X1 検出：印の条件をゆるめる：$this prb:inModel prb:R2 .（1379文字目） → t8_not_looked_at
+  X1 検出：一番下／まとめの条件を外す（1418文字目） → t8_not_looked_at
+  X1 検出：owningType* を自分だけにする（1646文字目） → t5_one_of_two_mismatch
+  X1 検出：3月版の側の owningType* を自分だけにする（1992文字目） → t7_mismatch_other_paths
+  X1 検出：3月版の側の owningType* を自分だけにする（2574文字目） → t2_group_refines_closed
+X1：書き間違い 16 通り中、見逃し 0
+  V1 検出：prb:unchanged|prb:refines|prb:derives から prb:unchanged を外す → t1_base_new_in_group,t2_unchanged,t3_refines,t4_derives,t5_other_level_only,t6_not_R2
+  V1 検出：prb:unchanged|prb:refines|prb:derives から prb:refines を外す → t3_refines
+  V1 検出：prb:unchanged|prb:refines|prb:derives から prb:derives を外す → t4_derives
+  V1 検出：prb:unchanged|prb:refines から prb:unchanged を外す → t1_base_new_in_group,t2_unchanged,t3_refines,t4_derives,t5_other_level_only,t6_not_R2
+  V1 検出：prb:unchanged|prb:refines から prb:refines を外す → t3_refines
+  V1 検出：印の条件をゆるめる：?r prb:inModel prb:R1 .（1122文字目） → t5_other_level_only
+  V1 検出：印の条件をゆるめる：$this prb:inModel prb:R2 .（947文字目） → t1_base_new_in_group,t2_unchanged,t3_refines,t4_derives,t5_other_level_only,t6_not_R2
+V1：書き間違い 7 通り中、見逃し 0
+  V2 検出：prb:unchanged|prb:refines から prb:unchanged を外す → t2_unchanged,t4_other_level_only
+  V2 検出：prb:unchanged|prb:refines から prb:refines を外す → t3_refines
+  V2 検出：印の条件をゆるめる：?a prb:inModel prb:A1 .（961文字目） → t4_other_level_only
+  V2 検出：印の条件をゆるめる：$this prb:inModel prb:A2 .（835文字目） → t1_base_new_part,t2_unchanged,t3_refines,t4_other_level_only,t5_not_A2
+V2：書き間違い 4 通り中、見逃し 0
+  V3 検出：prb:unchanged|prb:refines|prb:derives から prb:unchanged を外す → t02_group_base,t03_leaf_unchanged,t06_group_unchanged,t07_group_refines,t08_group_derives,t09_leaf_from_R1_only,t10_group_from_R1_only
+  V3 検出：prb:unchanged|prb:refines|prb:derives から prb:refines を外す → t04_leaf_refines,t07_group_refines
+  V3 検出：prb:unchanged|prb:refines|prb:derives から prb:derives を外す → t05_leaf_derives,t08_group_derives
+  V3 検出：prb:unchanged|prb:refines から prb:unchanged を外す → t02_group_base,t03_leaf_unchanged,t06_group_unchanged,t07_group_refines,t08_group_derives,t09_leaf_from_R1_only,t10_group_from_R1_only
+  V3 検出：prb:unchanged|prb:refines から prb:refines を外す → t04_leaf_refines,t07_group_refines
+  V3 検出：印の条件をゆるめる：?r prb:inModel prb:R2 .（1296文字目） → t09_leaf_from_R1_only
+  V3 検出：印の条件をゆるめる：?r prb:inModel prb:R2 .（2033文字目） → t10_group_from_R1_only
+  V3 検出：印の条件をゆるめる：$this prb:inModel prb:R1 .（991文字目） → t02_group_base,t03_leaf_unchanged,t04_leaf_refines,t05_leaf_derives,t06_group_unchanged,t07_group_refines,t08_group_derives,t09_leaf_from_R1_only,t10_group_from_R1_only,t11_leaf_not_R1,t12_group_not_R1
+  V3 検出：印の条件をゆるめる：$this prb:inModel prb:R1 .（1732文字目） → t12_group_not_R1
+  V3 検出：一番下／まとめの条件を外す（1053文字目） → t02_group_base,t10_group_from_R1_only
+  V3 検出：一番下／まとめの条件を外す（1794文字目） → t01_leaf_base,t09_leaf_from_R1_only
+V3：書き間違い 11 通り中、見逃し 0
+  V4 検出：prb:unchanged|prb:refines から prb:unchanged を外す → t2_unchanged,t4_from_A1_only
+  V4 検出：prb:unchanged|prb:refines から prb:refines を外す → t3_refines
+  V4 検出：印の条件をゆるめる：?a prb:inModel prb:A2 .（982文字目） → t4_from_A1_only
+  V4 検出：印の条件をゆるめる：$this prb:inModel prb:A1 .（856文字目） → t2_unchanged,t3_refines,t4_from_A1_only,t5_not_A1
+V4：書き間違い 4 通り中、見逃し 0

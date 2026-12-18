@@ -1,0 +1,11 @@
+# V4 の単体テスト：3月版の部品からだけ入ってくる
+# 中身：燃料タンクに、3月版の「補助タンク」からだけ入ってくる（補助タンク自身には11月版から入ってくる）
+# 期待する結果：Violation fuelTank_mar
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:fuelTank_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:subTank_mar a sysml:PartUsage ; prb:inModel prb:A1 ; prb:refines ex:fuelTank_mar .
+ex:subTank_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:subTank_mar .

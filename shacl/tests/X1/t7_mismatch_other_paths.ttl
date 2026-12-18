@@ -1,0 +1,52 @@
+# X1 の単体テスト：ずれの別の道（5組）
+# 中身：基準のずれから1つだけ変えた5組。(E) 要求の矢印が詳細化関係、(F) 3月版の側はまとめ経由で満たす、
+#       (G) 部品の矢印が同じ関係、(N) モーターが「トルクを出す」を満たす11月版の部品ともつながる、
+#       (O) 11月版の要求が、3月版のバッテリーが満たす11月版の要求ともつながる。どれも四角形が閉じない
+# 期待する結果：Violation torqueE_nov・motorE_nov、Violation torqueF_nov・motorF_nov、Violation torqueG_nov・motorG_nov、Violation torqueN_nov・motorN_nov、Violation torqueO_nov・motorO_nov
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+# 基準（例4）は、3月版でエンジンが「トルクを出す」を満たし、11月版の「トルクを出す」をモーターが満たして、
+# モーターは3月版のバッテリーとつながる（ずれ）。ここでは基準から条件を1つだけ変えた5組を入れる。
+
+# (E) 要求の矢印が詳細化関係
+ex:torqueE_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineE_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueE_mar .
+ex:batteryE_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:torqueE_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:refines ex:torqueE_mar .
+ex:motorE_nov   a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:batteryE_mar ; prb:satisfies ex:torqueE_nov .
+
+# (F) 3月版の側はまとめ経由：3月版のエンジンはまとめ「エンジンの要求」だけを満たす
+ex:engineReqF_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:torqueF_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 ; sysml:owningType ex:engineReqF_mar .
+ex:engineF_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:engineReqF_mar .
+ex:batteryF_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:torqueF_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueF_mar .
+ex:motorF_nov   a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:batteryF_mar ; prb:satisfies ex:torqueF_nov .
+
+# (G) 部品の矢印が同じ関係：モーターは3月版のバッテリーと同じ関係でつながる
+ex:torqueG_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineG_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueG_mar .
+ex:batteryG_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:torqueG_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueG_mar .
+ex:motorG_nov   a sysml:PartUsage ; prb:inModel prb:A2 ; prb:unchanged ex:batteryG_mar ; prb:satisfies ex:torqueG_nov .
+
+# (N) モーターは、3月版のバッテリーのほかに、「トルクを出す」を満たす11月版の部品 genN_nov ともつながる（対応先は3月版の部品でなければ数えない）
+ex:genN_nov a sysml:PartUsage ; prb:inModel prb:A2 ; prb:satisfies ex:torqueN_mar .
+ex:torqueN_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineN_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueN_mar .
+ex:batteryN_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:torqueN_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueN_mar .
+ex:motorN_nov   a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:batteryN_mar , ex:genN_nov ; prb:satisfies ex:torqueN_nov .
+
+# (O) 11月版の「トルクを出す」は、11月版の要求 otherO ともつながり、otherO を3月版のバッテリーが満たす（対応先の要求は3月版のものでなければ数えない）
+ex:otherO a sysml:RequirementUsage ; prb:inModel prb:R2 .
+ex:torqueO_mar  a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineO_mar  a sysml:PartUsage ; prb:inModel prb:A1 ; prb:satisfies ex:torqueO_mar .
+ex:batteryO_mar a sysml:PartUsage ; prb:inModel prb:A1 .
+ex:torqueO_nov  a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:torqueO_mar ; prb:unchanged ex:otherO .
+ex:motorO_nov   a sysml:PartUsage ; prb:inModel prb:A2 ; prb:refines ex:batteryO_mar ; prb:satisfies ex:torqueO_nov .
+ex:batteryO_mar prb:satisfies ex:otherO .
+

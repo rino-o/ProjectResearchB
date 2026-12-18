@@ -1,0 +1,9 @@
+# V3 の単体テスト：一番下：3月版の要求ではない
+# 中身：一番下の「駐車ブレーキを保つ」が11月版の要求（印が R2）で、どこからも入ってこない
+# 期待する結果：報告なし
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:parkBrake_mar a sysml:RequirementUsage ; prb:inModel prb:R2 .

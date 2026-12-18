@@ -12,6 +12,38 @@
   OK  t4_no_arrow            矢印なし         期待：Violation r
   OK  t5_other_level_only    別の段の部品だけ     期待：Violation r
   OK  t6_out_of_scope        範囲の外は見ない     期待：報告なし
+== V1（ルール：/home/user/ProjectResearchB/shacl/rules/V1.ttl）
+  OK  t1_base_new_in_group   基準：つながるまとめの中に増えた要求 期待：Warning emission_nov
+  OK  t2_unchanged           矢印が同じ関係      期待：報告なし
+  OK  t3_refines             矢印が詳細化関係     期待：報告なし
+  OK  t4_derives             矢印が導出関係      期待：報告なし
+  OK  t5_other_level_only    つながる先が11月版の要求だけ 期待：Warning emission_nov
+  OK  t6_not_R2              11月版の要求ではない  期待：報告なし
+== V2（ルール：/home/user/ProjectResearchB/shacl/rules/V2.ttl）
+  OK  t1_base_new_part       基準：増えた部品     期待：Warning cruise_nov
+  OK  t2_unchanged           矢印が同じ関係      期待：報告なし
+  OK  t3_refines             矢印が詳細化関係     期待：報告なし
+  OK  t4_other_level_only    つながる先が11月版の部品だけ 期待：Warning cruise_nov
+  OK  t5_not_A2              11月版の部品ではない  期待：報告なし
+== V3（ルール：/home/user/ProjectResearchB/shacl/rules/V3.ttl）
+  OK  t01_leaf_base          一番下の基準：入ってこない 期待：Violation parkBrake_mar
+  OK  t02_group_base         まとめの基準：入ってこない 期待：Warning brakeReq_mar
+  OK  t03_leaf_unchanged     一番下：同じ関係で入ってくる 期待：報告なし
+  OK  t04_leaf_refines       一番下：詳細化関係で入ってくる 期待：報告なし
+  OK  t05_leaf_derives       一番下：導出関係で入ってくる 期待：報告なし
+  OK  t06_group_unchanged    まとめ：同じ関係で入ってくる 期待：報告なし
+  OK  t07_group_refines      まとめ：詳細化関係で入ってくる 期待：報告なし
+  OK  t08_group_derives      まとめ：導出関係で入ってくる 期待：報告なし
+  OK  t09_leaf_from_R1_only  一番下：3月版の要求からだけ入ってくる 期待：Violation parkBrake_mar
+  OK  t10_group_from_R1_only まとめ：3月版の要求からだけ入ってくる 期待：Warning brakeReq_mar
+  OK  t11_leaf_not_R1        一番下：3月版の要求ではない 期待：報告なし
+  OK  t12_group_not_R1       まとめ：3月版の要求ではない 期待：報告なし
+== V4（ルール：/home/user/ProjectResearchB/shacl/rules/V4.ttl）
+  OK  t1_base_missing        基準：入ってこない    期待：Violation fuelTank_mar
+  OK  t2_unchanged           同じ関係で入ってくる   期待：報告なし
+  OK  t3_refines             詳細化関係で入ってくる  期待：報告なし
+  OK  t4_from_A1_only        3月版の部品からだけ入ってくる 期待：Violation fuelTank_mar
+  OK  t5_not_A1              3月版の部品ではない   期待：報告なし
 == X1（ルール：/home/user/ProjectResearchB/shacl/rules/X1.ttl）
   OK  t1_same_closed         きちんと対応している   期待：報告なし
   OK  t2_group_refines_closed まとめの要求を通して対応している 期待：報告なし
@@ -19,5 +51,7 @@
   OK  t4_mismatch_same       対応がずれている     期待：Violation torque_nov・motor_nov
   OK  t5_one_of_two_mismatch 2つの部品のうち1つだけずれている 期待：Violation torque_nov・motor_nov
   OK  t6_mismatch_derived    導出された要求で、対応がずれている 期待：Violation maxTorque_nov・motor_nov
+  OK  t7_mismatch_other_paths ずれの別の道（5組）   期待：Violation torqueE_nov・motorE_nov、Violation torqueF_nov・motorF_nov、Violation torqueG_nov・motorG_nov、Violation torqueN_nov・motorN_nov、Violation torqueO_nov・motorO_nov
+  OK  t8_not_looked_at       見ない相手（6組）    期待：報告なし
 
 結果：すべて一致

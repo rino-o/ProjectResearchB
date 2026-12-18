@@ -1,0 +1,14 @@
+# V1 の単体テスト：つながる先が11月版の要求だけ
+# 中身：基準の「排ガスを抑える」が、11月版の「静かに走る」とだけつながる（「静かに走る」自身は3月版とつながる）
+# 期待する結果：Warning emission_nov
+
+@prefix sysml: <https://www.omg.org/spec/sysml/vocabulary#> .
+@prefix prb:   <https://github.com/rino-o/ProjectResearch/vocab#> .
+@prefix ex:    <https://example.org/test#> .
+
+ex:engineReq_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:engineReq_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:engineReq_mar .
+ex:emission_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:emission_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; sysml:owningType ex:engineReq_nov ; prb:unchanged ex:quiet_nov .
+ex:quiet_mar a sysml:RequirementUsage ; prb:inModel prb:R1 .
+ex:quiet_nov a sysml:RequirementUsage ; prb:inModel prb:R2 ; prb:unchanged ex:quiet_mar .

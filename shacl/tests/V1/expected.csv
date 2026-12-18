@@ -1,0 +1,7 @@
+test,example,rule,focus,severity
+t1_base_new_in_group,基準：つながるまとめの中に増えた要求,V1,emission_nov,Warning
+t2_unchanged,矢印が同じ関係,V1,,
+t3_refines,矢印が詳細化関係,V1,,
+t4_derives,矢印が導出関係,V1,,
+t5_other_level_only,つながる先が11月版の要求だけ,V1,emission_nov,Warning
+t6_not_R2,11月版の要求ではない,V1,,
